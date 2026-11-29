@@ -24,6 +24,7 @@ symbols = [
     'TDIV.AS',  # VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF
     'ESIF.DE',  # iShares MSCI Europe Financials Sector UCITS ETF
     'FBT.MI',   # First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation
+    'JEDI.DE',  # VanEck Space Innovators UCITS ETF A USD Acc
 ]
 
 weeks = 52

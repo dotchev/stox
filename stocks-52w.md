@@ -10,7 +10,7 @@ within its 5-year history. Empty if history < 200 days.
 
 Return Period: last 103 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-11-28 22:08 UTC_
+_Last updated: 2026-11-29 14:41 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
@@ -27,6 +27,7 @@ _Last updated: 2026-11-28 22:08 UTC_
 | QQQ | Invesco QQQ Trust | USD | 261 | 24.64% | 10.32% | 2.00 | 10% |
 | QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 110 | 26.82% | 12.04% | 1.90 | **2%** |
 | TOPT | iShares Top 20 U.S. Stocks ETF | USD | 110 | 19.43% | 8.48% | 1.82 | **5%** |
+| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 232 | 91.86% | 63.25% | 1.39 | **1%** |
 | MAGS | Roundhill Magnificent Seven ETF | USD | 190 | 20.53% | 12.28% | 1.35 | 12% |
 
 CSV files, with empty values for symbols with less history than the period:
