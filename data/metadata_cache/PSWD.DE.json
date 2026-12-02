@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2014-09-11T09:00:00+02:00",
-  "regularMarketTime": "2026-10-09T17:35:45+02:00",
+  "regularMarketTime": "2026-12-01T17:36:02+01:00",
   "hasPrePostMarketData": false,
-  "gmtoffset": 7200,
-  "timezone": "CEST",
+  "gmtoffset": 3600,
+  "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 36.305,
-  "regularMarketChangePercent": 0.652,
-  "fulldayPrice": 36.305,
-  "fulldayChange": 0.235,
-  "fulldayChangePercent": 0.652,
-  "fiftyTwoWeekHigh": 36.48,
-  "fiftyTwoWeekLow": 28.135,
-  "regularMarketDayHigh": 36.445,
-  "regularMarketDayLow": 36.25,
-  "regularMarketVolume": 9204,
+  "regularMarketPrice": 36.76,
+  "regularMarketChangePercent": 0.506,
+  "fulldayPrice": 36.76,
+  "fulldayChange": 0.185,
+  "fulldayChangePercent": 0.506,
+  "fiftyTwoWeekHigh": 37.235,
+  "fiftyTwoWeekLow": 29.4,
+  "regularMarketDayHigh": 36.76,
+  "regularMarketDayLow": 36.535,
+  "regularMarketVolume": 22132,
   "longName": "Invesco RAFI All-World Fundamental Value UCITS ETF",
   "shortName": "Inv.Mkts3-RA.Al.Wrld.Val.U.ETFR",
-  "chartPreviousClose": 21.45,
+  "chartPreviousClose": 21.855,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-10-09T07:00:00+02:00",
-      "end": "2026-10-09T09:00:00+02:00"
+      "start": "2026-12-01T07:00:00+01:00",
+      "end": "2026-12-01T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-10-09T09:00:00+02:00",
-      "end": "2026-10-09T17:30:00+02:00"
+      "start": "2026-12-01T09:00:00+01:00",
+      "end": "2026-12-01T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-10-09T17:30:00+02:00",
-      "end": "2026-10-09T20:30:00+02:00"
+      "start": "2026-12-01T17:30:00+01:00",
+      "end": "2026-12-01T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,49 +56,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-04T22:00:00.000Z",
-      "pre_start": "2026-10-05T05:00:00.000Z",
-      "pre_end": "2026-10-05T07:00:00.000Z",
-      "start": "2026-10-05T07:00:00.000Z",
-      "end": "2026-10-05T15:30:00.000Z",
-      "post_start": "2026-10-05T15:30:00.000Z",
-      "post_end": "2026-10-05T18:30:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-05T22:00:00.000Z",
-      "pre_start": "2026-10-06T05:00:00.000Z",
-      "pre_end": "2026-10-06T07:00:00.000Z",
-      "start": "2026-10-06T07:00:00.000Z",
-      "end": "2026-10-06T15:30:00.000Z",
-      "post_start": "2026-10-06T15:30:00.000Z",
-      "post_end": "2026-10-06T18:30:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-06T22:00:00.000Z",
-      "pre_start": "2026-10-07T05:00:00.000Z",
-      "pre_end": "2026-10-07T07:00:00.000Z",
-      "start": "2026-10-07T07:00:00.000Z",
-      "end": "2026-10-07T15:30:00.000Z",
-      "post_start": "2026-10-07T15:30:00.000Z",
-      "post_end": "2026-10-07T18:30:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-07T22:00:00.000Z",
-      "pre_start": "2026-10-08T05:00:00.000Z",
-      "pre_end": "2026-10-08T07:00:00.000Z",
-      "start": "2026-10-08T07:00:00.000Z",
-      "end": "2026-10-08T15:30:00.000Z",
-      "post_start": "2026-10-08T15:30:00.000Z",
-      "post_end": "2026-10-08T18:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-08T22:00:00.000Z",
-      "pre_start": "2026-10-09T05:00:00.000Z",
-      "pre_end": "2026-10-09T07:00:00.000Z",
-      "start": "2026-10-09T07:00:00.000Z",
-      "end": "2026-10-09T15:30:00.000Z",
-      "post_start": "2026-10-09T15:30:00.000Z",
-      "post_end": "2026-10-09T18:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
     }
   ]
 }

@@ -1,0 +1,104 @@
+{
+  "currency": "USD",
+  "symbol": "IMTM",
+  "exchangeName": "PCX",
+  "fullExchangeName": "NYSEArca",
+  "instrumentType": "ETF",
+  "firstTradeDate": "2015-01-27T09:30:00-05:00",
+  "regularMarketTime": "2026-12-02T15:18:31-05:00",
+  "hasPrePostMarketData": true,
+  "gmtoffset": -18000,
+  "timezone": "EST",
+  "exchangeTimezoneName": "America/New_York",
+  "regularMarketPrice": 48.51,
+  "regularMarketChangePercent": 1.02,
+  "fulldayPrice": 48.51,
+  "fulldayChange": 0.49,
+  "fulldayChangePercent": 1.02,
+  "fiftyTwoWeekHigh": 54.792,
+  "fiftyTwoWeekLow": 45.15,
+  "regularMarketDayHigh": 48.528,
+  "regularMarketDayLow": 48.14,
+  "regularMarketVolume": 183528,
+  "longName": "iShares MSCI Intl Momentum Factor ETF",
+  "shortName": "iShares MSCI Intl Momentum Fact",
+  "chartPreviousClose": 38.37,
+  "priceHint": 2,
+  "currentTradingPeriod": {
+    "pre": {
+      "start": "2026-12-02T04:00:00-05:00",
+      "end": "2026-12-02T09:30:00-05:00"
+    },
+    "regular": {
+      "start": "2026-12-02T09:30:00-05:00",
+      "end": "2026-12-02T16:00:00-05:00"
+    },
+    "post": {
+      "start": "2026-12-02T16:00:00-05:00",
+      "end": "2026-12-02T20:00:00-05:00"
+    }
+  },
+  "dataGranularity": "1d",
+  "range": "5y",
+  "validRanges": [
+    "1d",
+    "5d",
+    "1mo",
+    "3mo",
+    "6mo",
+    "1y",
+    "2y",
+    "5y",
+    "10y",
+    "ytd",
+    "max"
+  ],
+  "YF repair?": false,
+  "tradingPeriods": [
+    {
+      "Date": "2026-11-25T05:00:00.000Z",
+      "pre_start": "2026-11-25T09:00:00.000Z",
+      "pre_end": "2026-11-25T14:30:00.000Z",
+      "start": "2026-11-25T14:30:00.000Z",
+      "end": "2026-11-25T21:00:00.000Z",
+      "post_start": "2026-11-25T21:00:00.000Z",
+      "post_end": "2026-11-26T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-11-27T05:00:00.000Z",
+      "pre_start": "2026-11-27T09:00:00.000Z",
+      "pre_end": "2026-11-27T14:30:00.000Z",
+      "start": "2026-11-27T14:30:00.000Z",
+      "end": "2026-11-27T18:00:00.000Z",
+      "post_start": "2026-11-27T18:00:00.000Z",
+      "post_end": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-11-30T05:00:00.000Z",
+      "pre_start": "2026-11-30T09:00:00.000Z",
+      "pre_end": "2026-11-30T14:30:00.000Z",
+      "start": "2026-11-30T14:30:00.000Z",
+      "end": "2026-11-30T21:00:00.000Z",
+      "post_start": "2026-11-30T21:00:00.000Z",
+      "post_end": "2026-12-01T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-01T05:00:00.000Z",
+      "pre_start": "2026-12-01T09:00:00.000Z",
+      "pre_end": "2026-12-01T14:30:00.000Z",
+      "start": "2026-12-01T14:30:00.000Z",
+      "end": "2026-12-01T21:00:00.000Z",
+      "post_start": "2026-12-01T21:00:00.000Z",
+      "post_end": "2026-12-02T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-02T05:00:00.000Z",
+      "pre_start": "2026-12-02T09:00:00.000Z",
+      "pre_end": "2026-12-02T14:30:00.000Z",
+      "start": "2026-12-02T14:30:00.000Z",
+      "end": "2026-12-02T21:00:00.000Z",
+      "post_start": "2026-12-02T21:00:00.000Z",
+      "post_end": "2026-12-03T01:00:00.000Z"
+    }
+  ]
+}

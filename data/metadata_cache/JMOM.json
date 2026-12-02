@@ -1,0 +1,104 @@
+{
+  "currency": "USD",
+  "symbol": "JMOM",
+  "exchangeName": "PCX",
+  "fullExchangeName": "NYSEArca",
+  "instrumentType": "ETF",
+  "firstTradeDate": "2017-11-09T09:30:00-05:00",
+  "regularMarketTime": "2026-12-02T15:19:25-05:00",
+  "hasPrePostMarketData": true,
+  "gmtoffset": -18000,
+  "timezone": "EST",
+  "exchangeTimezoneName": "America/New_York",
+  "regularMarketPrice": 77.97,
+  "regularMarketChangePercent": 0.193,
+  "fulldayPrice": 77.97,
+  "fulldayChange": 0.15,
+  "fulldayChangePercent": 0.193,
+  "fiftyTwoWeekHigh": 86.07,
+  "fiftyTwoWeekLow": 65.43,
+  "regularMarketDayHigh": 78.036,
+  "regularMarketDayLow": 77.38,
+  "regularMarketVolume": 140382,
+  "longName": "JPMorgan U.S. Momentum Factor ETF",
+  "shortName": "JPMorgan U.S. Momentum Factor E",
+  "chartPreviousClose": 47.35,
+  "priceHint": 2,
+  "currentTradingPeriod": {
+    "pre": {
+      "start": "2026-12-02T04:00:00-05:00",
+      "end": "2026-12-02T09:30:00-05:00"
+    },
+    "regular": {
+      "start": "2026-12-02T09:30:00-05:00",
+      "end": "2026-12-02T16:00:00-05:00"
+    },
+    "post": {
+      "start": "2026-12-02T16:00:00-05:00",
+      "end": "2026-12-02T20:00:00-05:00"
+    }
+  },
+  "dataGranularity": "1d",
+  "range": "5y",
+  "validRanges": [
+    "1d",
+    "5d",
+    "1mo",
+    "3mo",
+    "6mo",
+    "1y",
+    "2y",
+    "5y",
+    "10y",
+    "ytd",
+    "max"
+  ],
+  "YF repair?": false,
+  "tradingPeriods": [
+    {
+      "Date": "2026-11-25T05:00:00.000Z",
+      "pre_start": "2026-11-25T09:00:00.000Z",
+      "pre_end": "2026-11-25T14:30:00.000Z",
+      "start": "2026-11-25T14:30:00.000Z",
+      "end": "2026-11-25T21:00:00.000Z",
+      "post_start": "2026-11-25T21:00:00.000Z",
+      "post_end": "2026-11-26T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-11-27T05:00:00.000Z",
+      "pre_start": "2026-11-27T09:00:00.000Z",
+      "pre_end": "2026-11-27T14:30:00.000Z",
+      "start": "2026-11-27T14:30:00.000Z",
+      "end": "2026-11-27T18:00:00.000Z",
+      "post_start": "2026-11-27T18:00:00.000Z",
+      "post_end": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-11-30T05:00:00.000Z",
+      "pre_start": "2026-11-30T09:00:00.000Z",
+      "pre_end": "2026-11-30T14:30:00.000Z",
+      "start": "2026-11-30T14:30:00.000Z",
+      "end": "2026-11-30T21:00:00.000Z",
+      "post_start": "2026-11-30T21:00:00.000Z",
+      "post_end": "2026-12-01T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-01T05:00:00.000Z",
+      "pre_start": "2026-12-01T09:00:00.000Z",
+      "pre_end": "2026-12-01T14:30:00.000Z",
+      "start": "2026-12-01T14:30:00.000Z",
+      "end": "2026-12-01T21:00:00.000Z",
+      "post_start": "2026-12-01T21:00:00.000Z",
+      "post_end": "2026-12-02T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-02T05:00:00.000Z",
+      "pre_start": "2026-12-02T09:00:00.000Z",
+      "pre_end": "2026-12-02T14:30:00.000Z",
+      "start": "2026-12-02T14:30:00.000Z",
+      "end": "2026-12-02T21:00:00.000Z",
+      "post_start": "2026-12-02T21:00:00.000Z",
+      "post_end": "2026-12-03T01:00:00.000Z"
+    }
+  ]
+}

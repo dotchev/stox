@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2016-04-18T09:00:00+02:00",
-  "regularMarketTime": "2026-10-09T17:36:11+02:00",
+  "regularMarketTime": "2026-12-01T17:35:59+01:00",
   "hasPrePostMarketData": false,
-  "gmtoffset": 7200,
-  "timezone": "CEST",
+  "gmtoffset": 3600,
+  "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 69.65,
-  "regularMarketChangePercent": 1.887,
-  "fulldayPrice": 69.65,
-  "fulldayChange": 1.29,
-  "fulldayChangePercent": 1.887,
+  "regularMarketPrice": 69.21,
+  "regularMarketChangePercent": 0.581,
+  "fulldayPrice": 69.21,
+  "fulldayChange": 0.4,
+  "fulldayChangePercent": 0.581,
   "fiftyTwoWeekHigh": 73.15,
-  "fiftyTwoWeekLow": 54.29,
-  "regularMarketDayHigh": 69.7,
-  "regularMarketDayLow": 69.08,
-  "regularMarketVolume": 7258,
+  "fiftyTwoWeekLow": 56.77,
+  "regularMarketDayHigh": 69.34,
+  "regularMarketDayLow": 68.72,
+  "regularMarketVolume": 4950,
   "longName": "Xtrackers MSCI World Materials UCITS ETF 1C",
   "shortName": "Xtr.(IE)-MSCI World Materials R",
-  "chartPreviousClose": 45.515,
+  "chartPreviousClose": 48.045,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-10-09T07:00:00+02:00",
-      "end": "2026-10-09T09:00:00+02:00"
+      "start": "2026-12-01T07:00:00+01:00",
+      "end": "2026-12-01T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-10-09T09:00:00+02:00",
-      "end": "2026-10-09T17:30:00+02:00"
+      "start": "2026-12-01T09:00:00+01:00",
+      "end": "2026-12-01T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-10-09T17:30:00+02:00",
-      "end": "2026-10-09T20:30:00+02:00"
+      "start": "2026-12-01T17:30:00+01:00",
+      "end": "2026-12-01T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,49 +56,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-04T22:00:00.000Z",
-      "pre_start": "2026-10-05T05:00:00.000Z",
-      "pre_end": "2026-10-05T07:00:00.000Z",
-      "start": "2026-10-05T07:00:00.000Z",
-      "end": "2026-10-05T15:30:00.000Z",
-      "post_start": "2026-10-05T15:30:00.000Z",
-      "post_end": "2026-10-05T18:30:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-05T22:00:00.000Z",
-      "pre_start": "2026-10-06T05:00:00.000Z",
-      "pre_end": "2026-10-06T07:00:00.000Z",
-      "start": "2026-10-06T07:00:00.000Z",
-      "end": "2026-10-06T15:30:00.000Z",
-      "post_start": "2026-10-06T15:30:00.000Z",
-      "post_end": "2026-10-06T18:30:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-06T22:00:00.000Z",
-      "pre_start": "2026-10-07T05:00:00.000Z",
-      "pre_end": "2026-10-07T07:00:00.000Z",
-      "start": "2026-10-07T07:00:00.000Z",
-      "end": "2026-10-07T15:30:00.000Z",
-      "post_start": "2026-10-07T15:30:00.000Z",
-      "post_end": "2026-10-07T18:30:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-07T22:00:00.000Z",
-      "pre_start": "2026-10-08T05:00:00.000Z",
-      "pre_end": "2026-10-08T07:00:00.000Z",
-      "start": "2026-10-08T07:00:00.000Z",
-      "end": "2026-10-08T15:30:00.000Z",
-      "post_start": "2026-10-08T15:30:00.000Z",
-      "post_end": "2026-10-08T18:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-08T22:00:00.000Z",
-      "pre_start": "2026-10-09T05:00:00.000Z",
-      "pre_end": "2026-10-09T07:00:00.000Z",
-      "start": "2026-10-09T07:00:00.000Z",
-      "end": "2026-10-09T15:30:00.000Z",
-      "post_start": "2026-10-09T15:30:00.000Z",
-      "post_end": "2026-10-09T18:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2021-10-29T09:00:00+02:00",
-  "regularMarketTime": "2026-10-09T17:36:13+02:00",
+  "regularMarketTime": "2026-12-01T17:35:49+01:00",
   "hasPrePostMarketData": false,
-  "gmtoffset": 7200,
-  "timezone": "CEST",
+  "gmtoffset": 3600,
+  "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 8.728,
-  "regularMarketChangePercent": 0.38,
-  "fulldayPrice": 8.728,
-  "fulldayChange": 0.033,
-  "fulldayChangePercent": 0.38,
-  "fiftyTwoWeekHigh": 8.811,
-  "fiftyTwoWeekLow": 6.165,
-  "regularMarketDayHigh": 8.758,
-  "regularMarketDayLow": 8.728,
-  "regularMarketVolume": 60987,
+  "regularMarketPrice": 8.725,
+  "regularMarketChangePercent": 0.449,
+  "fulldayPrice": 8.725,
+  "fulldayChange": 0.039,
+  "fulldayChangePercent": 0.449,
+  "fiftyTwoWeekHigh": 8.938,
+  "fiftyTwoWeekLow": 6.628,
+  "regularMarketDayHigh": 8.734,
+  "regularMarketDayLow": 8.688,
+  "regularMarketVolume": 832523,
   "longName": "iShares MSCI World Value Factor Advaced UCITS ETF USD (Acc)",
   "shortName": "iShs4-MSCI Wld Val.Fact.Adv.UER",
-  "chartPreviousClose": 4.269,
+  "chartPreviousClose": 4.369,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-10-09T07:00:00+02:00",
-      "end": "2026-10-09T09:00:00+02:00"
+      "start": "2026-12-01T07:00:00+01:00",
+      "end": "2026-12-01T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-10-09T09:00:00+02:00",
-      "end": "2026-10-09T17:30:00+02:00"
+      "start": "2026-12-01T09:00:00+01:00",
+      "end": "2026-12-01T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-10-09T17:30:00+02:00",
-      "end": "2026-10-09T20:30:00+02:00"
+      "start": "2026-12-01T17:30:00+01:00",
+      "end": "2026-12-01T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -49,55 +49,36 @@
     "1y",
     "2y",
     "5y",
+    "10y",
     "ytd",
     "max"
   ],
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-04T22:00:00.000Z",
-      "pre_start": "2026-10-05T05:00:00.000Z",
-      "pre_end": "2026-10-05T07:00:00.000Z",
-      "start": "2026-10-05T07:00:00.000Z",
-      "end": "2026-10-05T15:30:00.000Z",
-      "post_start": "2026-10-05T15:30:00.000Z",
-      "post_end": "2026-10-05T18:30:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-05T22:00:00.000Z",
-      "pre_start": "2026-10-06T05:00:00.000Z",
-      "pre_end": "2026-10-06T07:00:00.000Z",
-      "start": "2026-10-06T07:00:00.000Z",
-      "end": "2026-10-06T15:30:00.000Z",
-      "post_start": "2026-10-06T15:30:00.000Z",
-      "post_end": "2026-10-06T18:30:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-06T22:00:00.000Z",
-      "pre_start": "2026-10-07T05:00:00.000Z",
-      "pre_end": "2026-10-07T07:00:00.000Z",
-      "start": "2026-10-07T07:00:00.000Z",
-      "end": "2026-10-07T15:30:00.000Z",
-      "post_start": "2026-10-07T15:30:00.000Z",
-      "post_end": "2026-10-07T18:30:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-07T22:00:00.000Z",
-      "pre_start": "2026-10-08T05:00:00.000Z",
-      "pre_end": "2026-10-08T07:00:00.000Z",
-      "start": "2026-10-08T07:00:00.000Z",
-      "end": "2026-10-08T15:30:00.000Z",
-      "post_start": "2026-10-08T15:30:00.000Z",
-      "post_end": "2026-10-08T18:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-08T22:00:00.000Z",
-      "pre_start": "2026-10-09T05:00:00.000Z",
-      "pre_end": "2026-10-09T07:00:00.000Z",
-      "start": "2026-10-09T07:00:00.000Z",
-      "end": "2026-10-09T15:30:00.000Z",
-      "post_start": "2026-10-09T15:30:00.000Z",
-      "post_end": "2026-10-09T18:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z"
     }
   ]
 }

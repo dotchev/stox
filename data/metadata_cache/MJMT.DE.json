@@ -1,0 +1,84 @@
+{
+  "currency": "EUR",
+  "symbol": "MJMT.DE",
+  "exchangeName": "GER",
+  "fullExchangeName": "XETRA",
+  "instrumentType": "ETF",
+  "firstTradeDate": "2018-04-03T09:00:00+02:00",
+  "regularMarketTime": "2026-12-02T17:36:06+01:00",
+  "hasPrePostMarketData": false,
+  "gmtoffset": 3600,
+  "timezone": "CET",
+  "exchangeTimezoneName": "Europe/Berlin",
+  "regularMarketPrice": 147.44,
+  "regularMarketChangePercent": 1.042,
+  "fulldayPrice": 147.44,
+  "fulldayChange": 1.52,
+  "fulldayChangePercent": 1.042,
+  "fiftyTwoWeekHigh": 153.82,
+  "fiftyTwoWeekLow": 129.34,
+  "regularMarketDayHigh": 147.68,
+  "regularMarketDayLow": 145.96,
+  "regularMarketVolume": 841,
+  "longName": "Amundi Index Solutions - Amundi MSCI Europe Momentum Factor UCITS ETF-C",
+  "shortName": "AIS-Amundi MSCI EUR.Moment.FA.N",
+  "chartPreviousClose": 90.61,
+  "priceHint": 2,
+  "currentTradingPeriod": {
+    "pre": {
+      "start": "2026-12-02T07:00:00+01:00",
+      "end": "2026-12-02T09:00:00+01:00"
+    },
+    "regular": {
+      "start": "2026-12-02T09:00:00+01:00",
+      "end": "2026-12-02T17:30:00+01:00"
+    },
+    "post": {
+      "start": "2026-12-02T17:30:00+01:00",
+      "end": "2026-12-02T20:30:00+01:00"
+    }
+  },
+  "dataGranularity": "1d",
+  "range": "5y",
+  "validRanges": [
+    "1d",
+    "5d",
+    "1mo",
+    "3mo",
+    "6mo",
+    "1y",
+    "2y",
+    "5y",
+    "10y",
+    "ytd",
+    "max"
+  ],
+  "YF repair?": false,
+  "tradingPeriods": [
+    {
+      "Date": "2026-11-25T23:00:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-11-26T23:00:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-11-29T23:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-11-30T23:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-01T23:00:00.000Z",
+      "start": "2026-12-02T08:00:00.000Z",
+      "end": "2026-12-02T16:30:00.000Z"
+    }
+  ]
+}

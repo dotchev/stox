@@ -5,37 +5,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2006-02-06T09:30:00-05:00",
-  "regularMarketTime": "2026-11-13T16:00:00-05:00",
+  "regularMarketTime": "2026-12-01T15:36:50-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 150.55,
-  "regularMarketChangePercent": -0.43,
-  "fulldayPrice": 150.55,
-  "fulldayChange": -2.1,
-  "fulldayChangePercent": -1.389,
+  "regularMarketPrice": 160.81,
+  "regularMarketChangePercent": 0.343,
+  "fulldayPrice": 160.81,
+  "fulldayChange": 0.55,
+  "fulldayChangePercent": 0.343,
   "fiftyTwoWeekHigh": 169.89,
-  "fiftyTwoWeekLow": 113.06,
-  "regularMarketDayHigh": 151.29,
-  "regularMarketDayLow": 148.17,
-  "regularMarketVolume": 7642602,
+  "fiftyTwoWeekLow": 117.72,
+  "regularMarketDayHigh": 161.675,
+  "regularMarketDayLow": 158.31,
+  "regularMarketVolume": 5274554,
   "longName": "State Street SPDR S&P Biotech ETF",
   "shortName": "State Street SPDR S&P Biotech E",
-  "chartPreviousClose": 126.54,
+  "chartPreviousClose": 112.13,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-11-13T09:30:00-05:00",
-      "start": "2026-11-13T04:00:00-05:00"
+      "end": "2026-12-01T09:30:00-05:00",
+      "start": "2026-12-01T04:00:00-05:00"
     },
     "regular": {
-      "end": "2026-11-13T16:00:00-05:00",
-      "start": "2026-11-13T09:30:00-05:00"
+      "end": "2026-12-01T16:00:00-05:00",
+      "start": "2026-12-01T09:30:00-05:00"
     },
     "post": {
-      "end": "2026-11-13T20:00:00-05:00",
-      "start": "2026-11-13T16:00:00-05:00"
+      "end": "2026-12-01T20:00:00-05:00",
+      "start": "2026-12-01T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,49 +56,49 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-09T05:00:00.000Z",
-      "pre_start": "2026-11-09T09:00:00.000Z",
-      "pre_end": "2026-11-09T14:30:00.000Z",
-      "start": "2026-11-09T14:30:00.000Z",
-      "end": "2026-11-09T21:00:00.000Z",
-      "post_start": "2026-11-09T21:00:00.000Z",
-      "post_end": "2026-11-10T01:00:00.000Z"
+      "Date": "2026-11-24T05:00:00.000Z",
+      "pre_start": "2026-11-24T09:00:00.000Z",
+      "pre_end": "2026-11-24T14:30:00.000Z",
+      "start": "2026-11-24T14:30:00.000Z",
+      "end": "2026-11-24T21:00:00.000Z",
+      "post_start": "2026-11-24T21:00:00.000Z",
+      "post_end": "2026-11-25T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-10T05:00:00.000Z",
-      "pre_start": "2026-11-10T09:00:00.000Z",
-      "pre_end": "2026-11-10T14:30:00.000Z",
-      "start": "2026-11-10T14:30:00.000Z",
-      "end": "2026-11-10T21:00:00.000Z",
-      "post_start": "2026-11-10T21:00:00.000Z",
-      "post_end": "2026-11-11T01:00:00.000Z"
+      "Date": "2026-11-25T05:00:00.000Z",
+      "pre_start": "2026-11-25T09:00:00.000Z",
+      "pre_end": "2026-11-25T14:30:00.000Z",
+      "start": "2026-11-25T14:30:00.000Z",
+      "end": "2026-11-25T21:00:00.000Z",
+      "post_start": "2026-11-25T21:00:00.000Z",
+      "post_end": "2026-11-26T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-11T05:00:00.000Z",
-      "pre_start": "2026-11-11T09:00:00.000Z",
-      "pre_end": "2026-11-11T14:30:00.000Z",
-      "start": "2026-11-11T14:30:00.000Z",
-      "end": "2026-11-11T21:00:00.000Z",
-      "post_start": "2026-11-11T21:00:00.000Z",
-      "post_end": "2026-11-12T01:00:00.000Z"
+      "Date": "2026-11-27T05:00:00.000Z",
+      "pre_start": "2026-11-27T09:00:00.000Z",
+      "pre_end": "2026-11-27T14:30:00.000Z",
+      "start": "2026-11-27T14:30:00.000Z",
+      "end": "2026-11-27T18:00:00.000Z",
+      "post_start": "2026-11-27T18:00:00.000Z",
+      "post_end": "2026-11-28T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-12T05:00:00.000Z",
-      "pre_start": "2026-11-12T09:00:00.000Z",
-      "pre_end": "2026-11-12T14:30:00.000Z",
-      "start": "2026-11-12T14:30:00.000Z",
-      "end": "2026-11-12T21:00:00.000Z",
-      "post_start": "2026-11-12T21:00:00.000Z",
-      "post_end": "2026-11-13T01:00:00.000Z"
+      "Date": "2026-11-30T05:00:00.000Z",
+      "pre_start": "2026-11-30T09:00:00.000Z",
+      "pre_end": "2026-11-30T14:30:00.000Z",
+      "start": "2026-11-30T14:30:00.000Z",
+      "end": "2026-11-30T21:00:00.000Z",
+      "post_start": "2026-11-30T21:00:00.000Z",
+      "post_end": "2026-12-01T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-13T05:00:00.000Z",
-      "pre_start": "2026-11-13T09:00:00.000Z",
-      "pre_end": "2026-11-13T14:30:00.000Z",
-      "start": "2026-11-13T14:30:00.000Z",
-      "end": "2026-11-13T21:00:00.000Z",
-      "post_start": "2026-11-13T21:00:00.000Z",
-      "post_end": "2026-11-14T01:00:00.000Z"
+      "Date": "2026-12-01T05:00:00.000Z",
+      "pre_start": "2026-12-01T09:00:00.000Z",
+      "pre_end": "2026-12-01T14:30:00.000Z",
+      "start": "2026-12-01T14:30:00.000Z",
+      "end": "2026-12-01T21:00:00.000Z",
+      "post_start": "2026-12-01T21:00:00.000Z",
+      "post_end": "2026-12-02T01:00:00.000Z"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2019-07-22T09:00:00+02:00",
-  "regularMarketTime": "2026-10-09T17:36:08+02:00",
+  "regularMarketTime": "2026-12-01T17:36:11+01:00",
   "hasPrePostMarketData": false,
-  "gmtoffset": 7200,
-  "timezone": "CEST",
+  "gmtoffset": 3600,
+  "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 148.24,
-  "regularMarketChangePercent": 1.841,
-  "fulldayPrice": 148.24,
-  "fulldayChange": 2.68,
-  "fulldayChangePercent": 1.841,
+  "regularMarketPrice": 131.45,
+  "regularMarketChangePercent": -0.642,
+  "fulldayPrice": 131.45,
+  "fulldayChange": -0.85,
+  "fulldayChangePercent": -0.642,
   "fiftyTwoWeekHigh": 183.81,
-  "fiftyTwoWeekLow": 132.34,
-  "regularMarketDayHigh": 148.42,
-  "regularMarketDayLow": 147.52,
-  "regularMarketVolume": 6103,
+  "fiftyTwoWeekLow": 124.11,
+  "regularMarketDayHigh": 133.31,
+  "regularMarketDayLow": 131.13,
+  "regularMarketVolume": 29130,
   "longName": "Amundi Physical Gold ETC C",
   "shortName": "Amundi Physical Metals PLC    E",
-  "chartPreviousClose": 60.5,
+  "chartPreviousClose": 62.765,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-10-09T07:00:00+02:00",
-      "end": "2026-10-09T09:00:00+02:00"
+      "end": "2026-12-01T09:00:00+01:00",
+      "start": "2026-12-01T07:00:00+01:00"
     },
     "regular": {
-      "start": "2026-10-09T09:00:00+02:00",
-      "end": "2026-10-09T17:30:00+02:00"
+      "end": "2026-12-01T17:30:00+01:00",
+      "start": "2026-12-01T09:00:00+01:00"
     },
     "post": {
-      "start": "2026-10-09T17:30:00+02:00",
-      "end": "2026-10-09T20:30:00+02:00"
+      "end": "2026-12-01T20:30:00+01:00",
+      "start": "2026-12-01T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,49 +56,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-04T22:00:00.000Z",
-      "pre_start": "2026-10-05T05:00:00.000Z",
-      "pre_end": "2026-10-05T07:00:00.000Z",
-      "start": "2026-10-05T07:00:00.000Z",
-      "end": "2026-10-05T15:30:00.000Z",
-      "post_start": "2026-10-05T15:30:00.000Z",
-      "post_end": "2026-10-05T18:30:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-05T22:00:00.000Z",
-      "pre_start": "2026-10-06T05:00:00.000Z",
-      "pre_end": "2026-10-06T07:00:00.000Z",
-      "start": "2026-10-06T07:00:00.000Z",
-      "end": "2026-10-06T15:30:00.000Z",
-      "post_start": "2026-10-06T15:30:00.000Z",
-      "post_end": "2026-10-06T18:30:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-06T22:00:00.000Z",
-      "pre_start": "2026-10-07T05:00:00.000Z",
-      "pre_end": "2026-10-07T07:00:00.000Z",
-      "start": "2026-10-07T07:00:00.000Z",
-      "end": "2026-10-07T15:30:00.000Z",
-      "post_start": "2026-10-07T15:30:00.000Z",
-      "post_end": "2026-10-07T18:30:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-07T22:00:00.000Z",
-      "pre_start": "2026-10-08T05:00:00.000Z",
-      "pre_end": "2026-10-08T07:00:00.000Z",
-      "start": "2026-10-08T07:00:00.000Z",
-      "end": "2026-10-08T15:30:00.000Z",
-      "post_start": "2026-10-08T15:30:00.000Z",
-      "post_end": "2026-10-08T18:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z"
     },
     {
-      "Date": "2026-10-08T22:00:00.000Z",
-      "pre_start": "2026-10-09T05:00:00.000Z",
-      "pre_end": "2026-10-09T07:00:00.000Z",
-      "start": "2026-10-09T07:00:00.000Z",
-      "end": "2026-10-09T15:30:00.000Z",
-      "post_start": "2026-10-09T15:30:00.000Z",
-      "post_end": "2026-10-09T18:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z"
     }
   ]
 }

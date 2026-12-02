@@ -5,37 +5,37 @@
   "fullExchangeName": "LSE",
   "instrumentType": "ETF",
   "firstTradeDate": "2018-02-23T08:00:00+00:00",
-  "regularMarketTime": "2026-10-09T16:35:06+01:00",
+  "regularMarketTime": "2026-12-02T16:26:45+00:00",
   "hasPrePostMarketData": false,
-  "gmtoffset": 3600,
-  "timezone": "BST",
+  "gmtoffset": 0,
+  "timezone": "GMT",
   "exchangeTimezoneName": "Europe/London",
-  "regularMarketPrice": 14.192,
-  "regularMarketChangePercent": -0.533,
-  "fulldayPrice": 14.192,
-  "fulldayChange": -0.076,
-  "fulldayChangePercent": -0.533,
+  "regularMarketPrice": 11.707,
+  "regularMarketChangePercent": 0.472,
+  "fulldayPrice": 11.707,
+  "fulldayChange": 0.055,
+  "fulldayChangePercent": 0.472,
   "fiftyTwoWeekHigh": 15.418,
   "fiftyTwoWeekLow": 10.246,
-  "regularMarketDayHigh": 14.296,
-  "regularMarketDayLow": 14.142,
-  "regularMarketVolume": 26699,
+  "regularMarketDayHigh": 11.748,
+  "regularMarketDayLow": 11.57,
+  "regularMarketVolume": 313,
   "longName": "iShares Edge MSCI USA Momentum Factor UCITS ETF USD (Dist)",
   "shortName": "ISHARES IV PLC ISH USA MOMENTUM",
-  "chartPreviousClose": 8.241,
+  "chartPreviousClose": 8.335,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-10-09T08:00:00+01:00",
-      "start": "2026-10-09T07:15:00+01:00"
+      "start": "2026-12-02T07:15:00+00:00",
+      "end": "2026-12-02T08:00:00+00:00"
     },
     "regular": {
-      "end": "2026-10-09T16:30:00+01:00",
-      "start": "2026-10-09T08:00:00+01:00"
+      "start": "2026-12-02T08:00:00+00:00",
+      "end": "2026-12-02T16:30:00+00:00"
     },
     "post": {
-      "end": "2026-10-09T17:15:00+01:00",
-      "start": "2026-10-09T16:30:00+01:00"
+      "start": "2026-12-02T16:30:00+00:00",
+      "end": "2026-12-02T17:15:00+00:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,49 +56,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-04T23:00:00.000Z",
-      "pre_start": "2026-10-05T06:15:00.000Z",
-      "pre_end": "2026-10-05T07:00:00.000Z",
-      "start": "2026-10-05T07:00:00.000Z",
-      "end": "2026-10-05T15:30:00.000Z",
-      "post_start": "2026-10-05T15:30:00.000Z",
-      "post_end": "2026-10-05T16:15:00.000Z"
+      "Date": "2026-11-26T00:00:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-05T23:00:00.000Z",
-      "pre_start": "2026-10-06T06:15:00.000Z",
-      "pre_end": "2026-10-06T07:00:00.000Z",
-      "start": "2026-10-06T07:00:00.000Z",
-      "end": "2026-10-06T15:30:00.000Z",
-      "post_start": "2026-10-06T15:30:00.000Z",
-      "post_end": "2026-10-06T16:15:00.000Z"
+      "Date": "2026-11-27T00:00:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-06T23:00:00.000Z",
-      "pre_start": "2026-10-07T06:15:00.000Z",
-      "pre_end": "2026-10-07T07:00:00.000Z",
-      "start": "2026-10-07T07:00:00.000Z",
-      "end": "2026-10-07T15:30:00.000Z",
-      "post_start": "2026-10-07T15:30:00.000Z",
-      "post_end": "2026-10-07T16:15:00.000Z"
+      "Date": "2026-11-30T00:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-07T23:00:00.000Z",
-      "pre_start": "2026-10-08T06:15:00.000Z",
-      "pre_end": "2026-10-08T07:00:00.000Z",
-      "start": "2026-10-08T07:00:00.000Z",
-      "end": "2026-10-08T15:30:00.000Z",
-      "post_start": "2026-10-08T15:30:00.000Z",
-      "post_end": "2026-10-08T16:15:00.000Z"
+      "Date": "2026-12-01T00:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-08T23:00:00.000Z",
-      "pre_start": "2026-10-09T06:15:00.000Z",
-      "pre_end": "2026-10-09T07:00:00.000Z",
-      "start": "2026-10-09T07:00:00.000Z",
-      "end": "2026-10-09T15:30:00.000Z",
-      "post_start": "2026-10-09T15:30:00.000Z",
-      "post_end": "2026-10-09T16:15:00.000Z"
+      "Date": "2026-12-02T00:00:00.000Z",
+      "start": "2026-12-02T08:00:00.000Z",
+      "end": "2026-12-02T16:30:00.000Z"
     }
   ]
 }

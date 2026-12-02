@@ -5,37 +5,37 @@
   "fullExchangeName": "Milan",
   "instrumentType": "ETF",
   "firstTradeDate": "2022-04-11T09:00:00+02:00",
-  "regularMarketTime": "2026-10-09T17:26:34+02:00",
+  "regularMarketTime": "2026-12-01T17:35:10+01:00",
   "hasPrePostMarketData": false,
-  "gmtoffset": 7200,
-  "timezone": "CEST",
+  "gmtoffset": 3600,
+  "timezone": "CET",
   "exchangeTimezoneName": "Europe/Rome",
-  "regularMarketPrice": 7.344,
-  "regularMarketChangePercent": 0.81,
-  "fulldayPrice": 7.344,
-  "fulldayChange": 0.059,
-  "fulldayChangePercent": 0.81,
-  "fiftyTwoWeekHigh": 7.337,
-  "fiftyTwoWeekLow": 4.728,
-  "regularMarketDayHigh": 7.337,
-  "regularMarketDayLow": 7.212,
-  "regularMarketVolume": 2395,
+  "regularMarketPrice": 7.262,
+  "regularMarketChangePercent": 1.923,
+  "fulldayPrice": 7.262,
+  "fulldayChange": 0.137,
+  "fulldayChangePercent": 1.923,
+  "fiftyTwoWeekHigh": 7.8,
+  "fiftyTwoWeekLow": 4.815,
+  "regularMarketDayHigh": 7.262,
+  "regularMarketDayLow": 7.138,
+  "regularMarketVolume": 9219,
   "longName": "iShares MSCI World Energy Sector Advanced UCITS ETF USD Inc",
   "shortName": "iShares MSCI World Energy Secto",
   "chartPreviousClose": 4.51,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-10-09T08:00:00+02:00",
-      "end": "2026-10-09T09:00:00+02:00"
+      "end": "2026-12-01T09:00:00+01:00",
+      "start": "2026-12-01T08:00:00+01:00"
     },
     "regular": {
-      "start": "2026-10-09T09:00:00+02:00",
-      "end": "2026-10-09T17:30:00+02:00"
+      "end": "2026-12-01T17:30:00+01:00",
+      "start": "2026-12-01T09:00:00+01:00"
     },
     "post": {
-      "start": "2026-10-09T17:30:00+02:00",
-      "end": "2026-10-09T17:30:00+02:00"
+      "end": "2026-12-01T17:30:00+01:00",
+      "start": "2026-12-01T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,49 +55,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-04T22:00:00.000Z",
-      "pre_start": "2026-10-05T06:00:00.000Z",
-      "pre_end": "2026-10-05T07:00:00.000Z",
-      "start": "2026-10-05T07:00:00.000Z",
-      "end": "2026-10-05T15:30:00.000Z",
-      "post_start": "2026-10-05T15:30:00.000Z",
-      "post_end": "2026-10-05T15:30:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-05T22:00:00.000Z",
-      "pre_start": "2026-10-06T06:00:00.000Z",
-      "pre_end": "2026-10-06T07:00:00.000Z",
-      "start": "2026-10-06T07:00:00.000Z",
-      "end": "2026-10-06T15:30:00.000Z",
-      "post_start": "2026-10-06T15:30:00.000Z",
-      "post_end": "2026-10-06T15:30:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-06T22:00:00.000Z",
-      "pre_start": "2026-10-07T06:00:00.000Z",
-      "pre_end": "2026-10-07T07:00:00.000Z",
-      "start": "2026-10-07T07:00:00.000Z",
-      "end": "2026-10-07T15:30:00.000Z",
-      "post_start": "2026-10-07T15:30:00.000Z",
-      "post_end": "2026-10-07T15:30:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-07T22:00:00.000Z",
-      "pre_start": "2026-10-08T06:00:00.000Z",
-      "pre_end": "2026-10-08T07:00:00.000Z",
-      "start": "2026-10-08T07:00:00.000Z",
-      "end": "2026-10-08T15:30:00.000Z",
-      "post_start": "2026-10-08T15:30:00.000Z",
-      "post_end": "2026-10-08T15:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-08T22:00:00.000Z",
-      "pre_start": "2026-10-09T06:00:00.000Z",
-      "pre_end": "2026-10-09T07:00:00.000Z",
-      "start": "2026-10-09T07:00:00.000Z",
-      "end": "2026-10-09T15:30:00.000Z",
-      "post_start": "2026-10-09T15:30:00.000Z",
-      "post_end": "2026-10-09T15:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
     }
   ]
 }

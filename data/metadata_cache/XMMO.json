@@ -1,0 +1,104 @@
+{
+  "currency": "USD",
+  "symbol": "XMMO",
+  "exchangeName": "PCX",
+  "fullExchangeName": "NYSEArca",
+  "instrumentType": "ETF",
+  "firstTradeDate": "2005-03-03T09:30:00-05:00",
+  "regularMarketTime": "2026-12-02T15:18:54-05:00",
+  "hasPrePostMarketData": true,
+  "gmtoffset": -18000,
+  "timezone": "EST",
+  "exchangeTimezoneName": "America/New_York",
+  "regularMarketPrice": 135.95,
+  "regularMarketChangePercent": 0.719,
+  "fulldayPrice": 135.95,
+  "fulldayChange": 0.97,
+  "fulldayChangePercent": 0.719,
+  "fiftyTwoWeekHigh": 173.94,
+  "fiftyTwoWeekLow": 122.68,
+  "regularMarketDayHigh": 135.97,
+  "regularMarketDayLow": 134.27,
+  "regularMarketVolume": 240761,
+  "longName": "Invesco S&P MidCap Momentum ETF",
+  "shortName": "Invesco S&P MidCap Momentum ETF",
+  "chartPreviousClose": 89.68,
+  "priceHint": 2,
+  "currentTradingPeriod": {
+    "pre": {
+      "start": "2026-12-02T04:00:00-05:00",
+      "end": "2026-12-02T09:30:00-05:00"
+    },
+    "regular": {
+      "start": "2026-12-02T09:30:00-05:00",
+      "end": "2026-12-02T16:00:00-05:00"
+    },
+    "post": {
+      "start": "2026-12-02T16:00:00-05:00",
+      "end": "2026-12-02T20:00:00-05:00"
+    }
+  },
+  "dataGranularity": "1d",
+  "range": "5y",
+  "validRanges": [
+    "1d",
+    "5d",
+    "1mo",
+    "3mo",
+    "6mo",
+    "1y",
+    "2y",
+    "5y",
+    "10y",
+    "ytd",
+    "max"
+  ],
+  "YF repair?": false,
+  "tradingPeriods": [
+    {
+      "Date": "2026-11-25T05:00:00.000Z",
+      "pre_start": "2026-11-25T09:00:00.000Z",
+      "pre_end": "2026-11-25T14:30:00.000Z",
+      "start": "2026-11-25T14:30:00.000Z",
+      "end": "2026-11-25T21:00:00.000Z",
+      "post_start": "2026-11-25T21:00:00.000Z",
+      "post_end": "2026-11-26T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-11-27T05:00:00.000Z",
+      "pre_start": "2026-11-27T09:00:00.000Z",
+      "pre_end": "2026-11-27T14:30:00.000Z",
+      "start": "2026-11-27T14:30:00.000Z",
+      "end": "2026-11-27T18:00:00.000Z",
+      "post_start": "2026-11-27T18:00:00.000Z",
+      "post_end": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-11-30T05:00:00.000Z",
+      "pre_start": "2026-11-30T09:00:00.000Z",
+      "pre_end": "2026-11-30T14:30:00.000Z",
+      "start": "2026-11-30T14:30:00.000Z",
+      "end": "2026-11-30T21:00:00.000Z",
+      "post_start": "2026-11-30T21:00:00.000Z",
+      "post_end": "2026-12-01T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-01T05:00:00.000Z",
+      "pre_start": "2026-12-01T09:00:00.000Z",
+      "pre_end": "2026-12-01T14:30:00.000Z",
+      "start": "2026-12-01T14:30:00.000Z",
+      "end": "2026-12-01T21:00:00.000Z",
+      "post_start": "2026-12-01T21:00:00.000Z",
+      "post_end": "2026-12-02T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-02T05:00:00.000Z",
+      "pre_start": "2026-12-02T09:00:00.000Z",
+      "pre_end": "2026-12-02T14:30:00.000Z",
+      "start": "2026-12-02T14:30:00.000Z",
+      "end": "2026-12-02T21:00:00.000Z",
+      "post_start": "2026-12-02T21:00:00.000Z",
+      "post_end": "2026-12-03T01:00:00.000Z"
+    }
+  ]
+}

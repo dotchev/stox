@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2024-08-05T09:00:00+02:00",
-  "regularMarketTime": "2026-11-13T17:35:51+01:00",
+  "regularMarketTime": "2026-12-01T17:36:03+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 26.38,
-  "regularMarketChangePercent": -1.069,
-  "fulldayPrice": 26.38,
-  "fulldayChange": -0.285,
-  "fulldayChangePercent": -1.069,
+  "regularMarketPrice": 26.165,
+  "regularMarketChangePercent": 1.493,
+  "fulldayPrice": 26.165,
+  "fulldayChange": 0.385,
+  "fulldayChangePercent": 1.493,
   "fiftyTwoWeekHigh": 27.885,
-  "fiftyTwoWeekLow": 20.455,
-  "regularMarketDayHigh": 26.66,
-  "regularMarketDayLow": 26.38,
-  "regularMarketVolume": 710,
+  "fiftyTwoWeekLow": 21.025,
+  "regularMarketDayHigh": 26.165,
+  "regularMarketDayLow": 25.755,
+  "regularMarketVolume": 7,
   "longName": "First Trust US Momentum UCITS ETF Class A USD Acc",
   "shortName": "FTGF-FT US Momentum UCITS ETF R",
   "chartPreviousClose": 18.867,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-11-13T07:00:00+01:00",
-      "end": "2026-11-13T09:00:00+01:00"
+      "start": "2026-12-01T07:00:00+01:00",
+      "end": "2026-12-01T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-11-13T09:00:00+01:00",
-      "end": "2026-11-13T17:30:00+01:00"
+      "start": "2026-12-01T09:00:00+01:00",
+      "end": "2026-12-01T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-11-13T17:30:00+01:00",
-      "end": "2026-11-13T20:30:00+01:00"
+      "start": "2026-12-01T17:30:00+01:00",
+      "end": "2026-12-01T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,29 +55,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-08T23:00:00.000Z",
-      "start": "2026-11-09T08:00:00.000Z",
-      "end": "2026-11-09T16:30:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-09T23:00:00.000Z",
-      "start": "2026-11-10T08:00:00.000Z",
-      "end": "2026-11-10T16:30:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-10T23:00:00.000Z",
-      "start": "2026-11-11T08:00:00.000Z",
-      "end": "2026-11-11T16:30:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-11T23:00:00.000Z",
-      "start": "2026-11-12T08:00:00.000Z",
-      "end": "2026-11-12T16:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-12T23:00:00.000Z",
-      "start": "2026-11-13T08:00:00.000Z",
-      "end": "2026-11-13T16:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
     }
   ]
 }

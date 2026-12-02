@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2026-07-28T09:00:00+02:00",
-  "regularMarketTime": "2026-10-23T17:35:47+02:00",
+  "regularMarketTime": "2026-11-27T17:36:02+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 11.508,
-  "regularMarketChangePercent": 0.0,
-  "fulldayPrice": 11.508,
-  "fulldayChange": 0.0,
-  "fulldayChangePercent": 0.0,
+  "regularMarketPrice": 10.96,
+  "regularMarketChangePercent": 3.124,
+  "fulldayPrice": 10.96,
+  "fulldayChange": 0.332,
+  "fulldayChangePercent": 3.124,
   "fiftyTwoWeekHigh": 15.67,
-  "fiftyTwoWeekLow": 11.368,
-  "regularMarketDayHigh": 11.538,
-  "regularMarketDayLow": 11.368,
-  "regularMarketVolume": 146,
+  "fiftyTwoWeekLow": 9.654,
+  "regularMarketDayHigh": 10.96,
+  "regularMarketDayLow": 10.82,
+  "regularMarketVolume": 1930,
   "longName": "Global X Space Tech UCITS ETF",
   "shortName": "Gl.X ETFs-Gl.X Space Tech ETF R",
   "chartPreviousClose": 14.79,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-10-23T09:00:00+02:00",
-      "start": "2026-10-23T07:00:00+02:00"
+      "end": "2026-11-27T09:00:00+01:00",
+      "start": "2026-11-27T07:00:00+01:00"
     },
     "regular": {
-      "end": "2026-10-23T17:30:00+02:00",
-      "start": "2026-10-23T09:00:00+02:00"
+      "end": "2026-11-27T17:30:00+01:00",
+      "start": "2026-11-27T09:00:00+01:00"
     },
     "post": {
-      "end": "2026-10-23T20:30:00+02:00",
-      "start": "2026-10-23T17:30:00+02:00"
+      "end": "2026-11-27T20:30:00+01:00",
+      "start": "2026-11-27T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -45,35 +45,36 @@
     "5d",
     "1mo",
     "3mo",
+    "6mo",
     "ytd",
     "max"
   ],
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-10-18T22:00:00.000Z",
-      "end": "2026-10-19T15:30:00.000Z",
-      "start": "2026-10-19T07:00:00.000Z"
+      "Date": "2026-11-22T23:00:00.000Z",
+      "start": "2026-11-23T08:00:00.000Z",
+      "end": "2026-11-23T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-19T22:00:00.000Z",
-      "end": "2026-10-20T15:30:00.000Z",
-      "start": "2026-10-20T07:00:00.000Z"
+      "Date": "2026-11-23T23:00:00.000Z",
+      "start": "2026-11-24T08:00:00.000Z",
+      "end": "2026-11-24T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-20T22:00:00.000Z",
-      "end": "2026-10-21T15:30:00.000Z",
-      "start": "2026-10-21T07:00:00.000Z"
+      "Date": "2026-11-24T23:00:00.000Z",
+      "start": "2026-11-25T08:00:00.000Z",
+      "end": "2026-11-25T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-21T22:00:00.000Z",
-      "end": "2026-10-22T15:30:00.000Z",
-      "start": "2026-10-22T07:00:00.000Z"
+      "Date": "2026-11-25T23:00:00.000Z",
+      "start": "2026-11-26T08:00:00.000Z",
+      "end": "2026-11-26T16:30:00.000Z"
     },
     {
-      "Date": "2026-10-22T22:00:00.000Z",
-      "end": "2026-10-23T15:30:00.000Z",
-      "start": "2026-10-23T07:00:00.000Z"
+      "Date": "2026-11-26T23:00:00.000Z",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T16:30:00.000Z"
     }
   ]
 }
