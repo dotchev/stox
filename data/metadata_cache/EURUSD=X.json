@@ -5,37 +5,37 @@
   "fullExchangeName": "CCY",
   "instrumentType": "CURRENCY",
   "firstTradeDate": "2003-12-01T00:00:00+00:00",
-  "regularMarketTime": "2026-11-27T22:29:46+00:00",
+  "regularMarketTime": "2026-12-04T22:29:31+00:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 0,
   "timezone": "GMT",
   "exchangeTimezoneName": "Europe/London",
-  "regularMarketPrice": 1.0939,
-  "regularMarketChangePercent": -0.3282,
-  "fulldayPrice": 1.0939,
-  "fulldayChange": -0.0036,
-  "fulldayChangePercent": -0.3282,
+  "regularMarketPrice": 1.083,
+  "regularMarketChangePercent": 0.0758,
+  "fulldayPrice": 1.083,
+  "fulldayChange": 0.0008,
+  "fulldayChangePercent": 0.0758,
   "fiftyTwoWeekHigh": 1.2024,
-  "fiftyTwoWeekLow": 1.0884,
-  "regularMarketDayHigh": 1.0988,
-  "regularMarketDayLow": 1.0934,
+  "fiftyTwoWeekLow": 1.0792,
+  "regularMarketDayHigh": 1.0859,
+  "regularMarketDayLow": 1.0796,
   "regularMarketVolume": 0,
   "longName": "EUR/USD",
   "shortName": "EUR/USD",
-  "chartPreviousClose": 1.0562,
+  "chartPreviousClose": 1.0663,
   "priceHint": 4,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-11-27T00:00:00+00:00",
-      "end": "2026-11-27T00:00:00+00:00"
+      "start": "2026-12-04T00:00:00+00:00",
+      "end": "2026-12-04T00:00:00+00:00"
     },
     "regular": {
-      "start": "2026-11-27T00:00:00+00:00",
-      "end": "2026-11-27T23:59:00+00:00"
+      "start": "2026-12-04T00:00:00+00:00",
+      "end": "2026-12-04T23:59:00+00:00"
     },
     "post": {
-      "start": "2026-11-27T23:59:00+00:00",
-      "end": "2026-11-27T23:59:00+00:00"
+      "start": "2026-12-04T23:59:00+00:00",
+      "end": "2026-12-04T23:59:00+00:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,29 +56,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-23T00:00:00.000Z",
-      "end": "2026-11-23T23:59:00.000Z",
-      "start": "2026-11-23T00:00:00.000Z"
+      "Date": "2026-11-30T00:00:00.000Z",
+      "start": "2026-11-30T00:00:00.000Z",
+      "end": "2026-11-30T23:59:00.000Z"
     },
     {
-      "Date": "2026-11-24T00:00:00.000Z",
-      "end": "2026-11-24T23:59:00.000Z",
-      "start": "2026-11-24T00:00:00.000Z"
+      "Date": "2026-12-01T00:00:00.000Z",
+      "start": "2026-12-01T00:00:00.000Z",
+      "end": "2026-12-01T23:59:00.000Z"
     },
     {
-      "Date": "2026-11-25T00:00:00.000Z",
-      "end": "2026-11-25T23:59:00.000Z",
-      "start": "2026-11-25T00:00:00.000Z"
+      "Date": "2026-12-02T00:00:00.000Z",
+      "start": "2026-12-02T00:00:00.000Z",
+      "end": "2026-12-02T23:59:00.000Z"
     },
     {
-      "Date": "2026-11-26T00:00:00.000Z",
-      "end": "2026-11-26T23:59:00.000Z",
-      "start": "2026-11-26T00:00:00.000Z"
+      "Date": "2026-12-03T00:00:00.000Z",
+      "start": "2026-12-03T00:00:00.000Z",
+      "end": "2026-12-03T23:59:00.000Z"
     },
     {
-      "Date": "2026-11-27T00:00:00.000Z",
-      "end": "2026-11-27T23:59:00.000Z",
-      "start": "2026-11-27T00:00:00.000Z"
+      "Date": "2026-12-04T00:00:00.000Z",
+      "start": "2026-12-04T00:00:00.000Z",
+      "end": "2026-12-04T23:59:00.000Z"
     }
   ]
 }

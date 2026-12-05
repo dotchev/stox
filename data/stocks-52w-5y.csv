@@ -1,16 +1,16 @@
 symbol,name,currency,weeks,gmean,std,sharpe,t200
-TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,261,0.1969,0.0965,1.63,0.46
-ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,261,0.2806,0.1544,1.56,0.14
-CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,261,0.4626,0.3881,1.09,0.06
-VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,261,0.1578,0.1096,1.07,0.30
-XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,261,0.2751,0.2220,1.06,0.15
-SPY,State Street SPDR S&P 500 ETF Trust,USD,261,0.1638,0.1183,1.05,0.13
-QQQ,Invesco QQQ Trust,USD,261,0.2094,0.1732,0.98,0.10
-FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,261,0.1267,0.1591,0.54,0.94
-TOPT,iShares Top 20 U.S. Stocks ETF,USD,110,,,,0.05
-MAGS,Roundhill Magnificent Seven ETF,USD,190,,,,0.12
-QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,110,,,,0.02
-WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,106,,,,0.02
-AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,103,,,,0.01
-XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,178,,,,0.04
-JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,232,,,,0.01
+TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,261,0.1969,0.0965,1.63,0.64
+ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,261,0.2815,0.1532,1.58,0.11
+CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,261,0.4659,0.3849,1.11,0.06
+VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,261,0.1588,0.1081,1.10,0.39
+XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,261,0.2782,0.2185,1.09,0.27
+SPY,State Street SPDR S&P 500 ETF Trust,USD,261,0.1647,0.1172,1.06,0.12
+QQQ,Invesco QQQ Trust,USD,261,0.2112,0.1707,1.00,0.10
+FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,261,0.1284,0.1595,0.55,1.00
+TOPT,iShares Top 20 U.S. Stocks ETF,USD,111,,,,0.02
+MAGS,Roundhill Magnificent Seven ETF,USD,191,,,,0.10
+QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,111,,,,0.02
+WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,107,,,,0.05
+AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,104,,,,0.05
+XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,179,,,,0.10
+JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,233,,,,0.03
