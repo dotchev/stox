@@ -10,7 +10,7 @@ within its 5-year history. Empty if history < 200 days.
 
 Return Period: last 104 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-05 12:15 UTC_
+_Last updated: 2026-12-05 22:17 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
