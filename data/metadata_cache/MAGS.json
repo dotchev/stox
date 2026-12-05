@@ -5,37 +5,37 @@
   "fullExchangeName": "Cboe US",
   "instrumentType": "ETF",
   "firstTradeDate": "2023-04-11T09:30:00-04:00",
-  "regularMarketTime": "2026-11-27T13:00:00-05:00",
+  "regularMarketTime": "2026-12-04T16:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 66.53,
-  "regularMarketChangePercent": 2.259,
-  "fulldayPrice": 66.53,
-  "fulldayChange": 1.65,
-  "fulldayChangePercent": 2.536,
+  "regularMarketPrice": 65.4,
+  "regularMarketChangePercent": -2.475,
+  "fulldayPrice": 65.4,
+  "fulldayChange": -2.45,
+  "fulldayChangePercent": -3.653,
   "fiftyTwoWeekHigh": 74.775,
   "fiftyTwoWeekLow": 55.085,
-  "regularMarketDayHigh": 66.605,
-  "regularMarketDayLow": 65.569,
-  "regularMarketVolume": 4153831,
+  "regularMarketDayHigh": 66.82,
+  "regularMarketDayLow": 64.965,
+  "regularMarketVolume": 6551689,
   "longName": "Roundhill Magnificent Seven ETF",
   "shortName": "Roundhill Magnificent Seven ETF",
   "chartPreviousClose": 24.75,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-11-27T09:30:00-05:00",
-      "start": "2026-11-27T04:00:00-05:00"
+      "start": "2026-12-04T04:00:00-05:00",
+      "end": "2026-12-04T09:30:00-05:00"
     },
     "regular": {
-      "end": "2026-11-27T13:00:00-05:00",
-      "start": "2026-11-27T09:30:00-05:00"
+      "start": "2026-12-04T09:30:00-05:00",
+      "end": "2026-12-04T16:00:00-05:00"
     },
     "post": {
-      "end": "2026-11-27T20:00:00-05:00",
-      "start": "2026-11-27T13:00:00-05:00"
+      "start": "2026-12-04T16:00:00-05:00",
+      "end": "2026-12-04T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,49 +55,49 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-20T05:00:00.000Z",
-      "pre_start": "2026-11-20T09:00:00.000Z",
-      "pre_end": "2026-11-20T14:30:00.000Z",
-      "start": "2026-11-20T14:30:00.000Z",
-      "end": "2026-11-20T21:00:00.000Z",
-      "post_start": "2026-11-20T21:00:00.000Z",
-      "post_end": "2026-11-21T01:00:00.000Z"
+      "Date": "2026-11-30T05:00:00.000Z",
+      "pre_start": "2026-11-30T09:00:00.000Z",
+      "pre_end": "2026-11-30T14:30:00.000Z",
+      "start": "2026-11-30T14:30:00.000Z",
+      "end": "2026-11-30T21:00:00.000Z",
+      "post_start": "2026-11-30T21:00:00.000Z",
+      "post_end": "2026-12-01T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-23T05:00:00.000Z",
-      "pre_start": "2026-11-23T09:00:00.000Z",
-      "pre_end": "2026-11-23T14:30:00.000Z",
-      "start": "2026-11-23T14:30:00.000Z",
-      "end": "2026-11-23T21:00:00.000Z",
-      "post_start": "2026-11-23T21:00:00.000Z",
-      "post_end": "2026-11-24T01:00:00.000Z"
+      "Date": "2026-12-01T05:00:00.000Z",
+      "pre_start": "2026-12-01T09:00:00.000Z",
+      "pre_end": "2026-12-01T14:30:00.000Z",
+      "start": "2026-12-01T14:30:00.000Z",
+      "end": "2026-12-01T21:00:00.000Z",
+      "post_start": "2026-12-01T21:00:00.000Z",
+      "post_end": "2026-12-02T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-24T05:00:00.000Z",
-      "pre_start": "2026-11-24T09:00:00.000Z",
-      "pre_end": "2026-11-24T14:30:00.000Z",
-      "start": "2026-11-24T14:30:00.000Z",
-      "end": "2026-11-24T21:00:00.000Z",
-      "post_start": "2026-11-24T21:00:00.000Z",
-      "post_end": "2026-11-25T01:00:00.000Z"
+      "Date": "2026-12-02T05:00:00.000Z",
+      "pre_start": "2026-12-02T09:00:00.000Z",
+      "pre_end": "2026-12-02T14:30:00.000Z",
+      "start": "2026-12-02T14:30:00.000Z",
+      "end": "2026-12-02T21:00:00.000Z",
+      "post_start": "2026-12-02T21:00:00.000Z",
+      "post_end": "2026-12-03T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-25T05:00:00.000Z",
-      "pre_start": "2026-11-25T09:00:00.000Z",
-      "pre_end": "2026-11-25T14:30:00.000Z",
-      "start": "2026-11-25T14:30:00.000Z",
-      "end": "2026-11-25T21:00:00.000Z",
-      "post_start": "2026-11-25T21:00:00.000Z",
-      "post_end": "2026-11-26T01:00:00.000Z"
+      "Date": "2026-12-03T05:00:00.000Z",
+      "pre_start": "2026-12-03T09:00:00.000Z",
+      "pre_end": "2026-12-03T14:30:00.000Z",
+      "start": "2026-12-03T14:30:00.000Z",
+      "end": "2026-12-03T21:00:00.000Z",
+      "post_start": "2026-12-03T21:00:00.000Z",
+      "post_end": "2026-12-04T01:00:00.000Z"
     },
     {
-      "Date": "2026-11-27T05:00:00.000Z",
-      "pre_start": "2026-11-27T09:00:00.000Z",
-      "pre_end": "2026-11-27T14:30:00.000Z",
-      "start": "2026-11-27T14:30:00.000Z",
-      "end": "2026-11-27T18:00:00.000Z",
-      "post_start": "2026-11-27T18:00:00.000Z",
-      "post_end": "2026-11-28T01:00:00.000Z"
+      "Date": "2026-12-04T05:00:00.000Z",
+      "pre_start": "2026-12-04T09:00:00.000Z",
+      "pre_end": "2026-12-04T14:30:00.000Z",
+      "start": "2026-12-04T14:30:00.000Z",
+      "end": "2026-12-04T21:00:00.000Z",
+      "post_start": "2026-12-04T21:00:00.000Z",
+      "post_end": "2026-12-05T01:00:00.000Z"
     }
   ]
 }

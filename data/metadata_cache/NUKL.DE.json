@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2023-02-03T09:00:00+01:00",
-  "regularMarketTime": "2026-11-27T17:35:59+01:00",
+  "regularMarketTime": "2026-12-04T17:35:57+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 33.915,
-  "regularMarketChangePercent": 4.354,
-  "fulldayPrice": 33.915,
-  "fulldayChange": 1.415,
-  "fulldayChangePercent": 4.354,
+  "regularMarketPrice": 36.03,
+  "regularMarketChangePercent": -3.418,
+  "fulldayPrice": 36.03,
+  "fulldayChange": -1.275,
+  "fulldayChangePercent": -3.418,
   "fiftyTwoWeekHigh": 61.33,
   "fiftyTwoWeekLow": 30.78,
-  "regularMarketDayHigh": 34.39,
-  "regularMarketDayLow": 33.575,
-  "regularMarketVolume": 65521,
+  "regularMarketDayHigh": 36.6,
+  "regularMarketDayLow": 35.855,
+  "regularMarketVolume": 69078,
   "longName": "VanEck Uranium and Nuclear Technologies UCITS ETF A USD Acc",
   "shortName": "VanEck ETFs-Uran.Nuclear Tech.R",
   "chartPreviousClose": 19.372,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-11-27T07:00:00+01:00",
-      "end": "2026-11-27T09:00:00+01:00"
+      "start": "2026-12-04T07:00:00+01:00",
+      "end": "2026-12-04T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-11-27T09:00:00+01:00",
-      "end": "2026-11-27T17:30:00+01:00"
+      "start": "2026-12-04T09:00:00+01:00",
+      "end": "2026-12-04T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-11-27T17:30:00+01:00",
-      "end": "2026-11-27T20:30:00+01:00"
+      "start": "2026-12-04T17:30:00+01:00",
+      "end": "2026-12-04T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,29 +55,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-22T23:00:00.000Z",
-      "start": "2026-11-23T08:00:00.000Z",
-      "end": "2026-11-23T16:30:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-23T23:00:00.000Z",
-      "start": "2026-11-24T08:00:00.000Z",
-      "end": "2026-11-24T16:30:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-24T23:00:00.000Z",
-      "start": "2026-11-25T08:00:00.000Z",
-      "end": "2026-11-25T16:30:00.000Z"
+      "Date": "2026-12-01T23:00:00.000Z",
+      "start": "2026-12-02T08:00:00.000Z",
+      "end": "2026-12-02T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-25T23:00:00.000Z",
-      "start": "2026-11-26T08:00:00.000Z",
-      "end": "2026-11-26T16:30:00.000Z"
+      "Date": "2026-12-02T23:00:00.000Z",
+      "start": "2026-12-03T08:00:00.000Z",
+      "end": "2026-12-03T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-26T23:00:00.000Z",
-      "start": "2026-11-27T08:00:00.000Z",
-      "end": "2026-11-27T16:30:00.000Z"
+      "Date": "2026-12-03T23:00:00.000Z",
+      "start": "2026-12-04T08:00:00.000Z",
+      "end": "2026-12-04T16:30:00.000Z"
     }
   ]
 }

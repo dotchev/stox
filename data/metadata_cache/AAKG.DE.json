@@ -5,37 +5,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2024-04-22T09:00:00+02:00",
-  "regularMarketTime": "2026-11-27T17:36:00+01:00",
+  "regularMarketTime": "2026-12-04T17:35:54+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 7.115,
-  "regularMarketChangePercent": 1.224,
-  "fulldayPrice": 7.115,
-  "fulldayChange": 0.086,
-  "fulldayChangePercent": 1.224,
+  "regularMarketPrice": 7.834,
+  "regularMarketChangePercent": -2.707,
+  "fulldayPrice": 7.834,
+  "fulldayChange": -0.218,
+  "fulldayChangePercent": -2.707,
   "fiftyTwoWeekHigh": 9.733,
   "fiftyTwoWeekLow": 4.078,
-  "regularMarketDayHigh": 7.255,
-  "regularMarketDayLow": 7.005,
-  "regularMarketVolume": 27973,
+  "regularMarketDayHigh": 7.94,
+  "regularMarketDayLow": 7.684,
+  "regularMarketVolume": 19726,
   "longName": "ARK Genomic Revolution UCITS ETF Class A USD Accumulation",
   "shortName": "ARK Inv.UCITS-A.Gen.Rev.U.ETF R",
   "chartPreviousClose": 4.115,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-11-27T09:00:00+01:00",
-      "start": "2026-11-27T07:00:00+01:00"
+      "start": "2026-12-04T07:00:00+01:00",
+      "end": "2026-12-04T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-11-27T17:30:00+01:00",
-      "start": "2026-11-27T09:00:00+01:00"
+      "start": "2026-12-04T09:00:00+01:00",
+      "end": "2026-12-04T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-11-27T20:30:00+01:00",
-      "start": "2026-11-27T17:30:00+01:00"
+      "start": "2026-12-04T17:30:00+01:00",
+      "end": "2026-12-04T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,29 +55,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-22T23:00:00.000Z",
-      "end": "2026-11-23T16:30:00.000Z",
-      "start": "2026-11-23T08:00:00.000Z"
+      "Date": "2026-11-29T23:00:00.000Z",
+      "start": "2026-11-30T08:00:00.000Z",
+      "end": "2026-11-30T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-23T23:00:00.000Z",
-      "end": "2026-11-24T16:30:00.000Z",
-      "start": "2026-11-24T08:00:00.000Z"
+      "Date": "2026-11-30T23:00:00.000Z",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2026-12-01T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-24T23:00:00.000Z",
-      "end": "2026-11-25T16:30:00.000Z",
-      "start": "2026-11-25T08:00:00.000Z"
+      "Date": "2026-12-01T23:00:00.000Z",
+      "start": "2026-12-02T08:00:00.000Z",
+      "end": "2026-12-02T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-25T23:00:00.000Z",
-      "end": "2026-11-26T16:30:00.000Z",
-      "start": "2026-11-26T08:00:00.000Z"
+      "Date": "2026-12-02T23:00:00.000Z",
+      "start": "2026-12-03T08:00:00.000Z",
+      "end": "2026-12-03T16:30:00.000Z"
     },
     {
-      "Date": "2026-11-26T23:00:00.000Z",
-      "end": "2026-11-27T16:30:00.000Z",
-      "start": "2026-11-27T08:00:00.000Z"
+      "Date": "2026-12-03T23:00:00.000Z",
+      "start": "2026-12-04T08:00:00.000Z",
+      "end": "2026-12-04T16:30:00.000Z"
     }
   ]
 }
