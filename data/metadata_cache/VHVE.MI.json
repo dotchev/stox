@@ -5,37 +5,37 @@
   "fullExchangeName": "Milan",
   "instrumentType": "ETF",
   "firstTradeDate": "2019-09-24T09:00:00+02:00",
-  "regularMarketTime": "2026-12-04T17:35:10+01:00",
+  "regularMarketTime": "2026-12-08T11:34:49+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Rome",
-  "regularMarketPrice": 134.47,
-  "regularMarketChangePercent": -1.074,
-  "fulldayPrice": 134.47,
-  "fulldayChange": -1.46,
-  "fulldayChangePercent": -1.074,
+  "regularMarketPrice": 133.0,
+  "regularMarketChangePercent": 0.446,
+  "fulldayPrice": 133.0,
+  "fulldayChange": 0.59,
+  "fulldayChangePercent": 0.446,
   "fiftyTwoWeekHigh": 137.85,
   "fiftyTwoWeekLow": 111.07,
-  "regularMarketDayHigh": 135.42,
-  "regularMarketDayLow": 134.4,
-  "regularMarketVolume": 5052,
+  "regularMarketDayHigh": 133.36,
+  "regularMarketDayLow": 133.0,
+  "regularMarketVolume": 436,
   "longName": "Vanguard FTSE Developed World UCITS ETF USD Accumulation",
   "shortName": "VANGUARD FTSE DEVELOP WORLD UCI",
-  "chartPreviousClose": 77.61,
+  "chartPreviousClose": 79.89,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-04T08:00:00+01:00",
-      "end": "2026-12-04T09:00:00+01:00"
+      "end": "2026-12-08T09:00:00+01:00",
+      "start": "2026-12-08T08:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-04T09:00:00+01:00",
-      "end": "2026-12-04T17:30:00+01:00"
+      "end": "2026-12-08T17:30:00+01:00",
+      "start": "2026-12-08T09:00:00+01:00"
     },
     "post": {
-      "start": "2026-12-04T17:30:00+01:00",
-      "end": "2026-12-04T17:30:00+01:00"
+      "end": "2026-12-08T17:30:00+01:00",
+      "start": "2026-12-08T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,16 +56,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-29T23:00:00.000Z",
-      "end": "2026-11-30T16:30:00.000Z",
-      "start": "2026-11-30T08:00:00.000Z"
-    },
-    {
-      "Date": "2026-11-30T23:00:00.000Z",
-      "end": "2026-12-01T16:30:00.000Z",
-      "start": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-01T23:00:00.000Z",
       "end": "2026-12-02T16:30:00.000Z",
       "start": "2026-12-02T08:00:00.000Z"
@@ -79,6 +69,16 @@
       "Date": "2026-12-03T23:00:00.000Z",
       "end": "2026-12-04T16:30:00.000Z",
       "start": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-06T23:00:00.000Z",
+      "end": "2026-12-07T16:30:00.000Z",
+      "start": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-07T23:00:00.000Z",
+      "end": "2026-12-08T16:30:00.000Z",
+      "start": "2026-12-08T08:00:00.000Z"
     }
   ]
 }

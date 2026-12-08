@@ -8,31 +8,32 @@ Sharpe = (gmean - 4%) / std.
 T200 = percentile of the current distance from the 200-day SMA
 within its 5-year history. Empty if history < 200 days.
 
-Return Period: last 104 weeks (limited by AIFS.DE)
+Return Period: last 105 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-05 22:17 UTC_
+_Last updated: 2026-12-08 11:23 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
-| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 261 | 30.57% | 7.47% | 3.56 | 64% |
-| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 261 | 22.01% | 6.20% | 2.90 | 39% |
-| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 104 | 67.86% | 25.36% | 2.52 | **5%** |
-| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 261 | 36.76% | 13.35% | 2.45 | 27% |
-| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 261 | 34.85% | 13.19% | 2.34 | **100%** |
-| SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 19.41% | 6.60% | 2.34 | 12% |
-| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 179 | 24.51% | 9.03% | 2.27 | **10%** |
-| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 78.21% | 35.06% | 2.12 | **6%** |
-| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 107 | 26.06% | 10.61% | 2.08 | **5%** |
-| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 261 | 33.43% | 15.04% | 1.96 | 11% |
-| QQQ | Invesco QQQ Trust | USD | 261 | 24.24% | 10.59% | 1.91 | 10% |
-| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 111 | 26.35% | 12.34% | 1.81 | **2%** |
-| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 111 | 19.04% | 8.80% | 1.71 | **2%** |
-| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 233 | 89.92% | 63.82% | 1.35 | **3%** |
-| MAGS | Roundhill Magnificent Seven ETF | USD | 191 | 20.05% | 12.57% | 1.28 | **10%** |
+| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 262 | 23.91% | 5.65% | 3.53 | 44% |
+| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 262 | 30.28% | 7.68% | 3.42 | 63% |
+| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 262 | 21.74% | 6.43% | 2.76 | 32% |
+| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 105 | 67.11% | 25.63% | 2.46 | **3%** |
+| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 262 | 36.46% | 13.40% | 2.42 | 19% |
+| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 262 | 34.89% | 13.07% | 2.36 | **99%** |
+| SPY | State Street SPDR S&P 500 ETF Trust | USD | 262 | 19.16% | 6.76% | 2.24 | **9%** |
+| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 180 | 24.17% | 9.25% | 2.18 | **7%** |
+| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 262 | 76.77% | 35.87% | 2.03 | **4%** |
+| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 108 | 25.62% | 10.93% | 1.98 | **4%** |
+| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 262 | 32.95% | 15.26% | 1.90 | 14% |
+| QQQ | Invesco QQQ Trust | USD | 262 | 23.85% | 10.81% | 1.84 | **8%** |
+| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 112 | 25.89% | 12.61% | 1.74 | **1%** |
+| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 112 | 18.67% | 9.08% | 1.61 | **1%** |
+| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 234 | 87.75% | 64.58% | 1.30 | **3%** |
+| MAGS | Roundhill Magnificent Seven ETF | USD | 192 | 19.62% | 12.80% | 1.22 | **7%** |
 
 CSV files, with empty values for symbols with less history than the period:
 
-- [Common period (104 weeks)](data/stocks-52w-short.csv)
+- [Common period (105 weeks)](data/stocks-52w-short.csv)
 - [3 years (156 weeks)](data/stocks-52w-3y.csv)
 - [5 years (261 weeks)](data/stocks-52w-5y.csv)
 
