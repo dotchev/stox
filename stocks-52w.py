@@ -25,6 +25,7 @@ symbols = [
     'ESIF.DE',  # iShares MSCI Europe Financials Sector UCITS ETF
     'FBT.MI',   # First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation
     'JEDI.DE',  # VanEck Space Innovators UCITS ETF A USD Acc
+    'IFSW.MI',  # iShares STOXX World Equity Multifactor UCITS ETF USD (Acc)
 ]
 
 weeks = 52
