@@ -5,41 +5,41 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2024-12-09T09:00:00+01:00",
-  "regularMarketTime": "2026-12-08T11:58:56+01:00",
+  "regularMarketTime": "2026-12-08T17:35:45+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 8.735,
-  "regularMarketChangePercent": 1.358,
-  "fulldayPrice": 8.735,
-  "fulldayChange": 0.117,
-  "fulldayChangePercent": 1.358,
+  "regularMarketPrice": 8.708,
+  "regularMarketChangePercent": 1.044,
+  "fulldayPrice": 8.708,
+  "fulldayChange": 0.09,
+  "fulldayChangePercent": 1.044,
   "fiftyTwoWeekHigh": 10.854,
   "fiftyTwoWeekLow": 5.921,
-  "regularMarketDayHigh": 8.798,
-  "regularMarketDayLow": 8.735,
-  "regularMarketVolume": 11282,
+  "regularMarketDayHigh": 8.842,
+  "regularMarketDayLow": 8.691,
+  "regularMarketVolume": 122889,
   "longName": "iShares AI Infrastructure UCITS ETF USD (Acc)",
   "shortName": "iShs III-iShs AI Infrastr.ETF R",
   "chartPreviousClose": 4.914,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-08T07:00:00+01:00",
-      "end": "2026-12-08T09:00:00+01:00"
+      "start": "2026-12-09T07:00:00+01:00",
+      "end": "2026-12-09T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-08T09:00:00+01:00",
-      "end": "2026-12-08T17:30:00+01:00"
+      "start": "2026-12-09T09:00:00+01:00",
+      "end": "2026-12-09T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-08T17:30:00+01:00",
-      "end": "2026-12-08T20:30:00+01:00"
+      "start": "2026-12-09T17:30:00+01:00",
+      "end": "2026-12-09T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
-  "range": "5y",
+  "range": "10y",
   "validRanges": [
     "1d",
     "5d",
@@ -55,28 +55,28 @@
   "tradingPeriods": [
     {
       "Date": "2026-12-01T23:00:00.000Z",
-      "end": "2026-12-02T16:30:00.000Z",
-      "start": "2026-12-02T08:00:00.000Z"
+      "start": "2026-12-02T08:00:00.000Z",
+      "end": "2026-12-02T16:30:00.000Z"
     },
     {
       "Date": "2026-12-02T23:00:00.000Z",
-      "end": "2026-12-03T16:30:00.000Z",
-      "start": "2026-12-03T08:00:00.000Z"
+      "start": "2026-12-03T08:00:00.000Z",
+      "end": "2026-12-03T16:30:00.000Z"
     },
     {
       "Date": "2026-12-03T23:00:00.000Z",
-      "end": "2026-12-04T16:30:00.000Z",
-      "start": "2026-12-04T08:00:00.000Z"
+      "start": "2026-12-04T08:00:00.000Z",
+      "end": "2026-12-04T16:30:00.000Z"
     },
     {
       "Date": "2026-12-06T23:00:00.000Z",
-      "end": "2026-12-07T16:30:00.000Z",
-      "start": "2026-12-07T08:00:00.000Z"
+      "start": "2026-12-07T08:00:00.000Z",
+      "end": "2026-12-07T16:30:00.000Z"
     },
     {
       "Date": "2026-12-07T23:00:00.000Z",
-      "end": "2026-12-08T16:30:00.000Z",
-      "start": "2026-12-08T08:00:00.000Z"
+      "start": "2026-12-08T08:00:00.000Z",
+      "end": "2026-12-08T16:30:00.000Z"
     }
   ]
 }
