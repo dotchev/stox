@@ -5,41 +5,41 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2019-11-13T09:30:00-05:00",
-  "regularMarketTime": "2026-12-04T16:00:00-05:00",
+  "regularMarketTime": "2026-12-08T16:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 70.5,
-  "regularMarketChangePercent": -3.146,
-  "fulldayPrice": 70.5,
-  "fulldayChange": -1.969,
-  "fulldayChangePercent": -2.705,
+  "regularMarketPrice": 71.3,
+  "regularMarketChangePercent": 1.077,
+  "fulldayPrice": 71.3,
+  "fulldayChange": 0.58,
+  "fulldayChangePercent": 0.822,
   "fiftyTwoWeekHigh": 84.95,
   "fiftyTwoWeekLow": 56.7,
-  "regularMarketDayHigh": 72.1,
-  "regularMarketDayLow": 70.3,
-  "regularMarketVolume": 31263,
+  "regularMarketDayHigh": 71.671,
+  "regularMarketDayLow": 70.63,
+  "regularMarketVolume": 11215,
   "longName": "MicroSectors FANG+ ETN",
   "shortName": "MicroSectors FANG  ETNs due Jan",
-  "chartPreviousClose": 31.49,
+  "chartPreviousClose": 12.453,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-04T04:00:00-05:00",
-      "end": "2026-12-04T09:30:00-05:00"
+      "start": "2026-12-09T04:00:00-05:00",
+      "end": "2026-12-09T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-04T09:30:00-05:00",
-      "end": "2026-12-04T16:00:00-05:00"
+      "start": "2026-12-09T09:30:00-05:00",
+      "end": "2026-12-09T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-04T16:00:00-05:00",
-      "end": "2026-12-04T20:00:00-05:00"
+      "start": "2026-12-09T16:00:00-05:00",
+      "end": "2026-12-09T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
-  "range": "5y",
+  "range": "10y",
   "validRanges": [
     "1d",
     "5d",
@@ -55,24 +55,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-11-30T05:00:00.000Z",
-      "pre_start": "2026-11-30T09:00:00.000Z",
-      "pre_end": "2026-11-30T14:30:00.000Z",
-      "start": "2026-11-30T14:30:00.000Z",
-      "end": "2026-11-30T21:00:00.000Z",
-      "post_start": "2026-11-30T21:00:00.000Z",
-      "post_end": "2026-12-01T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-01T05:00:00.000Z",
-      "pre_start": "2026-12-01T09:00:00.000Z",
-      "pre_end": "2026-12-01T14:30:00.000Z",
-      "start": "2026-12-01T14:30:00.000Z",
-      "end": "2026-12-01T21:00:00.000Z",
-      "post_start": "2026-12-01T21:00:00.000Z",
-      "post_end": "2026-12-02T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-02T05:00:00.000Z",
       "pre_start": "2026-12-02T09:00:00.000Z",
@@ -99,6 +81,24 @@
       "end": "2026-12-04T21:00:00.000Z",
       "post_start": "2026-12-04T21:00:00.000Z",
       "post_end": "2026-12-05T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-07T05:00:00.000Z",
+      "pre_start": "2026-12-07T09:00:00.000Z",
+      "pre_end": "2026-12-07T14:30:00.000Z",
+      "start": "2026-12-07T14:30:00.000Z",
+      "end": "2026-12-07T21:00:00.000Z",
+      "post_start": "2026-12-07T21:00:00.000Z",
+      "post_end": "2026-12-08T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-08T05:00:00.000Z",
+      "pre_start": "2026-12-08T09:00:00.000Z",
+      "pre_end": "2026-12-08T14:30:00.000Z",
+      "start": "2026-12-08T14:30:00.000Z",
+      "end": "2026-12-08T21:00:00.000Z",
+      "post_start": "2026-12-08T21:00:00.000Z",
+      "post_end": "2026-12-09T01:00:00.000Z"
     }
   ]
 }
