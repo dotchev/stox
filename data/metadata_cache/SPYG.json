@@ -2,44 +2,45 @@
   "currency": "USD",
   "symbol": "SPYG",
   "exchangeName": "PCX",
+  "isCMEFuture": false,
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2000-10-02T09:30:00-04:00",
-  "regularMarketTime": "2026-12-08T16:00:00-05:00",
+  "regularMarketTime": "2026-12-10T12:20:17-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 107.97,
-  "regularMarketChangePercent": 0.653,
-  "fulldayPrice": 107.27,
-  "fulldayChange": 0.0,
-  "fulldayChangePercent": 0.0,
+  "regularMarketPrice": 105.73,
+  "regularMarketChangePercent": -2.211,
+  "fulldayPrice": 105.73,
+  "fulldayChange": -2.39,
+  "fulldayChangePercent": -2.211,
   "fiftyTwoWeekHigh": 127.13,
   "fiftyTwoWeekLow": 93.61,
-  "regularMarketDayHigh": 108.5,
-  "regularMarketDayLow": 107.075,
-  "regularMarketVolume": 2918026,
+  "regularMarketDayHigh": 108.77,
+  "regularMarketDayLow": 105.72,
+  "regularMarketVolume": 926712,
   "longName": "State Street SPDR Portfolio S&P 500 Growth ETF",
   "shortName": "State Street SPDR Portfolio S&P",
-  "chartPreviousClose": 26.425,
+  "chartPreviousClose": 72.51,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-09T04:00:00-05:00",
-      "end": "2026-12-09T09:30:00-05:00"
+      "start": "2026-12-10T04:00:00-05:00",
+      "end": "2026-12-10T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-09T09:30:00-05:00",
-      "end": "2026-12-09T16:00:00-05:00"
+      "start": "2026-12-10T09:30:00-05:00",
+      "end": "2026-12-10T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-09T16:00:00-05:00",
-      "end": "2026-12-09T20:00:00-05:00"
+      "start": "2026-12-10T16:00:00-05:00",
+      "end": "2026-12-10T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
-  "range": "10y",
+  "range": "5y",
   "validRanges": [
     "1d",
     "5d",
@@ -55,24 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-02T05:00:00.000Z",
-      "pre_start": "2026-12-02T09:00:00.000Z",
-      "pre_end": "2026-12-02T14:30:00.000Z",
-      "start": "2026-12-02T14:30:00.000Z",
-      "end": "2026-12-02T21:00:00.000Z",
-      "post_start": "2026-12-02T21:00:00.000Z",
-      "post_end": "2026-12-03T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-03T05:00:00.000Z",
-      "pre_start": "2026-12-03T09:00:00.000Z",
-      "pre_end": "2026-12-03T14:30:00.000Z",
-      "start": "2026-12-03T14:30:00.000Z",
-      "end": "2026-12-03T21:00:00.000Z",
-      "post_start": "2026-12-03T21:00:00.000Z",
-      "post_end": "2026-12-04T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-04T05:00:00.000Z",
       "pre_start": "2026-12-04T09:00:00.000Z",
@@ -99,6 +82,24 @@
       "end": "2026-12-08T21:00:00.000Z",
       "post_start": "2026-12-08T21:00:00.000Z",
       "post_end": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-09T05:00:00.000Z",
+      "pre_start": "2026-12-09T09:00:00.000Z",
+      "pre_end": "2026-12-09T14:30:00.000Z",
+      "start": "2026-12-09T14:30:00.000Z",
+      "end": "2026-12-09T21:00:00.000Z",
+      "post_start": "2026-12-09T21:00:00.000Z",
+      "post_end": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T05:00:00.000Z",
+      "pre_start": "2026-12-10T09:00:00.000Z",
+      "pre_end": "2026-12-10T14:30:00.000Z",
+      "start": "2026-12-10T14:30:00.000Z",
+      "end": "2026-12-10T21:00:00.000Z",
+      "post_start": "2026-12-10T21:00:00.000Z",
+      "post_end": "2026-12-11T01:00:00.000Z"
     }
   ]
 }

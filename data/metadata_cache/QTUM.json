@@ -2,40 +2,41 @@
   "currency": "USD",
   "symbol": "QTUM",
   "exchangeName": "NGM",
+  "isCMEFuture": false,
   "fullExchangeName": "NasdaqGM",
   "instrumentType": "ETF",
   "firstTradeDate": "2018-09-05T09:30:00-04:00",
-  "regularMarketTime": "2026-12-04T16:00:00-05:00",
+  "regularMarketTime": "2026-12-10T12:20:02-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 128.355,
-  "regularMarketChangePercent": -3.702,
-  "fulldayPrice": 128.355,
-  "fulldayChange": -6.4,
-  "fulldayChangePercent": -4.802,
+  "regularMarketPrice": 124.65,
+  "regularMarketChangePercent": -2.45,
+  "fulldayPrice": 124.65,
+  "fulldayChange": -3.13,
+  "fulldayChangePercent": -2.45,
   "fiftyTwoWeekHigh": 170.0,
   "fiftyTwoWeekLow": 101.41,
-  "regularMarketDayHigh": 131.695,
-  "regularMarketDayLow": 128.085,
-  "regularMarketVolume": 522815,
+  "regularMarketDayHigh": 128.3,
+  "regularMarketDayLow": 124.36,
+  "regularMarketVolume": 111256,
   "longName": "Defiance Quantum ETF",
   "shortName": "Defiance Quantum ETF",
-  "chartPreviousClose": 53.94,
+  "chartPreviousClose": 55.35,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-04T09:30:00-05:00",
-      "start": "2026-12-04T04:00:00-05:00"
+      "end": "2026-12-10T09:30:00-05:00",
+      "start": "2026-12-10T04:00:00-05:00"
     },
     "regular": {
-      "end": "2026-12-04T16:00:00-05:00",
-      "start": "2026-12-04T09:30:00-05:00"
+      "end": "2026-12-10T16:00:00-05:00",
+      "start": "2026-12-10T09:30:00-05:00"
     },
     "post": {
-      "end": "2026-12-04T20:00:00-05:00",
-      "start": "2026-12-04T16:00:00-05:00"
+      "end": "2026-12-10T20:00:00-05:00",
+      "start": "2026-12-10T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,42 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-11-30T05:00:00.000Z",
-      "pre_start": "2026-11-30T09:00:00.000Z",
-      "pre_end": "2026-11-30T14:30:00.000Z",
-      "start": "2026-11-30T14:30:00.000Z",
-      "end": "2026-11-30T21:00:00.000Z",
-      "post_start": "2026-11-30T21:00:00.000Z",
-      "post_end": "2026-12-01T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-01T05:00:00.000Z",
-      "pre_start": "2026-12-01T09:00:00.000Z",
-      "pre_end": "2026-12-01T14:30:00.000Z",
-      "start": "2026-12-01T14:30:00.000Z",
-      "end": "2026-12-01T21:00:00.000Z",
-      "post_start": "2026-12-01T21:00:00.000Z",
-      "post_end": "2026-12-02T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-02T05:00:00.000Z",
-      "pre_start": "2026-12-02T09:00:00.000Z",
-      "pre_end": "2026-12-02T14:30:00.000Z",
-      "start": "2026-12-02T14:30:00.000Z",
-      "end": "2026-12-02T21:00:00.000Z",
-      "post_start": "2026-12-02T21:00:00.000Z",
-      "post_end": "2026-12-03T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-03T05:00:00.000Z",
-      "pre_start": "2026-12-03T09:00:00.000Z",
-      "pre_end": "2026-12-03T14:30:00.000Z",
-      "start": "2026-12-03T14:30:00.000Z",
-      "end": "2026-12-03T21:00:00.000Z",
-      "post_start": "2026-12-03T21:00:00.000Z",
-      "post_end": "2026-12-04T01:00:00.000Z"
-    },
-    {
       "Date": "2026-12-04T05:00:00.000Z",
       "pre_start": "2026-12-04T09:00:00.000Z",
       "pre_end": "2026-12-04T14:30:00.000Z",
@@ -99,6 +64,42 @@
       "end": "2026-12-04T21:00:00.000Z",
       "post_start": "2026-12-04T21:00:00.000Z",
       "post_end": "2026-12-05T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-07T05:00:00.000Z",
+      "pre_start": "2026-12-07T09:00:00.000Z",
+      "pre_end": "2026-12-07T14:30:00.000Z",
+      "start": "2026-12-07T14:30:00.000Z",
+      "end": "2026-12-07T21:00:00.000Z",
+      "post_start": "2026-12-07T21:00:00.000Z",
+      "post_end": "2026-12-08T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-08T05:00:00.000Z",
+      "pre_start": "2026-12-08T09:00:00.000Z",
+      "pre_end": "2026-12-08T14:30:00.000Z",
+      "start": "2026-12-08T14:30:00.000Z",
+      "end": "2026-12-08T21:00:00.000Z",
+      "post_start": "2026-12-08T21:00:00.000Z",
+      "post_end": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-09T05:00:00.000Z",
+      "pre_start": "2026-12-09T09:00:00.000Z",
+      "pre_end": "2026-12-09T14:30:00.000Z",
+      "start": "2026-12-09T14:30:00.000Z",
+      "end": "2026-12-09T21:00:00.000Z",
+      "post_start": "2026-12-09T21:00:00.000Z",
+      "post_end": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T05:00:00.000Z",
+      "pre_start": "2026-12-10T09:00:00.000Z",
+      "pre_end": "2026-12-10T14:30:00.000Z",
+      "start": "2026-12-10T14:30:00.000Z",
+      "end": "2026-12-10T21:00:00.000Z",
+      "post_start": "2026-12-10T21:00:00.000Z",
+      "post_end": "2026-12-11T01:00:00.000Z"
     }
   ]
 }

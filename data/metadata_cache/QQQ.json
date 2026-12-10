@@ -2,44 +2,45 @@
   "currency": "USD",
   "symbol": "QQQ",
   "exchangeName": "NGM",
+  "isCMEFuture": false,
   "fullExchangeName": "NasdaqGM",
   "instrumentType": "ETF",
   "firstTradeDate": "1999-03-10T09:30:00-05:00",
-  "regularMarketTime": "2026-12-08T16:00:00-05:00",
+  "regularMarketTime": "2026-12-10T12:22:12-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 649.73,
-  "regularMarketChangePercent": 0.865,
-  "fulldayPrice": 642.78,
-  "fulldayChange": -1.38,
-  "fulldayChangePercent": -0.214,
+  "regularMarketPrice": 639.46,
+  "regularMarketChangePercent": -2.177,
+  "fulldayPrice": 639.46,
+  "fulldayChange": -14.23,
+  "fulldayChangePercent": -2.177,
   "fiftyTwoWeekHigh": 762.86,
   "fiftyTwoWeekLow": 555.6,
-  "regularMarketDayHigh": 652.18,
-  "regularMarketDayLow": 643.972,
-  "regularMarketVolume": 32382233,
+  "regularMarketDayHigh": 657.43,
+  "regularMarketDayLow": 639.07,
+  "regularMarketVolume": 28365011,
   "longName": "Invesco QQQ Trust",
   "shortName": "Invesco QQQ Trust, Series 1",
-  "chartPreviousClose": 118.57,
+  "chartPreviousClose": 398.01,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-09T04:00:00-05:00",
-      "end": "2026-12-09T09:30:00-05:00"
+      "end": "2026-12-10T09:30:00-05:00",
+      "start": "2026-12-10T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-09T09:30:00-05:00",
-      "end": "2026-12-09T16:00:00-05:00"
+      "end": "2026-12-10T16:00:00-05:00",
+      "start": "2026-12-10T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-09T16:00:00-05:00",
-      "end": "2026-12-09T20:00:00-05:00"
+      "end": "2026-12-10T20:00:00-05:00",
+      "start": "2026-12-10T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
-  "range": "10y",
+  "range": "5y",
   "validRanges": [
     "1d",
     "5d",
@@ -55,24 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-02T05:00:00.000Z",
-      "pre_start": "2026-12-02T09:00:00.000Z",
-      "pre_end": "2026-12-02T14:30:00.000Z",
-      "start": "2026-12-02T14:30:00.000Z",
-      "end": "2026-12-02T21:00:00.000Z",
-      "post_start": "2026-12-02T21:00:00.000Z",
-      "post_end": "2026-12-03T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-03T05:00:00.000Z",
-      "pre_start": "2026-12-03T09:00:00.000Z",
-      "pre_end": "2026-12-03T14:30:00.000Z",
-      "start": "2026-12-03T14:30:00.000Z",
-      "end": "2026-12-03T21:00:00.000Z",
-      "post_start": "2026-12-03T21:00:00.000Z",
-      "post_end": "2026-12-04T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-04T05:00:00.000Z",
       "pre_start": "2026-12-04T09:00:00.000Z",
@@ -99,6 +82,24 @@
       "end": "2026-12-08T21:00:00.000Z",
       "post_start": "2026-12-08T21:00:00.000Z",
       "post_end": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-09T05:00:00.000Z",
+      "pre_start": "2026-12-09T09:00:00.000Z",
+      "pre_end": "2026-12-09T14:30:00.000Z",
+      "start": "2026-12-09T14:30:00.000Z",
+      "end": "2026-12-09T21:00:00.000Z",
+      "post_start": "2026-12-09T21:00:00.000Z",
+      "post_end": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T05:00:00.000Z",
+      "pre_start": "2026-12-10T09:00:00.000Z",
+      "pre_end": "2026-12-10T14:30:00.000Z",
+      "start": "2026-12-10T14:30:00.000Z",
+      "end": "2026-12-10T21:00:00.000Z",
+      "post_start": "2026-12-10T21:00:00.000Z",
+      "post_end": "2026-12-11T01:00:00.000Z"
     }
   ]
 }

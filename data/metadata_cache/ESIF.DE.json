@@ -2,40 +2,41 @@
   "currency": "EUR",
   "symbol": "ESIF.DE",
   "exchangeName": "GER",
+  "isCMEFuture": false,
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2020-11-18T09:00:00+01:00",
-  "regularMarketTime": "2026-12-08T11:49:51+01:00",
+  "regularMarketTime": "2026-12-10T17:36:10+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 16.562,
-  "regularMarketChangePercent": 0.73,
-  "fulldayPrice": 16.562,
-  "fulldayChange": 0.12,
-  "fulldayChangePercent": 0.73,
+  "regularMarketPrice": 16.336,
+  "regularMarketChangePercent": -1.472,
+  "fulldayPrice": 16.336,
+  "fulldayChange": -0.244,
+  "fulldayChangePercent": -1.472,
   "fiftyTwoWeekHigh": 17.578,
   "fiftyTwoWeekLow": 12.9,
-  "regularMarketDayHigh": 16.624,
-  "regularMarketDayLow": 16.548,
-  "regularMarketVolume": 19376,
+  "regularMarketDayHigh": 16.542,
+  "regularMarketDayLow": 16.336,
+  "regularMarketVolume": 59678,
   "longName": "iShares MSCI Europe Financials Sector UCITS ETF",
   "shortName": "iSh.VI p.-iSh.MSCI Eur.Fin.Se.R",
-  "chartPreviousClose": 6.498,
+  "chartPreviousClose": 6.428,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-08T07:00:00+01:00",
-      "end": "2026-12-08T09:00:00+01:00"
+      "start": "2026-12-10T07:00:00+01:00",
+      "end": "2026-12-10T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-08T09:00:00+01:00",
-      "end": "2026-12-08T17:30:00+01:00"
+      "start": "2026-12-10T09:00:00+01:00",
+      "end": "2026-12-10T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-08T17:30:00+01:00",
-      "end": "2026-12-08T20:30:00+01:00"
+      "start": "2026-12-10T17:30:00+01:00",
+      "end": "2026-12-10T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,16 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-01T23:00:00.000Z",
-      "start": "2026-12-02T08:00:00.000Z",
-      "end": "2026-12-02T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-02T23:00:00.000Z",
-      "start": "2026-12-03T08:00:00.000Z",
-      "end": "2026-12-03T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-03T23:00:00.000Z",
       "start": "2026-12-04T08:00:00.000Z",
       "end": "2026-12-04T16:30:00.000Z"
@@ -79,6 +70,16 @@
       "Date": "2026-12-07T23:00:00.000Z",
       "start": "2026-12-08T08:00:00.000Z",
       "end": "2026-12-08T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-08T23:00:00.000Z",
+      "start": "2026-12-09T08:00:00.000Z",
+      "end": "2026-12-09T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-09T23:00:00.000Z",
+      "start": "2026-12-10T08:00:00.000Z",
+      "end": "2026-12-10T16:30:00.000Z"
     }
   ]
 }
