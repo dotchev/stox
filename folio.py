@@ -117,6 +117,12 @@ def get_revenue_growth(symbol):
         return cached['growth']
 
     growth, quarter = fetch_revenue_growth(symbol)
+    if growth is None and cached and cached['growth'] is not None:
+        # Yahoo sometimes returns no income statement at all: keep the last
+        # known growth, and leave the fetch date so the next run retries
+        print(f'WARNING: keeping cached revenue for {symbol}: '
+              f'{format_revenue(cached["growth"], cached["quarter"])}')
+        return cached['growth']
     if cached and (growth, quarter) != (cached['growth'], cached['quarter']):
         print(f'{symbol} revenue: {format_revenue(cached["growth"], cached["quarter"])}'
               f' => {format_revenue(growth, quarter)}')
