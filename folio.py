@@ -26,6 +26,7 @@ symbols = [
     'SPMO', # Invesco S&P 500 Momentum ETF
     'WMSE.DE', # Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc
     'IWMO.MI', # iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)
+    'IFSW.MI', # iShares STOXX World Equity Multifactor UCITS ETF USD (Acc)
     'TSLA', # Tesla, Inc.
     'NVDA', # NVIDIA Corporation
     'AVGO', # Broadcom Inc.
