@@ -1,17 +1,17 @@
 symbol,name,currency,weeks,gmean,std,sharpe,t200
-IFSW.MI,iShares STOXX World Equity Multifactor UCITS ETF USD (Acc),EUR,262,0.2391,0.0565,3.53,0.44
-TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,262,0.3028,0.0768,3.42,0.63
-VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,262,0.2174,0.0643,2.76,0.32
-AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,105,0.6711,0.2563,2.46,0.03
-XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,262,0.3646,0.1340,2.42,0.19
-FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,262,0.3489,0.1307,2.36,0.99
-SPY,State Street SPDR S&P 500 ETF Trust,USD,262,0.1916,0.0676,2.24,0.09
-XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,180,0.2417,0.0925,2.18,0.07
-CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,262,0.7677,0.3587,2.03,0.04
-WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,108,0.2562,0.1093,1.98,0.04
-ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,262,0.3295,0.1526,1.90,0.14
-QQQ,Invesco QQQ Trust,USD,262,0.2385,0.1081,1.84,0.08
-QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,112,0.2589,0.1261,1.74,0.01
-TOPT,iShares Top 20 U.S. Stocks ETF,USD,112,0.1867,0.0908,1.61,0.01
-JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,234,0.8775,0.6458,1.30,0.03
-MAGS,Roundhill Magnificent Seven ETF,USD,192,0.1962,0.1280,1.22,0.07
+IFSW.MI,iShares STOXX World Equity Multifactor UCITS ETF USD (Acc),EUR,261,0.2385,0.0579,3.43,0.34
+TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,261,0.3019,0.0784,3.34,0.30
+VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,261,0.2169,0.0653,2.71,0.26
+AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,105,0.6708,0.2567,2.46,0.03
+XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,261,0.3642,0.1343,2.41,0.17
+FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,261,0.3486,0.1306,2.36,0.97
+SPY,State Street SPDR S&P 500 ETF Trust,USD,261,0.1911,0.0685,2.21,0.05
+XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,180,0.2411,0.0935,2.15,0.04
+CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,261,0.7673,0.3592,2.02,0.04
+WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,108,0.2556,0.1103,1.95,0.02
+ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,261,0.3284,0.1541,1.87,0.05
+QQQ,Invesco QQQ Trust,USD,261,0.2384,0.1083,1.83,0.07
+QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,112,0.2588,0.1262,1.73,0.01
+TOPT,iShares Top 20 U.S. Stocks ETF,USD,112,0.1863,0.0915,1.60,0.01
+JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,234,0.8775,0.6459,1.30,0.03
+MAGS,Roundhill Magnificent Seven ETF,USD,192,0.1956,0.1289,1.21,0.03

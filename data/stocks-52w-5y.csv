@@ -1,17 +1,17 @@
 symbol,name,currency,weeks,gmean,std,sharpe,t200
-TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,262,0.1970,0.0964,1.63,0.63
-ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,262,0.2824,0.1519,1.60,0.14
-VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,262,0.1601,0.1062,1.13,0.32
-XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,262,0.2817,0.2144,1.13,0.19
-CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,262,0.4694,0.3816,1.13,0.04
-SPY,State Street SPDR S&P 500 ETF Trust,USD,262,0.1660,0.1152,1.09,0.09
-IFSW.MI,iShares STOXX World Equity Multifactor UCITS ETF USD (Acc),EUR,262,0.1517,0.1067,1.05,0.44
-QQQ,Invesco QQQ Trust,USD,262,0.2134,0.1674,1.04,0.08
-FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,262,0.1302,0.1599,0.56,0.99
+TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,261,0.1968,0.0965,1.62,0.30
+ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,261,0.2822,0.1522,1.59,0.05
+VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,261,0.1600,0.1063,1.13,0.26
+XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,261,0.2816,0.2145,1.13,0.17
+CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,261,0.4693,0.3817,1.12,0.04
+SPY,State Street SPDR S&P 500 ETF Trust,USD,261,0.1659,0.1153,1.09,0.05
+IFSW.MI,iShares STOXX World Equity Multifactor UCITS ETF USD (Acc),EUR,261,0.1515,0.1068,1.04,0.34
+QQQ,Invesco QQQ Trust,USD,261,0.2134,0.1674,1.04,0.07
+FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,261,0.1302,0.1598,0.56,0.97
 TOPT,iShares Top 20 U.S. Stocks ETF,USD,112,,,,0.01
-MAGS,Roundhill Magnificent Seven ETF,USD,192,,,,0.07
+MAGS,Roundhill Magnificent Seven ETF,USD,192,,,,0.03
 QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,112,,,,0.01
-WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,108,,,,0.04
+WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,108,,,,0.02
 AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,105,,,,0.03
-XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,180,,,,0.07
+XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,180,,,,0.04
 JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,234,,,,0.03
