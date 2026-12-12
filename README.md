@@ -12,3 +12,10 @@ pip install -r requirements.txt
 [stocks-52w.md](stocks-52w.md) tracks the geometric mean, std and Sharpe
 ratio of rolling 52-week returns over the history common to all symbols
 (max 5 years), updated weekly by a GitHub Actions job.
+
+## Ideas
+
+[Measuring stock performance](docs/measuring-stock-performance.md) explains,
+in plain language, why the geometric mean of one-year returns over a sliding
+52-week window is a steadier measure than CAGR, and how std and Sharpe
+describe the ride.
