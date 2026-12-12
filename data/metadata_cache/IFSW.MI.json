@@ -6,37 +6,37 @@
   "fullExchangeName": "Milan",
   "instrumentType": "ETF",
   "firstTradeDate": "2016-04-21T09:00:00+02:00",
-  "regularMarketTime": "2026-12-10T17:06:41+01:00",
+  "regularMarketTime": "2026-12-11T16:02:30+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Rome",
-  "regularMarketPrice": 14.134,
-  "regularMarketChangePercent": -1.299,
-  "fulldayPrice": 14.134,
-  "fulldayChange": -0.186,
-  "fulldayChangePercent": -1.299,
+  "regularMarketPrice": 13.986,
+  "regularMarketChangePercent": -1.047,
+  "fulldayPrice": 13.986,
+  "fulldayChange": -0.148,
+  "fulldayChangePercent": -1.047,
   "fiftyTwoWeekHigh": 14.892,
   "fiftyTwoWeekLow": 11.648,
-  "regularMarketDayHigh": 14.348,
-  "regularMarketDayLow": 14.172,
-  "regularMarketVolume": 29028,
+  "regularMarketDayHigh": 13.986,
+  "regularMarketDayLow": 13.858,
+  "regularMarketVolume": 564,
   "longName": "iShares STOXX World Equity Multifactor UCITS ETF USD (Acc)",
   "shortName": "iShares STOXX World Equity Mult",
   "chartPreviousClose": 8.494,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-10T09:00:00+01:00",
-      "start": "2026-12-10T08:00:00+01:00"
+      "start": "2026-12-11T08:00:00+01:00",
+      "end": "2026-12-11T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-10T17:30:00+01:00",
-      "start": "2026-12-10T09:00:00+01:00"
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-10T17:30:00+01:00",
-      "start": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T17:30:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,11 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-03T23:00:00.000Z",
-      "end": "2026-12-04T16:30:00.000Z",
-      "start": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-06T23:00:00.000Z",
       "end": "2026-12-07T16:30:00.000Z",
       "start": "2026-12-07T08:00:00.000Z"
@@ -80,6 +75,11 @@
       "Date": "2026-12-09T23:00:00.000Z",
       "end": "2026-12-10T16:30:00.000Z",
       "start": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T23:00:00.000Z",
+      "end": "2026-12-11T16:30:00.000Z",
+      "start": "2026-12-11T08:00:00.000Z"
     }
   ]
 }

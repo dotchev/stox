@@ -6,37 +6,37 @@
   "fullExchangeName": "Milan",
   "instrumentType": "ETF",
   "firstTradeDate": "2019-09-24T09:00:00+02:00",
-  "regularMarketTime": "2026-12-10T17:35:24+01:00",
+  "regularMarketTime": "2026-12-11T17:35:20+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Rome",
-  "regularMarketPrice": 131.75,
-  "regularMarketChangePercent": -1.037,
-  "fulldayPrice": 131.75,
-  "fulldayChange": -1.38,
-  "fulldayChangePercent": -1.037,
+  "regularMarketPrice": 131.3,
+  "regularMarketChangePercent": -0.342,
+  "fulldayPrice": 131.3,
+  "fulldayChange": -0.45,
+  "fulldayChangePercent": -0.342,
   "fiftyTwoWeekHigh": 137.85,
   "fiftyTwoWeekLow": 111.07,
-  "regularMarketDayHigh": 133.54,
-  "regularMarketDayLow": 131.71,
-  "regularMarketVolume": 5628,
+  "regularMarketDayHigh": 131.3,
+  "regularMarketDayLow": 128.59,
+  "regularMarketVolume": 2218,
   "longName": "Vanguard FTSE Developed World UCITS ETF USD Accumulation",
   "shortName": "VANGUARD FTSE DEVELOP WORLD UCI",
   "chartPreviousClose": 79.8,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-10T09:00:00+01:00",
-      "start": "2026-12-10T08:00:00+01:00"
+      "start": "2026-12-11T08:00:00+01:00",
+      "end": "2026-12-11T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-10T17:30:00+01:00",
-      "start": "2026-12-10T09:00:00+01:00"
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-10T17:30:00+01:00",
-      "start": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T17:30:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,11 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-03T23:00:00.000Z",
-      "start": "2026-12-04T08:00:00.000Z",
-      "end": "2026-12-04T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-06T23:00:00.000Z",
       "start": "2026-12-07T08:00:00.000Z",
       "end": "2026-12-07T16:30:00.000Z"
@@ -80,6 +75,11 @@
       "Date": "2026-12-09T23:00:00.000Z",
       "start": "2026-12-10T08:00:00.000Z",
       "end": "2026-12-10T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T23:00:00.000Z",
+      "start": "2026-12-11T08:00:00.000Z",
+      "end": "2026-12-11T16:30:00.000Z"
     }
   ]
 }

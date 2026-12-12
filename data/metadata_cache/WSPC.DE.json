@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2026-06-01T09:00:00+02:00",
-  "regularMarketTime": "2026-12-10T17:35:55+01:00",
+  "regularMarketTime": "2026-12-11T17:35:59+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 13.934,
-  "regularMarketChangePercent": 0.737,
-  "fulldayPrice": 13.934,
-  "fulldayChange": 0.102,
-  "fulldayChangePercent": 0.737,
+  "regularMarketPrice": 13.852,
+  "regularMarketChangePercent": -0.588,
+  "fulldayPrice": 13.852,
+  "fulldayChange": -0.082,
+  "fulldayChangePercent": -0.588,
   "fiftyTwoWeekHigh": 23.383,
   "fiftyTwoWeekLow": 11.68,
-  "regularMarketDayHigh": 13.934,
-  "regularMarketDayLow": 13.826,
-  "regularMarketVolume": 1049,
+  "regularMarketDayHigh": 13.856,
+  "regularMarketDayLow": 13.552,
+  "regularMarketVolume": 3352,
   "longName": "WisdomTree Space Economy UCITS ETF USD Acc",
   "shortName": "WisdomTree Space Economy ETF  R",
   "chartPreviousClose": 23.362,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-10T07:00:00+01:00",
-      "end": "2026-12-10T09:00:00+01:00"
+      "start": "2026-12-11T07:00:00+01:00",
+      "end": "2026-12-11T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-10T17:30:00+01:00",
-      "end": "2026-12-10T20:30:00+01:00"
+      "start": "2026-12-11T17:30:00+01:00",
+      "end": "2026-12-11T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -53,11 +53,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-03T23:00:00.000Z",
-      "start": "2026-12-04T08:00:00.000Z",
-      "end": "2026-12-04T16:30:00.000Z"
-    },
     {
       "Date": "2026-12-06T23:00:00.000Z",
       "start": "2026-12-07T08:00:00.000Z",
@@ -77,6 +72,11 @@
       "Date": "2026-12-09T23:00:00.000Z",
       "start": "2026-12-10T08:00:00.000Z",
       "end": "2026-12-10T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T23:00:00.000Z",
+      "start": "2026-12-11T08:00:00.000Z",
+      "end": "2026-12-11T16:30:00.000Z"
     }
   ]
 }

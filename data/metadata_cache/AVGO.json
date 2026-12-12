@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2009-08-06T09:30:00-04:00",
-  "regularMarketTime": "2026-12-10T12:20:34-05:00",
+  "regularMarketTime": "2026-12-11T16:00:01-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 326.515,
-  "regularMarketChangePercent": 3.207,
-  "fulldayPrice": 326.515,
-  "fulldayChange": 10.145,
-  "fulldayChangePercent": 3.207,
+  "regularMarketPrice": 350.8,
+  "regularMarketChangePercent": 8.721,
+  "fulldayPrice": 350.8,
+  "fulldayChange": 29.338,
+  "fulldayChangePercent": 9.092,
   "fiftyTwoWeekHigh": 495.0,
   "fiftyTwoWeekLow": 278.0,
-  "regularMarketDayHigh": 345.7,
-  "regularMarketDayLow": 323.5,
-  "regularMarketVolume": 28809929,
+  "regularMarketDayHigh": 353.22,
+  "regularMarketDayLow": 329.5,
+  "regularMarketVolume": 58049413,
   "longName": "Broadcom Inc.",
   "shortName": "Broadcom Inc.",
   "chartPreviousClose": 63.168,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-10T09:30:00-05:00",
-      "start": "2026-12-10T04:00:00-05:00"
+      "end": "2026-12-11T09:30:00-05:00",
+      "start": "2026-12-11T04:00:00-05:00"
     },
     "regular": {
-      "end": "2026-12-10T16:00:00-05:00",
-      "start": "2026-12-10T09:30:00-05:00"
+      "end": "2026-12-11T16:00:00-05:00",
+      "start": "2026-12-11T09:30:00-05:00"
     },
     "post": {
-      "end": "2026-12-10T20:00:00-05:00",
-      "start": "2026-12-10T16:00:00-05:00"
+      "end": "2026-12-11T20:00:00-05:00",
+      "start": "2026-12-11T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-04T05:00:00.000Z",
-      "pre_start": "2026-12-04T09:00:00.000Z",
-      "pre_end": "2026-12-04T14:30:00.000Z",
-      "start": "2026-12-04T14:30:00.000Z",
-      "end": "2026-12-04T21:00:00.000Z",
-      "post_start": "2026-12-04T21:00:00.000Z",
-      "post_end": "2026-12-05T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-07T05:00:00.000Z",
       "pre_start": "2026-12-07T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-10T21:00:00.000Z",
       "post_start": "2026-12-10T21:00:00.000Z",
       "post_end": "2026-12-11T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-11T05:00:00.000Z",
+      "pre_start": "2026-12-11T09:00:00.000Z",
+      "pre_end": "2026-12-11T14:30:00.000Z",
+      "start": "2026-12-11T14:30:00.000Z",
+      "end": "2026-12-11T21:00:00.000Z",
+      "post_start": "2026-12-11T21:00:00.000Z",
+      "post_end": "2026-12-12T01:00:00.000Z"
     }
   ]
 }

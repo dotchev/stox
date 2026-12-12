@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2026-06-12T09:30:00-04:00",
-  "regularMarketTime": "2026-12-10T12:21:30-05:00",
+  "regularMarketTime": "2026-12-11T16:00:01-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 139.035,
-  "regularMarketChangePercent": 0.765,
-  "fulldayPrice": 139.035,
-  "fulldayChange": 1.055,
-  "fulldayChangePercent": 0.765,
+  "regularMarketPrice": 144.76,
+  "regularMarketChangePercent": 3.979,
+  "fulldayPrice": 144.76,
+  "fulldayChange": 5.34,
+  "fulldayChangePercent": 3.836,
   "fiftyTwoWeekHigh": 225.64,
   "fiftyTwoWeekLow": 104.83,
-  "regularMarketDayHigh": 143.29,
-  "regularMarketDayLow": 138.12,
-  "regularMarketVolume": 54687472,
+  "regularMarketDayHigh": 145.93,
+  "regularMarketDayLow": 136.6,
+  "regularMarketVolume": 219468697,
   "longName": "Space Exploration Technologies Corp.",
   "shortName": "Space Exploration Technologies ",
   "chartPreviousClose": 150.0,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-10T09:30:00-05:00",
-      "start": "2026-12-10T04:00:00-05:00"
+      "start": "2026-12-11T04:00:00-05:00",
+      "end": "2026-12-11T09:30:00-05:00"
     },
     "regular": {
-      "end": "2026-12-10T16:00:00-05:00",
-      "start": "2026-12-10T09:30:00-05:00"
+      "start": "2026-12-11T09:30:00-05:00",
+      "end": "2026-12-11T16:00:00-05:00"
     },
     "post": {
-      "end": "2026-12-10T20:00:00-05:00",
-      "start": "2026-12-10T16:00:00-05:00"
+      "start": "2026-12-11T16:00:00-05:00",
+      "end": "2026-12-11T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -52,15 +52,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-04T05:00:00.000Z",
-      "pre_start": "2026-12-04T09:00:00.000Z",
-      "pre_end": "2026-12-04T14:30:00.000Z",
-      "start": "2026-12-04T14:30:00.000Z",
-      "end": "2026-12-04T21:00:00.000Z",
-      "post_start": "2026-12-04T21:00:00.000Z",
-      "post_end": "2026-12-05T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-07T05:00:00.000Z",
       "pre_start": "2026-12-07T09:00:00.000Z",
@@ -96,6 +87,15 @@
       "end": "2026-12-10T21:00:00.000Z",
       "post_start": "2026-12-10T21:00:00.000Z",
       "post_end": "2026-12-11T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-11T05:00:00.000Z",
+      "pre_start": "2026-12-11T09:00:00.000Z",
+      "pre_end": "2026-12-11T14:30:00.000Z",
+      "start": "2026-12-11T14:30:00.000Z",
+      "end": "2026-12-11T21:00:00.000Z",
+      "post_start": "2026-12-11T21:00:00.000Z",
+      "post_end": "2026-12-12T01:00:00.000Z"
     }
   ]
 }

@@ -6,37 +6,37 @@
   "fullExchangeName": "Amsterdam",
   "instrumentType": "ETF",
   "firstTradeDate": "2025-02-10T09:00:00+01:00",
-  "regularMarketTime": "2026-12-10T16:34:44+01:00",
+  "regularMarketTime": "2026-12-11T17:35:06+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Amsterdam",
-  "regularMarketPrice": 6.126,
-  "regularMarketChangePercent": -1.369,
-  "fulldayPrice": 6.126,
-  "fulldayChange": -0.085,
-  "fulldayChangePercent": -1.369,
+  "regularMarketPrice": 6.137,
+  "regularMarketChangePercent": 0.18,
+  "fulldayPrice": 6.137,
+  "fulldayChange": 0.011,
+  "fulldayChangePercent": 0.18,
   "fiftyTwoWeekHigh": 7.515,
   "fiftyTwoWeekLow": 5.411,
-  "regularMarketDayHigh": 6.205,
-  "regularMarketDayLow": 6.128,
-  "regularMarketVolume": 159,
+  "regularMarketDayHigh": 6.137,
+  "regularMarketDayLow": 5.955,
+  "regularMarketVolume": 481,
   "longName": "iShares VII PLC - iShares Nasdaq 100 Top 30 UCITS ETF USD (Acc)",
   "shortName": "iSh Nasdaq 100 Top 30 UCITS ETF",
   "chartPreviousClose": 4.902,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T09:00:00+01:00"
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-10T17:30:00+01:00",
-      "end": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T17:30:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -54,11 +54,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-03T23:00:00.000Z",
-      "end": "2026-12-04T16:30:00.000Z",
-      "start": "2026-12-04T08:00:00.000Z"
-    },
     {
       "Date": "2026-12-06T23:00:00.000Z",
       "end": "2026-12-07T16:30:00.000Z",
@@ -78,6 +73,11 @@
       "Date": "2026-12-09T23:00:00.000Z",
       "end": "2026-12-10T16:30:00.000Z",
       "start": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T23:00:00.000Z",
+      "end": "2026-12-11T16:30:00.000Z",
+      "start": "2026-12-11T08:00:00.000Z"
     }
   ]
 }

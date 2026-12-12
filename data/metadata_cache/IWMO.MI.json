@@ -6,37 +6,37 @@
   "fullExchangeName": "Milan",
   "instrumentType": "ETF",
   "firstTradeDate": "2015-02-17T09:00:00+01:00",
-  "regularMarketTime": "2026-12-10T17:35:20+01:00",
+  "regularMarketTime": "2026-12-11T17:35:27+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Rome",
-  "regularMarketPrice": 92.06,
-  "regularMarketChangePercent": -0.968,
-  "fulldayPrice": 92.06,
-  "fulldayChange": -0.9,
-  "fulldayChangePercent": -0.968,
+  "regularMarketPrice": 91.14,
+  "regularMarketChangePercent": -0.999,
+  "fulldayPrice": 91.14,
+  "fulldayChange": -0.92,
+  "fulldayChangePercent": -0.999,
   "fiftyTwoWeekHigh": 109.51,
   "fiftyTwoWeekLow": 78.57,
-  "regularMarketDayHigh": 93.36,
-  "regularMarketDayLow": 92.0,
-  "regularMarketVolume": 4686,
+  "regularMarketDayHigh": 91.14,
+  "regularMarketDayLow": 89.24,
+  "regularMarketVolume": 7439,
   "longName": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
   "shortName": "ISHARES EDG MSCI WL MO FAC UCIT",
   "chartPreviousClose": 58.9,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-10T08:00:00+01:00",
-      "end": "2026-12-10T09:00:00+01:00"
+      "start": "2026-12-11T08:00:00+01:00",
+      "end": "2026-12-11T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-10T17:30:00+01:00",
-      "end": "2026-12-10T17:30:00+01:00"
+      "start": "2026-12-11T17:30:00+01:00",
+      "end": "2026-12-11T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,11 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-03T23:00:00.000Z",
-      "start": "2026-12-04T08:00:00.000Z",
-      "end": "2026-12-04T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-06T23:00:00.000Z",
       "start": "2026-12-07T08:00:00.000Z",
       "end": "2026-12-07T16:30:00.000Z"
@@ -80,6 +75,11 @@
       "Date": "2026-12-09T23:00:00.000Z",
       "start": "2026-12-10T08:00:00.000Z",
       "end": "2026-12-10T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-10T23:00:00.000Z",
+      "start": "2026-12-11T08:00:00.000Z",
+      "end": "2026-12-11T16:30:00.000Z"
     }
   ]
 }
