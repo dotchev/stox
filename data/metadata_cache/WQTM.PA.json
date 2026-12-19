@@ -6,37 +6,37 @@
   "fullExchangeName": "Paris",
   "instrumentType": "ETF",
   "firstTradeDate": "2025-10-08T09:00:00+02:00",
-  "regularMarketTime": "2026-12-11T17:35:24+01:00",
+  "regularMarketTime": "2026-12-18T17:12:39+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Paris",
-  "regularMarketPrice": 27.825,
-  "regularMarketChangePercent": -1.886,
-  "fulldayPrice": 27.825,
-  "fulldayChange": -0.535,
-  "fulldayChangePercent": -1.886,
+  "regularMarketPrice": 30.6,
+  "regularMarketChangePercent": 4.029,
+  "fulldayPrice": 30.6,
+  "fulldayChange": 1.185,
+  "fulldayChangePercent": 4.029,
   "fiftyTwoWeekHigh": 40.76,
   "fiftyTwoWeekLow": 22.315,
-  "regularMarketDayHigh": 27.58,
-  "regularMarketDayLow": 26.93,
-  "regularMarketVolume": 2126,
+  "regularMarketDayHigh": 30.625,
+  "regularMarketDayLow": 29.25,
+  "regularMarketVolume": 314,
   "longName": "WisdomTree Quantum Computing UCITS ETF - USD Acc",
   "shortName": "WisdomTree Quantum Computing UC",
   "chartPreviousClose": 29.98,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-11T09:00:00+01:00",
-      "start": "2026-12-11T09:00:00+01:00"
+      "end": "2026-12-18T09:00:00+01:00",
+      "start": "2026-12-18T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-11T17:30:00+01:00",
-      "start": "2026-12-11T09:00:00+01:00"
+      "end": "2026-12-18T17:30:00+01:00",
+      "start": "2026-12-18T09:00:00+01:00"
     },
     "post": {
-      "end": "2026-12-11T17:30:00+01:00",
-      "start": "2026-12-11T17:30:00+01:00"
+      "end": "2026-12-18T17:30:00+01:00",
+      "start": "2026-12-18T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,29 +55,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-06T23:00:00.000Z",
-      "start": "2026-12-07T08:00:00.000Z",
-      "end": "2026-12-07T16:30:00.000Z"
+      "Date": "2026-12-13T23:00:00.000Z",
+      "end": "2026-12-14T16:30:00.000Z",
+      "start": "2026-12-14T08:00:00.000Z"
     },
     {
-      "Date": "2026-12-07T23:00:00.000Z",
-      "start": "2026-12-08T08:00:00.000Z",
-      "end": "2026-12-08T16:30:00.000Z"
+      "Date": "2026-12-14T23:00:00.000Z",
+      "end": "2026-12-15T16:30:00.000Z",
+      "start": "2026-12-15T08:00:00.000Z"
     },
     {
-      "Date": "2026-12-08T23:00:00.000Z",
-      "start": "2026-12-09T08:00:00.000Z",
-      "end": "2026-12-09T16:30:00.000Z"
+      "Date": "2026-12-15T23:00:00.000Z",
+      "end": "2026-12-16T16:30:00.000Z",
+      "start": "2026-12-16T08:00:00.000Z"
     },
     {
-      "Date": "2026-12-09T23:00:00.000Z",
-      "start": "2026-12-10T08:00:00.000Z",
-      "end": "2026-12-10T16:30:00.000Z"
+      "Date": "2026-12-16T23:00:00.000Z",
+      "end": "2026-12-17T16:30:00.000Z",
+      "start": "2026-12-17T08:00:00.000Z"
     },
     {
-      "Date": "2026-12-10T23:00:00.000Z",
-      "start": "2026-12-11T08:00:00.000Z",
-      "end": "2026-12-11T16:30:00.000Z"
+      "Date": "2026-12-17T23:00:00.000Z",
+      "end": "2026-12-18T16:30:00.000Z",
+      "start": "2026-12-18T08:00:00.000Z"
     }
   ]
 }

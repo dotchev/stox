@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2010-06-29T09:30:00-04:00",
-  "regularMarketTime": "2026-12-11T16:00:01-05:00",
+  "regularMarketTime": "2026-12-18T16:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 349.17,
-  "regularMarketChangePercent": 0.374,
-  "fulldayPrice": 349.17,
-  "fulldayChange": 3.671,
-  "fulldayChangePercent": 1.055,
+  "regularMarketPrice": 393.33,
+  "regularMarketChangePercent": 4.601,
+  "fulldayPrice": 393.33,
+  "fulldayChange": 17.47,
+  "fulldayChangePercent": 4.646,
   "fiftyTwoWeekHigh": 498.83,
   "fiftyTwoWeekLow": 297.38,
-  "regularMarketDayHigh": 352.95,
-  "regularMarketDayLow": 343.6,
-  "regularMarketVolume": 31088557,
+  "regularMarketDayHigh": 393.82,
+  "regularMarketDayLow": 374.591,
+  "regularMarketVolume": 57128895,
   "longName": "Tesla, Inc.",
   "shortName": "Tesla, Inc.",
-  "chartPreviousClose": 339.01,
+  "chartPreviousClose": 310.857,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-11T04:00:00-05:00",
-      "end": "2026-12-11T09:30:00-05:00"
+      "end": "2026-12-18T09:30:00-05:00",
+      "start": "2026-12-18T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-11T09:30:00-05:00",
-      "end": "2026-12-11T16:00:00-05:00"
+      "end": "2026-12-18T16:00:00-05:00",
+      "start": "2026-12-18T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-11T16:00:00-05:00",
-      "end": "2026-12-11T20:00:00-05:00"
+      "end": "2026-12-18T20:00:00-05:00",
+      "start": "2026-12-18T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,49 +57,49 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-07T05:00:00.000Z",
-      "pre_start": "2026-12-07T09:00:00.000Z",
-      "pre_end": "2026-12-07T14:30:00.000Z",
-      "start": "2026-12-07T14:30:00.000Z",
-      "end": "2026-12-07T21:00:00.000Z",
-      "post_start": "2026-12-07T21:00:00.000Z",
-      "post_end": "2026-12-08T01:00:00.000Z"
+      "Date": "2026-12-14T05:00:00.000Z",
+      "pre_start": "2026-12-14T09:00:00.000Z",
+      "pre_end": "2026-12-14T14:30:00.000Z",
+      "start": "2026-12-14T14:30:00.000Z",
+      "end": "2026-12-14T21:00:00.000Z",
+      "post_start": "2026-12-14T21:00:00.000Z",
+      "post_end": "2026-12-15T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-08T05:00:00.000Z",
-      "pre_start": "2026-12-08T09:00:00.000Z",
-      "pre_end": "2026-12-08T14:30:00.000Z",
-      "start": "2026-12-08T14:30:00.000Z",
-      "end": "2026-12-08T21:00:00.000Z",
-      "post_start": "2026-12-08T21:00:00.000Z",
-      "post_end": "2026-12-09T01:00:00.000Z"
+      "Date": "2026-12-15T05:00:00.000Z",
+      "pre_start": "2026-12-15T09:00:00.000Z",
+      "pre_end": "2026-12-15T14:30:00.000Z",
+      "start": "2026-12-15T14:30:00.000Z",
+      "end": "2026-12-15T21:00:00.000Z",
+      "post_start": "2026-12-15T21:00:00.000Z",
+      "post_end": "2026-12-16T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-09T05:00:00.000Z",
-      "pre_start": "2026-12-09T09:00:00.000Z",
-      "pre_end": "2026-12-09T14:30:00.000Z",
-      "start": "2026-12-09T14:30:00.000Z",
-      "end": "2026-12-09T21:00:00.000Z",
-      "post_start": "2026-12-09T21:00:00.000Z",
-      "post_end": "2026-12-10T01:00:00.000Z"
+      "Date": "2026-12-16T05:00:00.000Z",
+      "pre_start": "2026-12-16T09:00:00.000Z",
+      "pre_end": "2026-12-16T14:30:00.000Z",
+      "start": "2026-12-16T14:30:00.000Z",
+      "end": "2026-12-16T21:00:00.000Z",
+      "post_start": "2026-12-16T21:00:00.000Z",
+      "post_end": "2026-12-17T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-10T05:00:00.000Z",
-      "pre_start": "2026-12-10T09:00:00.000Z",
-      "pre_end": "2026-12-10T14:30:00.000Z",
-      "start": "2026-12-10T14:30:00.000Z",
-      "end": "2026-12-10T21:00:00.000Z",
-      "post_start": "2026-12-10T21:00:00.000Z",
-      "post_end": "2026-12-11T01:00:00.000Z"
+      "Date": "2026-12-17T05:00:00.000Z",
+      "pre_start": "2026-12-17T09:00:00.000Z",
+      "pre_end": "2026-12-17T14:30:00.000Z",
+      "start": "2026-12-17T14:30:00.000Z",
+      "end": "2026-12-17T21:00:00.000Z",
+      "post_start": "2026-12-17T21:00:00.000Z",
+      "post_end": "2026-12-18T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-11T05:00:00.000Z",
-      "pre_start": "2026-12-11T09:00:00.000Z",
-      "pre_end": "2026-12-11T14:30:00.000Z",
-      "start": "2026-12-11T14:30:00.000Z",
-      "end": "2026-12-11T21:00:00.000Z",
-      "post_start": "2026-12-11T21:00:00.000Z",
-      "post_end": "2026-12-12T01:00:00.000Z"
+      "Date": "2026-12-18T05:00:00.000Z",
+      "pre_start": "2026-12-18T09:00:00.000Z",
+      "pre_end": "2026-12-18T14:30:00.000Z",
+      "start": "2026-12-18T14:30:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
+      "post_start": "2026-12-18T21:00:00.000Z",
+      "post_end": "2026-12-19T01:00:00.000Z"
     }
   ]
 }

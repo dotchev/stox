@@ -6,37 +6,37 @@
   "fullExchangeName": "Milan",
   "instrumentType": "ETF",
   "firstTradeDate": "2016-04-21T09:00:00+02:00",
-  "regularMarketTime": "2026-12-11T16:02:30+01:00",
+  "regularMarketTime": "2026-12-18T17:19:50+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Rome",
-  "regularMarketPrice": 13.986,
-  "regularMarketChangePercent": -1.047,
-  "fulldayPrice": 13.986,
-  "fulldayChange": -0.148,
-  "fulldayChangePercent": -1.047,
+  "regularMarketPrice": 14.478,
+  "regularMarketChangePercent": 2.087,
+  "fulldayPrice": 14.478,
+  "fulldayChange": 0.296,
+  "fulldayChangePercent": 2.087,
   "fiftyTwoWeekHigh": 14.892,
   "fiftyTwoWeekLow": 11.648,
-  "regularMarketDayHigh": 13.986,
-  "regularMarketDayLow": 13.858,
-  "regularMarketVolume": 564,
+  "regularMarketDayHigh": 14.478,
+  "regularMarketDayLow": 14.264,
+  "regularMarketVolume": 1723,
   "longName": "iShares STOXX World Equity Multifactor UCITS ETF USD (Acc)",
   "shortName": "iShares STOXX World Equity Mult",
-  "chartPreviousClose": 8.494,
+  "chartPreviousClose": 8.535,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-11T08:00:00+01:00",
-      "end": "2026-12-11T09:00:00+01:00"
+      "end": "2026-12-18T09:00:00+01:00",
+      "start": "2026-12-18T08:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-11T09:00:00+01:00",
-      "end": "2026-12-11T17:30:00+01:00"
+      "end": "2026-12-18T17:30:00+01:00",
+      "start": "2026-12-18T09:00:00+01:00"
     },
     "post": {
-      "start": "2026-12-11T17:30:00+01:00",
-      "end": "2026-12-11T17:30:00+01:00"
+      "end": "2026-12-18T17:30:00+01:00",
+      "start": "2026-12-18T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,29 +57,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-06T23:00:00.000Z",
-      "end": "2026-12-07T16:30:00.000Z",
-      "start": "2026-12-07T08:00:00.000Z"
+      "Date": "2026-12-13T23:00:00.000Z",
+      "start": "2026-12-14T08:00:00.000Z",
+      "end": "2026-12-14T16:30:00.000Z"
     },
     {
-      "Date": "2026-12-07T23:00:00.000Z",
-      "end": "2026-12-08T16:30:00.000Z",
-      "start": "2026-12-08T08:00:00.000Z"
+      "Date": "2026-12-14T23:00:00.000Z",
+      "start": "2026-12-15T08:00:00.000Z",
+      "end": "2026-12-15T16:30:00.000Z"
     },
     {
-      "Date": "2026-12-08T23:00:00.000Z",
-      "end": "2026-12-09T16:30:00.000Z",
-      "start": "2026-12-09T08:00:00.000Z"
+      "Date": "2026-12-15T23:00:00.000Z",
+      "start": "2026-12-16T08:00:00.000Z",
+      "end": "2026-12-16T16:30:00.000Z"
     },
     {
-      "Date": "2026-12-09T23:00:00.000Z",
-      "end": "2026-12-10T16:30:00.000Z",
-      "start": "2026-12-10T08:00:00.000Z"
+      "Date": "2026-12-16T23:00:00.000Z",
+      "start": "2026-12-17T08:00:00.000Z",
+      "end": "2026-12-17T16:30:00.000Z"
     },
     {
-      "Date": "2026-12-10T23:00:00.000Z",
-      "end": "2026-12-11T16:30:00.000Z",
-      "start": "2026-12-11T08:00:00.000Z"
+      "Date": "2026-12-17T23:00:00.000Z",
+      "start": "2026-12-18T08:00:00.000Z",
+      "end": "2026-12-18T16:30:00.000Z"
     }
   ]
 }

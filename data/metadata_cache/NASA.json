@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2026-03-31T09:30:00-04:00",
-  "regularMarketTime": "2026-12-11T16:00:00-05:00",
+  "regularMarketTime": "2026-12-18T16:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 19.58,
-  "regularMarketChangePercent": 0.153,
-  "fulldayPrice": 19.58,
-  "fulldayChange": -0.01,
-  "fulldayChangePercent": -0.052,
+  "regularMarketPrice": 21.17,
+  "regularMarketChangePercent": 4.234,
+  "fulldayPrice": 21.17,
+  "fulldayChange": 0.821,
+  "fulldayChangePercent": 4.041,
   "fiftyTwoWeekHigh": 42.68,
   "fiftyTwoWeekLow": 16.14,
-  "regularMarketDayHigh": 19.62,
-  "regularMarketDayLow": 18.93,
-  "regularMarketVolume": 1131328,
+  "regularMarketDayHigh": 21.2,
+  "regularMarketDayLow": 20.11,
+  "regularMarketVolume": 3029381,
   "longName": "Tema Space Innovators ETF",
   "shortName": "Tema Space Innovators ETF",
   "chartPreviousClose": 24.1,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-11T04:00:00-05:00",
-      "end": "2026-12-11T09:30:00-05:00"
+      "end": "2026-12-18T09:30:00-05:00",
+      "start": "2026-12-18T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-11T09:30:00-05:00",
-      "end": "2026-12-11T16:00:00-05:00"
+      "end": "2026-12-18T16:00:00-05:00",
+      "start": "2026-12-18T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-11T16:00:00-05:00",
-      "end": "2026-12-11T20:00:00-05:00"
+      "end": "2026-12-18T20:00:00-05:00",
+      "start": "2026-12-18T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -54,49 +54,49 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-07T05:00:00.000Z",
-      "pre_start": "2026-12-07T09:00:00.000Z",
-      "pre_end": "2026-12-07T14:30:00.000Z",
-      "start": "2026-12-07T14:30:00.000Z",
-      "end": "2026-12-07T21:00:00.000Z",
-      "post_start": "2026-12-07T21:00:00.000Z",
-      "post_end": "2026-12-08T01:00:00.000Z"
+      "Date": "2026-12-14T05:00:00.000Z",
+      "pre_start": "2026-12-14T09:00:00.000Z",
+      "pre_end": "2026-12-14T14:30:00.000Z",
+      "start": "2026-12-14T14:30:00.000Z",
+      "end": "2026-12-14T21:00:00.000Z",
+      "post_start": "2026-12-14T21:00:00.000Z",
+      "post_end": "2026-12-15T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-08T05:00:00.000Z",
-      "pre_start": "2026-12-08T09:00:00.000Z",
-      "pre_end": "2026-12-08T14:30:00.000Z",
-      "start": "2026-12-08T14:30:00.000Z",
-      "end": "2026-12-08T21:00:00.000Z",
-      "post_start": "2026-12-08T21:00:00.000Z",
-      "post_end": "2026-12-09T01:00:00.000Z"
+      "Date": "2026-12-15T05:00:00.000Z",
+      "pre_start": "2026-12-15T09:00:00.000Z",
+      "pre_end": "2026-12-15T14:30:00.000Z",
+      "start": "2026-12-15T14:30:00.000Z",
+      "end": "2026-12-15T21:00:00.000Z",
+      "post_start": "2026-12-15T21:00:00.000Z",
+      "post_end": "2026-12-16T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-09T05:00:00.000Z",
-      "pre_start": "2026-12-09T09:00:00.000Z",
-      "pre_end": "2026-12-09T14:30:00.000Z",
-      "start": "2026-12-09T14:30:00.000Z",
-      "end": "2026-12-09T21:00:00.000Z",
-      "post_start": "2026-12-09T21:00:00.000Z",
-      "post_end": "2026-12-10T01:00:00.000Z"
+      "Date": "2026-12-16T05:00:00.000Z",
+      "pre_start": "2026-12-16T09:00:00.000Z",
+      "pre_end": "2026-12-16T14:30:00.000Z",
+      "start": "2026-12-16T14:30:00.000Z",
+      "end": "2026-12-16T21:00:00.000Z",
+      "post_start": "2026-12-16T21:00:00.000Z",
+      "post_end": "2026-12-17T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-10T05:00:00.000Z",
-      "pre_start": "2026-12-10T09:00:00.000Z",
-      "pre_end": "2026-12-10T14:30:00.000Z",
-      "start": "2026-12-10T14:30:00.000Z",
-      "end": "2026-12-10T21:00:00.000Z",
-      "post_start": "2026-12-10T21:00:00.000Z",
-      "post_end": "2026-12-11T01:00:00.000Z"
+      "Date": "2026-12-17T05:00:00.000Z",
+      "pre_start": "2026-12-17T09:00:00.000Z",
+      "pre_end": "2026-12-17T14:30:00.000Z",
+      "start": "2026-12-17T14:30:00.000Z",
+      "end": "2026-12-17T21:00:00.000Z",
+      "post_start": "2026-12-17T21:00:00.000Z",
+      "post_end": "2026-12-18T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-11T05:00:00.000Z",
-      "pre_start": "2026-12-11T09:00:00.000Z",
-      "pre_end": "2026-12-11T14:30:00.000Z",
-      "start": "2026-12-11T14:30:00.000Z",
-      "end": "2026-12-11T21:00:00.000Z",
-      "post_start": "2026-12-11T21:00:00.000Z",
-      "post_end": "2026-12-12T01:00:00.000Z"
+      "Date": "2026-12-18T05:00:00.000Z",
+      "pre_start": "2026-12-18T09:00:00.000Z",
+      "pre_end": "2026-12-18T14:30:00.000Z",
+      "start": "2026-12-18T14:30:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
+      "post_start": "2026-12-18T21:00:00.000Z",
+      "post_end": "2026-12-19T01:00:00.000Z"
     }
   ]
 }

@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2021-04-14T09:30:00-04:00",
-  "regularMarketTime": "2026-12-11T16:00:01-05:00",
+  "regularMarketTime": "2026-12-18T16:00:01-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 97.53,
-  "regularMarketChangePercent": -3.042,
-  "fulldayPrice": 97.53,
-  "fulldayChange": -2.03,
-  "fulldayChangePercent": -2.018,
-  "fiftyTwoWeekHigh": 278.2,
-  "fiftyTwoWeekLow": 90.32,
-  "regularMarketDayHigh": 100.415,
-  "regularMarketDayLow": 97.05,
-  "regularMarketVolume": 6227058,
+  "regularMarketPrice": 93.67,
+  "regularMarketChangePercent": 0.861,
+  "fulldayPrice": 93.67,
+  "fulldayChange": 2.331,
+  "fulldayChangePercent": 2.51,
+  "fiftyTwoWeekHigh": 263.07,
+  "fiftyTwoWeekLow": 84.7,
+  "regularMarketDayHigh": 93.79,
+  "regularMarketDayLow": 89.82,
+  "regularMarketVolume": 11457620,
   "longName": "Coinbase Global, Inc.",
   "shortName": "Coinbase Global, Inc.",
-  "chartPreviousClose": 255.76,
+  "chartPreviousClose": 243.35,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-11T04:00:00-05:00",
-      "end": "2026-12-11T09:30:00-05:00"
+      "end": "2026-12-18T09:30:00-05:00",
+      "start": "2026-12-18T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-11T09:30:00-05:00",
-      "end": "2026-12-11T16:00:00-05:00"
+      "end": "2026-12-18T16:00:00-05:00",
+      "start": "2026-12-18T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-11T16:00:00-05:00",
-      "end": "2026-12-11T20:00:00-05:00"
+      "end": "2026-12-18T20:00:00-05:00",
+      "start": "2026-12-18T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,49 +57,49 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-07T05:00:00.000Z",
-      "pre_start": "2026-12-07T09:00:00.000Z",
-      "pre_end": "2026-12-07T14:30:00.000Z",
-      "start": "2026-12-07T14:30:00.000Z",
-      "end": "2026-12-07T21:00:00.000Z",
-      "post_start": "2026-12-07T21:00:00.000Z",
-      "post_end": "2026-12-08T01:00:00.000Z"
+      "Date": "2026-12-14T05:00:00.000Z",
+      "pre_start": "2026-12-14T09:00:00.000Z",
+      "pre_end": "2026-12-14T14:30:00.000Z",
+      "start": "2026-12-14T14:30:00.000Z",
+      "end": "2026-12-14T21:00:00.000Z",
+      "post_start": "2026-12-14T21:00:00.000Z",
+      "post_end": "2026-12-15T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-08T05:00:00.000Z",
-      "pre_start": "2026-12-08T09:00:00.000Z",
-      "pre_end": "2026-12-08T14:30:00.000Z",
-      "start": "2026-12-08T14:30:00.000Z",
-      "end": "2026-12-08T21:00:00.000Z",
-      "post_start": "2026-12-08T21:00:00.000Z",
-      "post_end": "2026-12-09T01:00:00.000Z"
+      "Date": "2026-12-15T05:00:00.000Z",
+      "pre_start": "2026-12-15T09:00:00.000Z",
+      "pre_end": "2026-12-15T14:30:00.000Z",
+      "start": "2026-12-15T14:30:00.000Z",
+      "end": "2026-12-15T21:00:00.000Z",
+      "post_start": "2026-12-15T21:00:00.000Z",
+      "post_end": "2026-12-16T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-09T05:00:00.000Z",
-      "pre_start": "2026-12-09T09:00:00.000Z",
-      "pre_end": "2026-12-09T14:30:00.000Z",
-      "start": "2026-12-09T14:30:00.000Z",
-      "end": "2026-12-09T21:00:00.000Z",
-      "post_start": "2026-12-09T21:00:00.000Z",
-      "post_end": "2026-12-10T01:00:00.000Z"
+      "Date": "2026-12-16T05:00:00.000Z",
+      "pre_start": "2026-12-16T09:00:00.000Z",
+      "pre_end": "2026-12-16T14:30:00.000Z",
+      "start": "2026-12-16T14:30:00.000Z",
+      "end": "2026-12-16T21:00:00.000Z",
+      "post_start": "2026-12-16T21:00:00.000Z",
+      "post_end": "2026-12-17T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-10T05:00:00.000Z",
-      "pre_start": "2026-12-10T09:00:00.000Z",
-      "pre_end": "2026-12-10T14:30:00.000Z",
-      "start": "2026-12-10T14:30:00.000Z",
-      "end": "2026-12-10T21:00:00.000Z",
-      "post_start": "2026-12-10T21:00:00.000Z",
-      "post_end": "2026-12-11T01:00:00.000Z"
+      "Date": "2026-12-17T05:00:00.000Z",
+      "pre_start": "2026-12-17T09:00:00.000Z",
+      "pre_end": "2026-12-17T14:30:00.000Z",
+      "start": "2026-12-17T14:30:00.000Z",
+      "end": "2026-12-17T21:00:00.000Z",
+      "post_start": "2026-12-17T21:00:00.000Z",
+      "post_end": "2026-12-18T01:00:00.000Z"
     },
     {
-      "Date": "2026-12-11T05:00:00.000Z",
-      "pre_start": "2026-12-11T09:00:00.000Z",
-      "pre_end": "2026-12-11T14:30:00.000Z",
-      "start": "2026-12-11T14:30:00.000Z",
-      "end": "2026-12-11T21:00:00.000Z",
-      "post_start": "2026-12-11T21:00:00.000Z",
-      "post_end": "2026-12-12T01:00:00.000Z"
+      "Date": "2026-12-18T05:00:00.000Z",
+      "pre_start": "2026-12-18T09:00:00.000Z",
+      "pre_end": "2026-12-18T14:30:00.000Z",
+      "start": "2026-12-18T14:30:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
+      "post_start": "2026-12-18T21:00:00.000Z",
+      "post_end": "2026-12-19T01:00:00.000Z"
     }
   ]
 }
