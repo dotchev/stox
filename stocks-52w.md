@@ -8,32 +8,32 @@ Sharpe = (gmean - 4%) / std.
 T200 = percentile of the current distance from the 200-day SMA
 within its 5-year history. Empty if history < 200 days.
 
-Return Period: last 105 weeks (limited by AIFS.DE)
+Return Period: last 106 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-13 05:56 UTC_
+_Last updated: 2026-12-19 12:16 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
-| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 261 | 23.85% | 5.79% | 3.43 | 34% |
-| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 261 | 30.19% | 7.84% | 3.34 | 30% |
-| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 261 | 21.69% | 6.53% | 2.71 | 26% |
-| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 105 | 67.08% | 25.67% | 2.46 | **3%** |
-| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 261 | 36.42% | 13.43% | 2.41 | 17% |
-| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 261 | 34.86% | 13.06% | 2.36 | **97%** |
-| SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 19.11% | 6.85% | 2.21 | **5%** |
-| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 180 | 24.11% | 9.35% | 2.15 | **4%** |
-| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 76.73% | 35.92% | 2.02 | **4%** |
-| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 108 | 25.56% | 11.03% | 1.95 | **2%** |
-| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 261 | 32.84% | 15.41% | 1.87 | **5%** |
-| QQQ | Invesco QQQ Trust | USD | 261 | 23.84% | 10.83% | 1.83 | **7%** |
-| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 112 | 25.88% | 12.62% | 1.73 | **1%** |
-| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 112 | 18.63% | 9.15% | 1.60 | **1%** |
-| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 234 | 87.75% | 64.59% | 1.30 | **3%** |
-| MAGS | Roundhill Magnificent Seven ETF | USD | 192 | 19.56% | 12.89% | 1.21 | **3%** |
+| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 261 | 23.53% | 6.14% | 3.18 | 36% |
+| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 261 | 29.73% | 8.38% | 3.07 | 15% |
+| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 261 | 21.37% | 6.84% | 2.54 | 28% |
+| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 106 | 66.48% | 25.78% | 2.42 | **9%** |
+| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 261 | 36.15% | 13.46% | 2.39 | 28% |
+| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 261 | 34.83% | 12.94% | 2.38 | **98%** |
+| SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 18.89% | 6.96% | 2.14 | 12% |
+| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 181 | 23.71% | 9.65% | 2.04 | **6%** |
+| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 75.60% | 36.36% | 1.97 | **8%** |
+| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 109 | 25.04% | 11.47% | 1.83 | **3%** |
+| QQQ | Invesco QQQ Trust | USD | 261 | 23.58% | 10.89% | 1.80 | 14% |
+| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 261 | 32.14% | 15.94% | 1.76 | **3%** |
+| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 113 | 25.55% | 12.72% | 1.69 | **8%** |
+| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 113 | 18.31% | 9.33% | 1.53 | **7%** |
+| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 235 | 85.77% | 65.19% | 1.25 | **5%** |
+| MAGS | Roundhill Magnificent Seven ETF | USD | 193 | 19.17% | 13.05% | 1.16 | 12% |
 
 CSV files, with empty values for symbols with less history than the period:
 
-- [Common period (105 weeks)](data/stocks-52w-short.csv)
+- [Common period (106 weeks)](data/stocks-52w-short.csv)
 - [3 years (156 weeks)](data/stocks-52w-3y.csv)
 - [5 years (261 weeks)](data/stocks-52w-5y.csv)
 

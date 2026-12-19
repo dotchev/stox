@@ -1,17 +1,17 @@
 symbol,name,currency,weeks,gmean,std,sharpe,t200
-TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,261,0.1968,0.0965,1.62,0.30
-ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,261,0.2822,0.1522,1.59,0.05
-VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,261,0.1600,0.1063,1.13,0.26
-XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,261,0.2816,0.2145,1.13,0.17
-CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,261,0.4693,0.3817,1.12,0.04
-SPY,State Street SPDR S&P 500 ETF Trust,USD,261,0.1659,0.1153,1.09,0.05
-IFSW.MI,iShares STOXX World Equity Multifactor UCITS ETF USD (Acc),EUR,261,0.1515,0.1068,1.04,0.34
-QQQ,Invesco QQQ Trust,USD,261,0.2134,0.1674,1.04,0.07
-FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,261,0.1302,0.1598,0.56,0.97
-TOPT,iShares Top 20 U.S. Stocks ETF,USD,112,,,,0.01
-MAGS,Roundhill Magnificent Seven ETF,USD,192,,,,0.03
-QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,112,,,,0.01
-WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,108,,,,0.02
-AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,105,,,,0.03
-XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,180,,,,0.04
-JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,234,,,,0.03
+TDIV.AS,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,EUR,261,0.1968,0.0966,1.62,0.15
+ESIF.DE,iShares MSCI Europe Financials Sector UCITS ETF,EUR,261,0.2826,0.1515,1.60,0.03
+XAIX.DE,Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C,EUR,261,0.2853,0.2101,1.17,0.28
+VHVE.MI,Vanguard FTSE Developed World UCITS ETF USD Accumulation,EUR,261,0.1613,0.1041,1.16,0.28
+CHIP.PA,Amundi MSCI Semiconductors UCITS ETF Acc,EUR,261,0.4735,0.3777,1.15,0.08
+SPY,State Street SPDR S&P 500 ETF Trust,USD,261,0.1673,0.1133,1.12,0.12
+IFSW.MI,iShares STOXX World Equity Multifactor UCITS ETF USD (Acc),EUR,261,0.1528,0.1049,1.07,0.36
+QQQ,Invesco QQQ Trust,USD,261,0.2159,0.1638,1.07,0.14
+FBT.MI,First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation,EUR,261,0.1320,0.1598,0.58,0.98
+TOPT,iShares Top 20 U.S. Stocks ETF,USD,113,,,,0.07
+MAGS,Roundhill Magnificent Seven ETF,USD,193,,,,0.12
+QTOP,iShares Nasdaq Top 30 Stocks ETF,USD,113,,,,0.08
+WMSE.DE,Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc,EUR,109,,,,0.03
+AIFS.DE,iShares AI Infrastructure UCITS ETF USD (Acc),EUR,106,,,,0.09
+XWEM.DE,Xtrackers MSCI World Momentum ESG UCITS ETF 1C,EUR,181,,,,0.06
+JEDI.DE,VanEck Space Innovators UCITS ETF A USD Acc,EUR,235,,,,0.05

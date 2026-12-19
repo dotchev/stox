@@ -17,7 +17,7 @@
   "fulldayChange": 0.79,
   "fulldayChangePercent": 1.453,
   "fiftyTwoWeekHigh": 57.83,
-  "fiftyTwoWeekLow": 47.4,
+  "fiftyTwoWeekLow": 47.435,
   "regularMarketDayHigh": 55.22,
   "regularMarketDayLow": 54.53,
   "regularMarketVolume": 48683,
@@ -27,16 +27,16 @@
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-18T09:00:00+01:00",
-      "start": "2026-12-18T09:00:00+01:00"
+      "start": "2026-12-18T09:00:00+01:00",
+      "end": "2026-12-18T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-18T17:30:00+01:00",
-      "start": "2026-12-18T09:00:00+01:00"
+      "start": "2026-12-18T09:00:00+01:00",
+      "end": "2026-12-18T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-18T17:30:00+01:00",
-      "start": "2026-12-18T17:30:00+01:00"
+      "start": "2026-12-18T17:30:00+01:00",
+      "end": "2026-12-18T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
