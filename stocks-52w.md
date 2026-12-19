@@ -10,7 +10,7 @@ within its 5-year history. Empty if history < 200 days.
 
 Return Period: last 106 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-19 19:06 UTC_
+_Last updated: 2026-12-19 20:52 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
@@ -22,11 +22,11 @@ _Last updated: 2026-12-19 19:06 UTC_
 | FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 261 | 34.83% | 12.94% | 2.38 | **98%** |
 | SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 18.89% | 6.96% | 2.14 | 12% |
 | XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 181 | 23.71% | 9.65% | 2.04 | **6%** |
-| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 75.60% | 36.36% | 1.97 | **8%** |
-| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 109 | 25.04% | 11.47% | 1.83 | **3%** |
+| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 75.60% | 36.36% | 1.97 | **9%** |
+| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 109 | 25.04% | 11.47% | 1.83 | **4%** |
 | QQQ | Invesco QQQ Trust | USD | 261 | 23.58% | 10.89% | 1.80 | 14% |
 | ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 261 | 32.14% | 15.94% | 1.76 | **3%** |
-| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 113 | 25.55% | 12.72% | 1.69 | **8%** |
+| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 113 | 25.55% | 12.72% | 1.69 | **9%** |
 | TOPT | iShares Top 20 U.S. Stocks ETF | USD | 113 | 18.31% | 9.33% | 1.53 | **7%** |
 | JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 235 | 85.77% | 65.19% | 1.25 | **5%** |
 | MAGS | Roundhill Magnificent Seven ETF | USD | 193 | 19.17% | 13.05% | 1.16 | 12% |

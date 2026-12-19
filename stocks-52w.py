@@ -2,10 +2,12 @@
 over the weekly history common to all symbols (max 5 years), and save the
 stats over that period, 3 years and 5 years to data/stocks-52w-*.csv.
 """
+import math
 from datetime import datetime, timezone
 from textwrap import dedent
 import pandas as pd
-from scipy.stats import gmean
+from metrics import (change_weeks, return_stats, risk_free_return, sma_temperature,
+                     sma_window)
 from yfetch import (get_stock_history, get_stock_name, get_stock_currency,
                     to_currency, to_weekly)
 
@@ -28,21 +30,8 @@ symbols = [
     'IFSW.MI',  # iShares STOXX World Equity Multifactor UCITS ETF USD (Acc)
 ]
 
-weeks = 52
-risk_free_return = 0.04  # 4%
-sma_window = 200  # days
-
 # Reuse history fetched within the last day
 cache_days = 1
-
-
-def sma_temperature(closes, window=sma_window):
-    """Share of past distances to the SMA below the current one; NaN when there
-    is less than `window` days of history."""
-    dist = (closes / closes.rolling(window=window).mean() - 1).dropna()
-    if dist.empty:
-        return float('nan')
-    return (dist < dist.iloc[-1]).mean()
 
 
 def load_histories():
@@ -53,8 +42,7 @@ def load_histories():
         daily = get_stock_history(symbol, period='5y', interval='1d', cache_days=cache_days)
         if daily.empty:
             raise RuntimeError(f'No history for {symbol}')
-        # Yahoo sometimes returns a last row with volume but no prices
-        t200[symbol] = sma_temperature(daily.Close.dropna())
+        t200[symbol] = sma_temperature(daily.Close)
         usd = to_currency(daily, symbol, 'USD', period='5y', cache_days=cache_days)
         histories[symbol] = to_weekly(usd, symbol)
     return histories, t200
@@ -65,22 +53,18 @@ def crunch(histories, t200, history_weeks):
     empty gmean, std and sharpe."""
     rows = []
     for symbol, history in histories.items():
-        available_weeks = len(history)
-        if available_weeks < history_weeks:
-            gmean_change = std = float('nan')
+        if len(history) < history_weeks:
+            gmean_change = std = sharpe = math.nan
         else:
-            history = history.tail(history_weeks)
-            changes = history.Close.pct_change(periods=weeks, fill_method=None).dropna()
-            gmean_change = gmean(1 + changes) - 1 if len(changes) else float('nan')
-            std = changes.std()
+            gmean_change, std, sharpe = return_stats(history.Close.tail(history_weeks))
         rows.append({
             'symbol': symbol,
             'name': get_stock_name(symbol),
             'currency': get_stock_currency(symbol),
-            'weeks': available_weeks,
+            'weeks': len(history),
             'gmean': gmean_change,
             'std': std,
-            'sharpe': (gmean_change - risk_free_return) / std,
+            'sharpe': sharpe,
             't200': t200[symbol],
         })
     return pd.DataFrame(rows).sort_values(by='sharpe', ascending=False).reset_index(drop=True)
@@ -97,22 +81,12 @@ def fmt_t200(t200):
     return text
 
 
-def formatted(df):
-    """The stats for the CSVs: fractions (0.1958 = 19.58%), at the report's precision."""
-    return df.assign(
-        gmean=df.gmean.map(lambda x: fmt(x, '.4f')),
-        std=df['std'].map(lambda x: fmt(x, '.4f')),
-        sharpe=df.sharpe.map(lambda x: fmt(x, '.2f')),
-        t200=df.t200.map(lambda x: fmt(x, '.2f')),
-    )
-
-
 def main():
     histories, t200 = load_histories()
     # Common period: all symbols trade to the present, so the shortest
     # history sets how many recent weeks they share. Histories too short for
     # a single 52-week change are left out and get empty values.
-    lengths = {s: len(h) for s, h in histories.items() if len(h) > weeks}
+    lengths = {s: len(h) for s, h in histories.items() if len(h) > change_weeks}
     limiting_symbol = min(lengths, key=lengths.get, default=None)
     history_weeks = lengths.get(limiting_symbol, 0)
 
@@ -121,7 +95,8 @@ def main():
     stats = {period: crunch(histories, t200, n) for period, n in periods.items()}
     for period, n in periods.items():
         path = f'data/stocks-52w-{period}.csv'
-        formatted(stats[period]).to_csv(path, index=False)
+        # unrounded fractions (0.1958 = 19.58%), empty when NaN
+        stats[period].to_csv(path, index=False)
         print(f'Wrote {path} ({n} weeks)')
 
     df = stats['short']
@@ -131,7 +106,7 @@ def main():
         f.write(dedent(f"""\
             # 52-Week Returns
 
-            Geometric mean and standard deviation of rolling {weeks}-week returns in USD,
+            Geometric mean and standard deviation of rolling {change_weeks}-week returns in USD,
             over the weekly history common to all symbols (max 5 years).
 
             Sharpe = (gmean - {risk_free_return:.0%}) / std.

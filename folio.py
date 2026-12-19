@@ -1,17 +1,21 @@
 """Write data/folio.csv with per-symbol return, risk, range, revenue growth,
 T200 and low lookback stats for the portfolio watchlist.
+
+gmean, std and sharpe are from returns in USD, converted at each day's
+exchange rate, so that symbols listed in different currencies compare like in
+stocks-52w.py. The other price stats are in the listing's own currency.
 """
 import json
+import math
 import os
 import pandas as pd
 import yfinance as yf
 from datetime import date
-from scipy.stats import gmean
-from yfetch import delay, get_stock_history, get_stock_name, get_stock_metadata, to_weekly
+from metrics import return_stats, sma_temperature, sma_window
+from yfetch import (delay, get_stock_history, get_stock_name, get_stock_metadata,
+                    to_currency, to_weekly)
 
-risk_free_return = 4/100
 history_weeks = 3 * 52 # 3Y
-change_weeks = 52 # 1Y
 range_window = 5 # ~ month
 cache_days = 1 # how long to cache price history
 revenue_cache_days = 5 # revenue changes once a quarter
@@ -133,22 +137,6 @@ def get_revenue_growth(symbol):
         json.dump(revenue_cache, f, indent=2, sort_keys=True)
     return growth
 
-def temperature(series):
-    """Share of past values at or below the last one, None if the series is empty."""
-    series = series.dropna()
-    if len(series) == 0:
-        return None
-    return (series <= series.iloc[-1]).mean()
-
-def sma_temperature(symbol, daily, window=200):
-    """Temperature of the distance to the SMA over daily history."""
-    sma = daily.Close.rolling(window=window).mean()
-    if sma.dropna().empty:
-        print(f'Not enough history for {symbol}: {len(daily)} days, need {window}')
-        return None
-    return temperature(daily.Close / sma - 1)
-
-
 def low_weeks(lows):
     """Number of weeks, counting the last one, over which the last week's low
     is the lowest - i.e. how far back the price goes before an earlier, lower
@@ -172,15 +160,18 @@ def main():
             continue
         all_weekly = to_weekly(daily, symbol)
         weekly = all_weekly.tail(history_weeks)
+        # returns in USD, for comparison across listing currencies
+        usd = to_currency(daily, symbol, 'USD', period='5y', cache_days=cache_days)
+        usd_weekly = to_weekly(usd, symbol).tail(history_weeks)
 
         if len(weekly) < history_weeks:
             print(f'Not enough history for {symbol}: {len(weekly)} weeks, need {history_weeks}')
-            gmean_change = std = sharpe = None
+            gmean_change = std = sharpe = math.nan
         else:
-            changes = weekly.Close.pct_change(periods=change_weeks, fill_method=None).dropna()
-            gmean_change = gmean(1 + changes) - 1 # geometric mean of changes
-            std = changes.std()
-            sharpe = (gmean_change - risk_free_return) / std
+            gmean_change, std, sharpe = return_stats(usd_weekly.Close)
+        t200 = sma_temperature(daily.Close)
+        if pd.isna(t200):
+            print(f'Not enough history for {symbol}: {len(daily)} days, need {sma_window}')
 
         high = weekly.High.rolling(range_window).max()
         low = weekly.Low.rolling(range_window).min()
@@ -189,14 +180,14 @@ def main():
         rows.append({
             'symbol': symbol, # ticker as given to yfinance
             'name': get_stock_name(symbol), # short name from yfinance metadata
-            'price': weekly.Close.iloc[-1], # last close (latest bar)
+            'price': weekly.Close.iloc[-1], # last close (latest bar), listing currency
             'weeks': len(weekly), # weekly bars used, capped at history_weeks (3Y = 156)
-            'gmean': gmean_change, # geometric mean of the 52w changes over 3y
-            'std': std, # std dev of the 52w changes over 3y
+            'gmean': gmean_change, # geometric mean of the 52w changes in USD over 3y
+            'std': std, # std dev of the 52w changes in USD over 3y
             'sharpe': sharpe, # (gmean - risk_free_return 4%) / std, over 3y
             'range': range.mean(), # mean over 3y of 2*(high-low)/(high+low) per rolling range_window (5W)
             'revenue': get_revenue_growth(symbol), # YoY growth of latest quarterly revenue (5 quarters)
-            'T200': sma_temperature(symbol, daily, window=200), # temperature over 5y of distance to the 200-day SMA
+            'T200': t200, # share of the 5y of distances to the 200-day SMA at or below the last one
             'lowback': low_weeks(all_weekly.Low), # weeks over which last week's low is the lowest, max 5y
         })
 
