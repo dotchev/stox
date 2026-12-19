@@ -35,19 +35,21 @@ def return_stats(weekly_closes, change_weeks=change_weeks,
 
 
 def sma_temperature(daily_closes, window=sma_window):
-    """Share of past distances to the SMA at or below the current one, counting
-    the current one; NaN when there is less than `window` days of history.
+    """Percentile of the last close's distance to the SMA among the distances
+    of the earlier closes: the share of them at or below it. NaN when there are
+    no earlier distances, i.e. less than `window` + 1 days of history.
 
     Args:
         daily_closes (pandas.Series): Daily closes, oldest first
         window (int): SMA window, in days
 
     Returns:
-        float: Fraction from 0 to 1 (1 = the furthest above the SMA so far)
+        float: Fraction from 0 to 1 (0 = the furthest below the SMA so far,
+            1 = the furthest above)
     """
     # Yahoo sometimes returns a last row with volume but no prices
     closes = daily_closes.dropna()
     dist = (closes / closes.rolling(window=window).mean() - 1).dropna()
-    if dist.empty:
+    if len(dist) < 2:
         return math.nan
-    return (dist <= dist.iloc[-1]).mean()
+    return (dist.iloc[:-1] <= dist.iloc[-1]).mean()
