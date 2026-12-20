@@ -152,6 +152,51 @@ def _incomplete_tail(history):
     return not history.empty and pd.isna(history['Close'].iloc[-1])
 
 
+# How long after a session end the quote is surely final
+_quote_delay = timedelta(hours=1)
+
+
+def _fill_tail_from_quote(history, meta):
+    """Fill the Close of an empty latest bar from the quote price in the chart
+    metadata of the same request.
+
+    Only a final close is used: the quote must be from the bar's own trading
+    day, and either stamped at or after that day's regular session end, or
+    that session must be over. An intraday price is left out, and the bar
+    stays empty for the retry to pick up.
+
+    Returns the history, with the latest Close filled when that was possible.
+    """
+    if not _incomplete_tail(history) or not meta:
+        return history
+    price = meta.get('regularMarketPrice')
+    quote_time = meta.get('regularMarketTime')
+    session = (meta.get('currentTradingPeriod') or {}).get('regular') or {}
+    session_end = session.get('end')
+    tz = meta.get('exchangeTimezoneName')
+    if price is None or pd.isna(price) or quote_time is None \
+            or session_end is None or not tz:
+        return history
+
+    quote_time = pd.Timestamp(quote_time).tz_convert(tz)
+    session_end = pd.Timestamp(session_end).tz_convert(tz)
+    bar = history.index[-1]
+    bar_day = (bar.tz_convert(tz) if bar.tz is not None else bar).date()
+    if session_end.date() != bar_day or quote_time.date() != bar_day:
+        return history
+    # A thinly traded listing may have no trade after the session end, so its
+    # last trade becomes final once the session is over. Yahoo's quotes lag by
+    # up to about 20 minutes, hence the margin.
+    session_over = datetime.now(timezone.utc) >= session_end + _quote_delay
+    if quote_time < session_end and not session_over:
+        return history
+
+    history = history.copy()
+    history.iloc[-1, history.columns.get_loc('Close')] = price
+    print(f"Filled the latest close on {bar_day} from the quote: {price}")
+    return history
+
+
 def _complete(history):
     """Drop the trailing bars Yahoo has not filled in yet, so that callers never
     see a NaN latest price. The cache file keeps them, to trigger the retry."""
@@ -216,10 +261,16 @@ def get_stock_history(symbol, period='5y', interval='1d', cache_days=2):
 
     # Capture the full metadata from the same request (no extra API call)
     try:
-        _save_metadata(symbol, ticker_data.get_history_metadata())
+        meta = ticker_data.get_history_metadata()
+        _save_metadata(symbol, meta)
     except Exception as e:
         print(f'No metadata for {symbol}: {e}')
         _metadata_misses.add(symbol)
+        meta = None
+
+    # The quote describes the current day, so it can only stand in for a daily bar
+    if interval == '1d':
+        history = _fill_tail_from_quote(history, meta)
 
     # Cache the result, but never an empty fetch: Yahoo returns no rows on
     # transient failures, and caching that would hide good data for cache_days.
