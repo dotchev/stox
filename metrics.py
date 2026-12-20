@@ -56,14 +56,11 @@ def sma_temperature(daily_closes, window=sma_window):
 
 
 def sma_temperature_price(daily_closes, window, percentile=0.5):
-    """Price at which the last close would have the given SMA temperature:
-    the close whose distance to the SMA (which itself includes that close)
-    equals the `percentile` quantile of the earlier distances. The earlier
-    closes stay as they are. NaN when there are no earlier distances.
-
-    With d the target distance and S the sum of the window - 1 closes before
-    the last, P / ((S + P) / window) - 1 = d gives
-    P = (1 + d) * S / (window - 1 - d).
+    """Price at the given SMA temperature, as in stock-range.ipynb: the last
+    SMA moved by the `percentile` quantile of all distances to the SMA,
+    SMA * (1 + quantile). The SMA is held at its last value, so it is an
+    approximation: at that price the SMA itself would move slightly. NaN when
+    there is less than `window` days of history.
 
     Args:
         daily_closes (pandas.Series): Daily closes, oldest first
@@ -74,9 +71,8 @@ def sma_temperature_price(daily_closes, window, percentile=0.5):
         float: Price in the closes' currency
     """
     closes = daily_closes.dropna()
-    dist = (closes / closes.rolling(window=window).mean() - 1).dropna()
-    if len(dist) < 2:
+    sma = closes.rolling(window=window).mean()
+    dist = (closes / sma - 1).dropna()
+    if dist.empty:
         return math.nan
-    d = dist.iloc[:-1].quantile(percentile)
-    s = closes.iloc[-window:-1].sum()
-    return (1 + d) * s / (window - 1 - d)
+    return sma.iloc[-1] * (1 + dist.quantile(percentile))

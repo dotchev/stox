@@ -1,5 +1,5 @@
 """Write data/folio.csv with per-symbol return, risk, range, revenue growth,
-T200, T50P50 and low lookback stats for the portfolio watchlist.
+T200, M50 and low lookback stats for the portfolio watchlist.
 
 gmean, std and sharpe are from returns in USD, converted at each day's
 exchange rate, so that symbols listed in different currencies compare like in
@@ -172,7 +172,7 @@ def main():
         t200 = sma_temperature(daily.Close)
         if pd.isna(t200):
             print(f'Not enough history for {symbol}: {len(daily)} days, need {sma_window}')
-        t50p50 = sma_temperature_price(daily.Close, window=50, percentile=0.5)
+        m50 = sma_temperature_price(daily.Close, window=50, percentile=0.5)
 
         high = weekly.High.rolling(range_window).max()
         low = weekly.Low.rolling(range_window).min()
@@ -190,7 +190,7 @@ def main():
             'revenue': get_revenue_growth(symbol), # YoY growth of latest quarterly revenue (5 quarters)
             'T200': t200, # percentile of the last distance to the 200-day SMA among the earlier ones, max 5y
             'lowback': low_weeks(all_weekly.Low), # weeks over which last week's low is the lowest, max 5y
-            'T50P50': t50p50, # price at which the 50-day SMA temperature would be 50% (median distance), listing currency
+            'M50': m50, # 50-day SMA * (1 + median distance to it), as in stock-range.ipynb, listing currency
         })
 
     df = pd.DataFrame(rows)
