@@ -34,14 +34,17 @@ def return_stats(weekly_closes, change_weeks=change_weeks,
     return gmean_change, std, (gmean_change - risk_free_return) / std
 
 
-def sma_temperature(daily_closes, window=sma_window):
-    """Percentile of the last close's distance to the SMA among the distances
-    of the earlier closes: the share of them at or below it. NaN when there are
-    no earlier distances, i.e. less than `window` + 1 days of history.
+def sma_temperature(daily_closes, window=sma_window, price=None):
+    """Percentile of a price's distance to the last SMA among the distances of
+    all closes to their SMA, the last one included: the share of them at or
+    below it. The inverse of sma_temperature_price, which uses the same
+    distances and the same last SMA. NaN when there is less than `window`
+    days of history.
 
     Args:
         daily_closes (pandas.Series): Daily closes, oldest first
         window (int): SMA window, in days
+        price (float): Price to rate; the last close when None
 
     Returns:
         float: Fraction from 0 to 1 (0 = the furthest below the SMA so far,
@@ -49,18 +52,21 @@ def sma_temperature(daily_closes, window=sma_window):
     """
     # Yahoo sometimes returns a last row with volume but no prices
     closes = daily_closes.dropna()
-    dist = (closes / closes.rolling(window=window).mean() - 1).dropna()
-    if len(dist) < 2:
+    sma = closes.rolling(window=window).mean()
+    dist = (closes / sma - 1).dropna()
+    if dist.empty:
         return math.nan
-    return (dist.iloc[:-1] <= dist.iloc[-1]).mean()
+    d = dist.iloc[-1] if price is None else price / sma.iloc[-1] - 1
+    return (dist <= d).mean()
 
 
-def sma_temperature_price(daily_closes, window, percentile=0.5):
-    """Price at the given SMA temperature, as in stock-range.ipynb: the last
-    SMA moved by the `percentile` quantile of all distances to the SMA,
-    SMA * (1 + quantile). The SMA is held at its last value, so it is an
-    approximation: at that price the SMA itself would move slightly. NaN when
-    there is less than `window` days of history.
+def sma_temperature_price(daily_closes, window=sma_window, percentile=0.5):
+    """Price at the given SMA temperature, the inverse of sma_temperature, as
+    in stock-range.ipynb: the last SMA moved by the `percentile` quantile of
+    all distances to the SMA, SMA * (1 + quantile). Like sma_temperature, it
+    holds the SMA at its last value: if the price really moved there, the SMA
+    would move slightly too. NaN when there is less than `window` days of
+    history.
 
     Args:
         daily_closes (pandas.Series): Daily closes, oldest first

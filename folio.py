@@ -188,7 +188,7 @@ def main():
             'sharpe': sharpe, # (gmean - risk_free_return 4%) / std, over 3y
             'range': range.mean(), # mean over 3y of 2*(high-low)/(high+low) per rolling range_window (5W)
             'revenue': get_revenue_growth(symbol), # YoY growth of latest quarterly revenue (5 quarters)
-            'T200': t200, # percentile of the last distance to the 200-day SMA among the earlier ones, max 5y
+            'T200': t200, # percentile of the last distance to the 200-day SMA among all distances, today included, max 5y
             'lowback': low_weeks(all_weekly.Low), # weeks over which last week's low is the lowest, max 5y
             'M50': m50, # 50-day SMA * (1 + median distance to it), as in stock-range.ipynb, listing currency
         })
