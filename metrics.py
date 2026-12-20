@@ -53,3 +53,30 @@ def sma_temperature(daily_closes, window=sma_window):
     if len(dist) < 2:
         return math.nan
     return (dist.iloc[:-1] <= dist.iloc[-1]).mean()
+
+
+def sma_temperature_price(daily_closes, window, percentile=0.5):
+    """Price at which the last close would have the given SMA temperature:
+    the close whose distance to the SMA (which itself includes that close)
+    equals the `percentile` quantile of the earlier distances. The earlier
+    closes stay as they are. NaN when there are no earlier distances.
+
+    With d the target distance and S the sum of the window - 1 closes before
+    the last, P / ((S + P) / window) - 1 = d gives
+    P = (1 + d) * S / (window - 1 - d).
+
+    Args:
+        daily_closes (pandas.Series): Daily closes, oldest first
+        window (int): SMA window, in days
+        percentile (float): Target temperature, from 0 to 1
+
+    Returns:
+        float: Price in the closes' currency
+    """
+    closes = daily_closes.dropna()
+    dist = (closes / closes.rolling(window=window).mean() - 1).dropna()
+    if len(dist) < 2:
+        return math.nan
+    d = dist.iloc[:-1].quantile(percentile)
+    s = closes.iloc[-window:-1].sum()
+    return (1 + d) * s / (window - 1 - d)
