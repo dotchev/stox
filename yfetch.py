@@ -152,13 +152,18 @@ def _incomplete_tail(history):
     return not history.empty and pd.isna(history['Close'].iloc[-1])
 
 
+# How long after a session end the quote is surely final
+_quote_delay = timedelta(hours=1)
+
+
 def _fill_tail_from_quote(history, meta):
     """Fill the Close of an empty latest bar from the quote price in the chart
     metadata of the same request.
 
     Only a final close is used: the quote must be from the bar's own trading
-    day and stamped at or after that day's regular session end. An intraday
-    price is left out, and the bar stays empty for the retry to pick up.
+    day, and either stamped at or after that day's regular session end, or
+    that session must be over. An intraday price is left out, and the bar
+    stays empty for the retry to pick up.
 
     Returns the history, with the latest Close filled when that was possible.
     """
@@ -177,8 +182,13 @@ def _fill_tail_from_quote(history, meta):
     session_end = pd.Timestamp(session_end).tz_convert(tz)
     bar = history.index[-1]
     bar_day = (bar.tz_convert(tz) if bar.tz is not None else bar).date()
-    if session_end.date() != bar_day or quote_time.date() != bar_day \
-            or quote_time < session_end:
+    if session_end.date() != bar_day or quote_time.date() != bar_day:
+        return history
+    # A thinly traded listing may have no trade after the session end, so its
+    # last trade becomes final once the session is over. Yahoo's quotes lag by
+    # up to about 20 minutes, hence the margin.
+    session_over = datetime.now(timezone.utc) >= session_end + _quote_delay
+    if quote_time < session_end and not session_over:
         return history
 
     history = history.copy()
