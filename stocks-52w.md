@@ -10,7 +10,7 @@ within its 5-year history. Empty if history < 200 days.
 
 Return Period: last 106 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-20 09:07 UTC_
+_Last updated: 2026-12-22 05:48 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
@@ -23,10 +23,11 @@ _Last updated: 2026-12-20 09:07 UTC_
 | SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 18.89% | 6.96% | 2.14 | 12% |
 | XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 181 | 23.76% | 9.57% | 2.07 | **10%** |
 | CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 75.63% | 36.34% | 1.97 | **9%** |
+| SPMO | Invesco S&P 500 Momentum ETF | USD | 261 | 26.00% | 11.76% | 1.87 | **3%** |
 | WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 109 | 25.11% | 11.35% | 1.86 | **8%** |
 | QQQ | Invesco QQQ Trust | USD | 261 | 23.58% | 10.89% | 1.80 | 14% |
 | ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 261 | 32.18% | 15.88% | 1.78 | **4%** |
-| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 113 | 25.55% | 12.72% | 1.69 | **8%** |
+| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 113 | 25.55% | 12.72% | 1.69 | **9%** |
 | TOPT | iShares Top 20 U.S. Stocks ETF | USD | 113 | 18.31% | 9.33% | 1.53 | **7%** |
 | JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 235 | 85.84% | 65.14% | 1.26 | **5%** |
 | MAGS | Roundhill Magnificent Seven ETF | USD | 193 | 19.17% | 13.05% | 1.16 | 12% |
