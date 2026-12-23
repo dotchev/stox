@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2019-02-05T09:00:00+01:00",
-  "regularMarketTime": "2026-12-18T17:35:54+01:00",
+  "regularMarketTime": "2026-12-23T17:35:55+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 210.0,
-  "regularMarketChangePercent": 2.389,
-  "fulldayPrice": 210.0,
-  "fulldayChange": 4.9,
-  "fulldayChangePercent": 2.389,
+  "regularMarketPrice": 210.4,
+  "regularMarketChangePercent": 0.935,
+  "fulldayPrice": 210.4,
+  "fulldayChange": 1.95,
+  "fulldayChangePercent": 0.935,
   "fiftyTwoWeekHigh": 227.3,
   "fiftyTwoWeekLow": 141.46,
-  "regularMarketDayHigh": 210.2,
-  "regularMarketDayLow": 204.05,
-  "regularMarketVolume": 34312,
+  "regularMarketDayHigh": 211.3,
+  "regularMarketDayLow": 209.6,
+  "regularMarketVolume": 16854,
   "longName": "Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C",
   "shortName": "Xtr.(IE)-Art.Int.+Big Data ETFR",
-  "chartPreviousClose": 87.29,
+  "chartPreviousClose": 89.74,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-18T07:00:00+01:00",
-      "end": "2026-12-18T09:00:00+01:00"
+      "start": "2026-12-23T07:00:00+01:00",
+      "end": "2026-12-23T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-18T09:00:00+01:00",
-      "end": "2026-12-18T17:30:00+01:00"
+      "start": "2026-12-23T09:00:00+01:00",
+      "end": "2026-12-23T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-18T17:30:00+01:00",
-      "end": "2026-12-18T20:30:00+01:00"
+      "start": "2026-12-23T17:30:00+01:00",
+      "end": "2026-12-23T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,29 +57,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-13T23:00:00.000Z",
-      "end": "2026-12-14T16:30:00.000Z",
-      "start": "2026-12-14T08:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-14T23:00:00.000Z",
-      "end": "2026-12-15T16:30:00.000Z",
-      "start": "2026-12-15T08:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-15T23:00:00.000Z",
-      "end": "2026-12-16T16:30:00.000Z",
-      "start": "2026-12-16T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-16T23:00:00.000Z",
-      "end": "2026-12-17T16:30:00.000Z",
-      "start": "2026-12-17T08:00:00.000Z"
+      "start": "2026-12-17T08:00:00.000Z",
+      "end": "2026-12-17T16:30:00.000Z"
     },
     {
       "Date": "2026-12-17T23:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z"
+      "start": "2026-12-18T08:00:00.000Z",
+      "end": "2026-12-18T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-20T23:00:00.000Z",
+      "start": "2026-12-21T08:00:00.000Z",
+      "end": "2026-12-21T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-21T23:00:00.000Z",
+      "start": "2026-12-22T08:00:00.000Z",
+      "end": "2026-12-22T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-22T23:00:00.000Z",
+      "start": "2026-12-23T08:00:00.000Z",
+      "end": "2026-12-23T16:30:00.000Z"
     }
   ]
 }

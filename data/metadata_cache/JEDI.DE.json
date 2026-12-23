@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2022-06-24T09:00:00+02:00",
-  "regularMarketTime": "2026-12-18T17:36:01+01:00",
+  "regularMarketTime": "2026-12-23T17:36:12+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 65.65,
-  "regularMarketChangePercent": 1.218,
-  "fulldayPrice": 65.65,
-  "fulldayChange": 0.79,
-  "fulldayChangePercent": 1.218,
+  "regularMarketPrice": 68.43,
+  "regularMarketChangePercent": 0.544,
+  "fulldayPrice": 68.43,
+  "fulldayChange": 0.37,
+  "fulldayChangePercent": 0.544,
   "fiftyTwoWeekHigh": 121.24,
   "fiftyTwoWeekLow": 53.33,
-  "regularMarketDayHigh": 66.01,
-  "regularMarketDayLow": 64.15,
-  "regularMarketVolume": 47655,
+  "regularMarketDayHigh": 69.5,
+  "regularMarketDayLow": 67.94,
+  "regularMarketVolume": 47366,
   "longName": "VanEck Space Innovators UCITS ETF A USD Acc",
   "shortName": "VanECK Space UCITS ETF        R",
   "chartPreviousClose": 20.304,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-18T09:00:00+01:00",
-      "start": "2026-12-18T07:00:00+01:00"
+      "start": "2026-12-23T07:00:00+01:00",
+      "end": "2026-12-23T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-18T17:30:00+01:00",
-      "start": "2026-12-18T09:00:00+01:00"
+      "start": "2026-12-23T09:00:00+01:00",
+      "end": "2026-12-23T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-18T20:30:00+01:00",
-      "start": "2026-12-18T17:30:00+01:00"
+      "start": "2026-12-23T17:30:00+01:00",
+      "end": "2026-12-23T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,21 +56,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-13T23:00:00.000Z",
-      "start": "2026-12-14T08:00:00.000Z",
-      "end": "2026-12-14T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-14T23:00:00.000Z",
-      "start": "2026-12-15T08:00:00.000Z",
-      "end": "2026-12-15T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-15T23:00:00.000Z",
-      "start": "2026-12-16T08:00:00.000Z",
-      "end": "2026-12-16T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-16T23:00:00.000Z",
       "start": "2026-12-17T08:00:00.000Z",
       "end": "2026-12-17T16:30:00.000Z"
@@ -79,6 +64,21 @@
       "Date": "2026-12-17T23:00:00.000Z",
       "start": "2026-12-18T08:00:00.000Z",
       "end": "2026-12-18T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-20T23:00:00.000Z",
+      "start": "2026-12-21T08:00:00.000Z",
+      "end": "2026-12-21T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-21T23:00:00.000Z",
+      "start": "2026-12-22T08:00:00.000Z",
+      "end": "2026-12-22T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-22T23:00:00.000Z",
+      "start": "2026-12-23T08:00:00.000Z",
+      "end": "2026-12-23T16:30:00.000Z"
     }
   ]
 }

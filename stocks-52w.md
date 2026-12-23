@@ -8,33 +8,34 @@ Sharpe = (gmean - 4%) / std.
 T200 = percentile of the current distance from the 200-day SMA
 within its 5-year history. Empty if history < 200 days.
 
-Return Period: last 106 weeks (limited by AIFS.DE)
+Return Period: last 107 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-22 05:48 UTC_
+_Last updated: 2026-12-23 20:55 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
-| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 261 | 23.59% | 6.01% | 3.26 | 47% |
-| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 261 | 29.77% | 8.28% | 3.11 | 24% |
-| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 261 | 21.42% | 6.73% | 2.59 | 37% |
-| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 106 | 66.56% | 25.70% | 2.43 | 11% |
-| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 261 | 36.22% | 13.39% | 2.41 | 39% |
-| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 261 | 34.88% | 12.94% | 2.39 | **99%** |
-| SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 18.89% | 6.96% | 2.14 | 12% |
-| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 181 | 23.76% | 9.57% | 2.07 | **10%** |
-| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 261 | 75.63% | 36.34% | 1.97 | **9%** |
-| SPMO | Invesco S&P 500 Momentum ETF | USD | 261 | 26.00% | 11.76% | 1.87 | **3%** |
-| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 109 | 25.11% | 11.35% | 1.86 | **8%** |
-| QQQ | Invesco QQQ Trust | USD | 261 | 23.58% | 10.89% | 1.80 | 14% |
-| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 261 | 32.18% | 15.88% | 1.78 | **4%** |
-| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 113 | 25.55% | 12.72% | 1.69 | **9%** |
-| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 113 | 18.31% | 9.33% | 1.53 | **7%** |
-| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 235 | 85.84% | 65.14% | 1.26 | **5%** |
-| MAGS | Roundhill Magnificent Seven ETF | USD | 193 | 19.17% | 13.05% | 1.16 | 12% |
+| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 262 | 23.27% | 6.35% | 3.03 | 51% |
+| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 262 | 29.35% | 8.70% | 2.91 | 43% |
+| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 262 | 21.11% | 7.02% | 2.44 | 42% |
+| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 262 | 34.79% | 12.83% | 2.40 | **99%** |
+| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 107 | 65.89% | 25.89% | 2.39 | **10%** |
+| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 262 | 35.92% | 13.44% | 2.38 | 38% |
+| SPY | State Street SPDR S&P 500 ETF Trust | USD | 262 | 18.68% | 7.06% | 2.08 | 14% |
+| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 182 | 23.36% | 9.88% | 1.96 | 10% |
+| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 262 | 74.34% | 36.96% | 1.90 | **7%** |
+| SPMO | Invesco S&P 500 Momentum ETF | USD | 262 | 25.62% | 11.95% | 1.81 | **3%** |
+| QQQ | Invesco QQQ Trust | USD | 262 | 23.30% | 10.98% | 1.76 | 14% |
+| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 110 | 24.59% | 11.78% | 1.75 | **9%** |
+| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 262 | 31.55% | 16.30% | 1.69 | **10%** |
+| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 114 | 25.22% | 12.83% | 1.65 | **9%** |
+| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 114 | 18.00% | 9.50% | 1.47 | **9%** |
+| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 236 | 83.86% | 65.74% | 1.21 | **8%** |
+| MAGS | Roundhill Magnificent Seven ETF | USD | 194 | 18.81% | 13.18% | 1.12 | 15% |
+| ASWC.DE | HANetf ICAV - Future of Defence UCITS ETF - Accumulating | EUR | 182 | 25.30% | 19.20% | 1.11 | 83% |
 
 CSV files, with empty values for symbols with less history than the period:
 
-- [Common period (106 weeks)](data/stocks-52w-short.csv)
+- [Common period (107 weeks)](data/stocks-52w-short.csv)
 - [3 years (156 weeks)](data/stocks-52w-3y.csv)
 - [5 years (261 weeks)](data/stocks-52w-5y.csv)
 
