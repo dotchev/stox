@@ -29,6 +29,7 @@ symbols = [
     'FBT.MI',   # First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation
     'JEDI.DE',  # VanEck Space Innovators UCITS ETF A USD Acc
     'IFSW.MI',  # iShares STOXX World Equity Multifactor UCITS ETF USD (Acc)
+    'ASWC.DE',  # HANetf Future of Defence UCITS ETF
 ]
 
 # Reuse history fetched within the last day
