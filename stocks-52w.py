@@ -18,7 +18,6 @@ symbols = [
     'MAGS',     # Roundhill Magnificent Seven ETF
     'QTOP',     # iShares Nasdaq Top 30 Stocks ETF
     'SPMO',     # Invesco S&P 500 Momentum ETF
-    'WMSE.DE',  # Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc
     'VHVE.MI',  # Vanguard FTSE Developed World UCITS ETF USD Accumulation
     'AIFS.DE',  # iShares AI Infrastructure UCITS ETF USD (Acc)
     'XAIX.DE',  # Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C
