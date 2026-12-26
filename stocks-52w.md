@@ -10,7 +10,7 @@ within its 5-year history. Empty if history < 200 days.
 
 Return Period: last 107 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-26 12:15 UTC_
+_Last updated: 2026-12-26 19:25 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
@@ -25,7 +25,6 @@ _Last updated: 2026-12-26 12:15 UTC_
 | CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 262 | 74.38% | 36.91% | 1.91 | **7%** |
 | SPMO | Invesco S&P 500 Momentum ETF | USD | 261 | 25.63% | 11.94% | 1.81 | **3%** |
 | QQQ | Invesco QQQ Trust | USD | 261 | 23.31% | 10.96% | 1.76 | 14% |
-| WMSE.DE | Amundi MSCI World Momentum Screened Factor UCITS ETF USD Acc | EUR | 110 | 24.60% | 11.77% | 1.75 | **9%** |
 | ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 262 | 31.56% | 16.29% | 1.69 | **10%** |
 | QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 114 | 25.23% | 12.82% | 1.66 | 10% |
 | TOPT | iShares Top 20 U.S. Stocks ETF | USD | 114 | 18.02% | 9.48% | 1.48 | 11% |
