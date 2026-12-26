@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2026-03-30T09:00:00+02:00",
-  "regularMarketTime": "2026-12-18T17:36:11+01:00",
+  "regularMarketTime": "2026-12-23T17:36:05+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 6.721,
-  "regularMarketChangePercent": 2.815,
-  "fulldayPrice": 6.721,
-  "fulldayChange": 0.184,
-  "fulldayChangePercent": 2.815,
+  "regularMarketPrice": 6.6,
+  "regularMarketChangePercent": 1.538,
+  "fulldayPrice": 6.6,
+  "fulldayChange": 0.1,
+  "fulldayChangePercent": 1.538,
   "fiftyTwoWeekHigh": 9.0,
   "fiftyTwoWeekLow": 5.4,
-  "regularMarketDayHigh": 6.721,
-  "regularMarketDayLow": 6.476,
-  "regularMarketVolume": 11409,
+  "regularMarketDayHigh": 6.62,
+  "regularMarketDayLow": 6.51,
+  "regularMarketVolume": 9106,
   "longName": "Defiance AI & Power Infrastructure ETF USD Acc",
   "shortName": "H.I.I.-DEFIANCE AI&P.I.U.ETF  R",
   "chartPreviousClose": 6.446,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-18T09:00:00+01:00",
-      "start": "2026-12-18T07:00:00+01:00"
+      "start": "2026-12-23T07:00:00+01:00",
+      "end": "2026-12-23T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-18T17:30:00+01:00",
-      "start": "2026-12-18T09:00:00+01:00"
+      "start": "2026-12-23T09:00:00+01:00",
+      "end": "2026-12-23T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-18T20:30:00+01:00",
-      "start": "2026-12-18T17:30:00+01:00"
+      "start": "2026-12-23T17:30:00+01:00",
+      "end": "2026-12-23T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -54,21 +54,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-13T23:00:00.000Z",
-      "start": "2026-12-14T08:00:00.000Z",
-      "end": "2026-12-14T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-14T23:00:00.000Z",
-      "start": "2026-12-15T08:00:00.000Z",
-      "end": "2026-12-15T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-15T23:00:00.000Z",
-      "start": "2026-12-16T08:00:00.000Z",
-      "end": "2026-12-16T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-16T23:00:00.000Z",
       "start": "2026-12-17T08:00:00.000Z",
       "end": "2026-12-17T16:30:00.000Z"
@@ -77,6 +62,21 @@
       "Date": "2026-12-17T23:00:00.000Z",
       "start": "2026-12-18T08:00:00.000Z",
       "end": "2026-12-18T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-20T23:00:00.000Z",
+      "start": "2026-12-21T08:00:00.000Z",
+      "end": "2026-12-21T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-21T23:00:00.000Z",
+      "start": "2026-12-22T08:00:00.000Z",
+      "end": "2026-12-22T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-22T23:00:00.000Z",
+      "start": "2026-12-23T08:00:00.000Z",
+      "end": "2026-12-23T16:30:00.000Z"
     }
   ]
 }

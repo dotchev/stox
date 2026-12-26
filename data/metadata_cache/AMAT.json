@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "1980-03-17T09:30:00-05:00",
-  "regularMarketTime": "2026-12-18T16:00:01-05:00",
+  "regularMarketTime": "2026-12-24T13:00:01-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 328.26,
-  "regularMarketChangePercent": 0.518,
-  "fulldayPrice": 328.26,
-  "fulldayChange": 2.551,
-  "fulldayChangePercent": 0.781,
+  "regularMarketPrice": 297.52,
+  "regularMarketChangePercent": -1.523,
+  "fulldayPrice": 297.52,
+  "fulldayChange": -5.385,
+  "fulldayChangePercent": -1.783,
   "fiftyTwoWeekHigh": 739.67,
   "fiftyTwoWeekLow": 255.96,
-  "regularMarketDayHigh": 328.555,
-  "regularMarketDayLow": 310.855,
-  "regularMarketVolume": 15658593,
+  "regularMarketDayHigh": 302.48,
+  "regularMarketDayLow": 294.51,
+  "regularMarketVolume": 2477731,
   "longName": "Applied Materials, Inc.",
   "shortName": "Applied Materials, Inc.",
-  "chartPreviousClose": 146.15,
+  "chartPreviousClose": 155.49,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-18T04:00:00-05:00",
-      "end": "2026-12-18T09:30:00-05:00"
+      "start": "2026-12-24T04:00:00-05:00",
+      "end": "2026-12-24T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-18T09:30:00-05:00",
-      "end": "2026-12-18T16:00:00-05:00"
+      "start": "2026-12-24T09:30:00-05:00",
+      "end": "2026-12-24T13:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-18T16:00:00-05:00",
-      "end": "2026-12-18T20:00:00-05:00"
+      "start": "2026-12-24T13:00:00-05:00",
+      "end": "2026-12-24T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,42 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-14T05:00:00.000Z",
-      "pre_start": "2026-12-14T09:00:00.000Z",
-      "pre_end": "2026-12-14T14:30:00.000Z",
-      "start": "2026-12-14T14:30:00.000Z",
-      "end": "2026-12-14T21:00:00.000Z",
-      "post_start": "2026-12-14T21:00:00.000Z",
-      "post_end": "2026-12-15T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-15T05:00:00.000Z",
-      "pre_start": "2026-12-15T09:00:00.000Z",
-      "pre_end": "2026-12-15T14:30:00.000Z",
-      "start": "2026-12-15T14:30:00.000Z",
-      "end": "2026-12-15T21:00:00.000Z",
-      "post_start": "2026-12-15T21:00:00.000Z",
-      "post_end": "2026-12-16T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-16T05:00:00.000Z",
-      "pre_start": "2026-12-16T09:00:00.000Z",
-      "pre_end": "2026-12-16T14:30:00.000Z",
-      "start": "2026-12-16T14:30:00.000Z",
-      "end": "2026-12-16T21:00:00.000Z",
-      "post_start": "2026-12-16T21:00:00.000Z",
-      "post_end": "2026-12-17T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-17T05:00:00.000Z",
-      "pre_start": "2026-12-17T09:00:00.000Z",
-      "pre_end": "2026-12-17T14:30:00.000Z",
-      "start": "2026-12-17T14:30:00.000Z",
-      "end": "2026-12-17T21:00:00.000Z",
-      "post_start": "2026-12-17T21:00:00.000Z",
-      "post_end": "2026-12-18T01:00:00.000Z"
-    },
-    {
       "Date": "2026-12-18T05:00:00.000Z",
       "pre_start": "2026-12-18T09:00:00.000Z",
       "pre_end": "2026-12-18T14:30:00.000Z",
@@ -100,6 +64,42 @@
       "end": "2026-12-18T21:00:00.000Z",
       "post_start": "2026-12-18T21:00:00.000Z",
       "post_end": "2026-12-19T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-21T05:00:00.000Z",
+      "pre_start": "2026-12-21T09:00:00.000Z",
+      "pre_end": "2026-12-21T14:30:00.000Z",
+      "start": "2026-12-21T14:30:00.000Z",
+      "end": "2026-12-21T21:00:00.000Z",
+      "post_start": "2026-12-21T21:00:00.000Z",
+      "post_end": "2026-12-22T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-22T05:00:00.000Z",
+      "pre_start": "2026-12-22T09:00:00.000Z",
+      "pre_end": "2026-12-22T14:30:00.000Z",
+      "start": "2026-12-22T14:30:00.000Z",
+      "end": "2026-12-22T21:00:00.000Z",
+      "post_start": "2026-12-22T21:00:00.000Z",
+      "post_end": "2026-12-23T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-23T05:00:00.000Z",
+      "pre_start": "2026-12-23T09:00:00.000Z",
+      "pre_end": "2026-12-23T14:30:00.000Z",
+      "start": "2026-12-23T14:30:00.000Z",
+      "end": "2026-12-23T21:00:00.000Z",
+      "post_start": "2026-12-23T21:00:00.000Z",
+      "post_end": "2026-12-24T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-24T05:00:00.000Z",
+      "pre_start": "2026-12-24T09:00:00.000Z",
+      "pre_end": "2026-12-24T14:30:00.000Z",
+      "start": "2026-12-24T14:30:00.000Z",
+      "end": "2026-12-24T18:00:00.000Z",
+      "post_start": "2026-12-24T18:00:00.000Z",
+      "post_end": "2026-12-25T01:00:00.000Z"
     }
   ]
 }

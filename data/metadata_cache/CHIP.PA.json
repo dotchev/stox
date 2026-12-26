@@ -6,37 +6,37 @@
   "fullExchangeName": "Paris",
   "instrumentType": "ETF",
   "firstTradeDate": "2008-01-02T09:00:00+01:00",
-  "regularMarketTime": "2026-12-23T17:35:11+01:00",
+  "regularMarketTime": "2026-12-24T14:00:03+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Paris",
-  "regularMarketPrice": 91.29,
-  "regularMarketChangePercent": 0.884,
-  "fulldayPrice": 91.29,
-  "fulldayChange": 0.8,
-  "fulldayChangePercent": 0.884,
+  "regularMarketPrice": 92.67,
+  "regularMarketChangePercent": 1.512,
+  "fulldayPrice": 92.67,
+  "fulldayChange": 1.38,
+  "fulldayChangePercent": 1.512,
   "fiftyTwoWeekHigh": 127.69,
-  "fiftyTwoWeekLow": 69.899,
-  "regularMarketDayHigh": 91.84,
-  "regularMarketDayLow": 89.94,
-  "regularMarketVolume": 9239,
+  "fiftyTwoWeekLow": 69.968,
+  "regularMarketDayHigh": 93.05,
+  "regularMarketDayLow": 92.49,
+  "regularMarketVolume": 10798,
   "longName": "Amundi MSCI Semiconductors UCITS ETF Acc",
   "shortName": "Amundi MSCI Semiconductors UCIT",
-  "chartPreviousClose": 27.851,
+  "chartPreviousClose": 27.74,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-23T09:00:00+01:00",
-      "start": "2026-12-23T09:00:00+01:00"
+      "start": "2026-12-24T09:00:00+01:00",
+      "end": "2026-12-24T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-23T17:30:00+01:00",
-      "start": "2026-12-23T09:00:00+01:00"
+      "start": "2026-12-24T09:00:00+01:00",
+      "end": "2026-12-24T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-23T17:30:00+01:00",
-      "start": "2026-12-23T17:30:00+01:00"
+      "start": "2026-12-24T17:30:00+01:00",
+      "end": "2026-12-24T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,29 +57,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-16T23:00:00.000Z",
-      "end": "2026-12-17T16:30:00.000Z",
-      "start": "2026-12-17T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-17T23:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z"
+      "start": "2026-12-18T08:00:00.000Z",
+      "end": "2026-12-18T16:30:00.000Z"
     },
     {
       "Date": "2026-12-20T23:00:00.000Z",
-      "end": "2026-12-21T16:30:00.000Z",
-      "start": "2026-12-21T08:00:00.000Z"
+      "start": "2026-12-21T08:00:00.000Z",
+      "end": "2026-12-21T16:30:00.000Z"
     },
     {
       "Date": "2026-12-21T23:00:00.000Z",
-      "end": "2026-12-22T16:30:00.000Z",
-      "start": "2026-12-22T08:00:00.000Z"
+      "start": "2026-12-22T08:00:00.000Z",
+      "end": "2026-12-22T16:30:00.000Z"
     },
     {
       "Date": "2026-12-22T23:00:00.000Z",
-      "end": "2026-12-23T16:30:00.000Z",
-      "start": "2026-12-23T08:00:00.000Z"
+      "start": "2026-12-23T08:00:00.000Z",
+      "end": "2026-12-23T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-23T23:00:00.000Z",
+      "start": "2026-12-24T08:00:00.000Z",
+      "end": "2026-12-24T16:30:00.000Z"
     }
   ]
 }

@@ -6,37 +6,37 @@
   "fullExchangeName": "Amsterdam",
   "instrumentType": "ETF",
   "firstTradeDate": "2016-05-23T09:00:00+02:00",
-  "regularMarketTime": "2026-12-23T17:35:13+01:00",
+  "regularMarketTime": "2026-12-24T14:00:25+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Amsterdam",
-  "regularMarketPrice": 56.44,
-  "regularMarketChangePercent": 0.876,
-  "fulldayPrice": 56.44,
-  "fulldayChange": 0.49,
-  "fulldayChangePercent": 0.876,
+  "regularMarketPrice": 56.65,
+  "regularMarketChangePercent": 0.372,
+  "fulldayPrice": 56.65,
+  "fulldayChange": 0.21,
+  "fulldayChangePercent": 0.372,
   "fiftyTwoWeekHigh": 57.83,
   "fiftyTwoWeekLow": 47.72,
-  "regularMarketDayHigh": 56.54,
-  "regularMarketDayLow": 56.17,
-  "regularMarketVolume": 40390,
+  "regularMarketDayHigh": 56.69,
+  "regularMarketDayLow": 56.58,
+  "regularMarketVolume": 14039,
   "longName": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
   "shortName": "VanEck Morningstar Developed Ma",
-  "chartPreviousClose": 30.77,
+  "chartPreviousClose": 30.84,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-23T09:00:00+01:00",
-      "start": "2026-12-23T09:00:00+01:00"
+      "start": "2026-12-24T09:00:00+01:00",
+      "end": "2026-12-24T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-23T17:30:00+01:00",
-      "start": "2026-12-23T09:00:00+01:00"
+      "start": "2026-12-24T09:00:00+01:00",
+      "end": "2026-12-24T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-23T17:30:00+01:00",
-      "start": "2026-12-23T17:30:00+01:00"
+      "start": "2026-12-24T17:30:00+01:00",
+      "end": "2026-12-24T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,11 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-16T23:00:00.000Z",
-      "start": "2026-12-17T08:00:00.000Z",
-      "end": "2026-12-17T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-17T23:00:00.000Z",
       "start": "2026-12-18T08:00:00.000Z",
       "end": "2026-12-18T16:30:00.000Z"
@@ -80,6 +75,11 @@
       "Date": "2026-12-22T23:00:00.000Z",
       "start": "2026-12-23T08:00:00.000Z",
       "end": "2026-12-23T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-23T23:00:00.000Z",
+      "start": "2026-12-24T08:00:00.000Z",
+      "end": "2026-12-24T16:30:00.000Z"
     }
   ]
 }

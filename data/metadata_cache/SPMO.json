@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2015-10-12T09:30:00-04:00",
-  "regularMarketTime": "2026-12-23T15:54:50-05:00",
+  "regularMarketTime": "2026-12-24T13:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 128.64,
-  "regularMarketChangePercent": 0.657,
-  "fulldayPrice": 128.64,
-  "fulldayChange": 0.84,
-  "fulldayChangePercent": 0.657,
+  "regularMarketPrice": 129.01,
+  "regularMarketChangePercent": 0.202,
+  "fulldayPrice": 129.01,
+  "fulldayChange": -0.019,
+  "fulldayChangePercent": -0.015,
   "fiftyTwoWeekHigh": 162.3,
   "fiftyTwoWeekLow": 107.24,
-  "regularMarketDayHigh": 128.65,
-  "regularMarketDayLow": 126.94,
-  "regularMarketVolume": 901546,
+  "regularMarketDayHigh": 129.59,
+  "regularMarketDayLow": 128.64,
+  "regularMarketVolume": 962922,
   "longName": "Invesco S&P 500 Momentum ETF",
   "shortName": "Invesco S&P 500 Momentum ETF",
   "chartPreviousClose": 64.168,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-23T04:00:00-05:00",
-      "end": "2026-12-23T09:30:00-05:00"
+      "start": "2026-12-24T04:00:00-05:00",
+      "end": "2026-12-24T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-23T09:30:00-05:00",
-      "end": "2026-12-23T16:00:00-05:00"
+      "start": "2026-12-24T09:30:00-05:00",
+      "end": "2026-12-24T13:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-23T16:00:00-05:00",
-      "end": "2026-12-23T20:00:00-05:00"
+      "start": "2026-12-24T13:00:00-05:00",
+      "end": "2026-12-24T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-17T05:00:00.000Z",
-      "pre_start": "2026-12-17T09:00:00.000Z",
-      "pre_end": "2026-12-17T14:30:00.000Z",
-      "start": "2026-12-17T14:30:00.000Z",
-      "end": "2026-12-17T21:00:00.000Z",
-      "post_start": "2026-12-17T21:00:00.000Z",
-      "post_end": "2026-12-18T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-18T05:00:00.000Z",
       "pre_start": "2026-12-18T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-23T21:00:00.000Z",
       "post_start": "2026-12-23T21:00:00.000Z",
       "post_end": "2026-12-24T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-24T05:00:00.000Z",
+      "pre_start": "2026-12-24T09:00:00.000Z",
+      "pre_end": "2026-12-24T14:30:00.000Z",
+      "start": "2026-12-24T14:30:00.000Z",
+      "end": "2026-12-24T18:00:00.000Z",
+      "post_start": "2026-12-24T18:00:00.000Z",
+      "post_end": "2026-12-25T01:00:00.000Z"
     }
   ]
 }
