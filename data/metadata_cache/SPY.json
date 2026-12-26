@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "1993-01-29T09:30:00-05:00",
-  "regularMarketTime": "2026-12-23T15:54:49-05:00",
+  "regularMarketTime": "2026-12-24T13:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 734.2,
-  "regularMarketChangePercent": 0.755,
-  "fulldayPrice": 734.2,
-  "fulldayChange": 5.5,
-  "fulldayChangePercent": 0.755,
+  "regularMarketPrice": 740.23,
+  "regularMarketChangePercent": 0.788,
+  "fulldayPrice": 740.23,
+  "fulldayChange": 5.401,
+  "fulldayChangePercent": 0.735,
   "fiftyTwoWeekHigh": 781.62,
   "fiftyTwoWeekLow": 629.28,
-  "regularMarketDayHigh": 734.345,
-  "regularMarketDayLow": 726.95,
-  "regularMarketVolume": 25969599,
+  "regularMarketDayHigh": 740.46,
+  "regularMarketDayLow": 736.28,
+  "regularMarketVolume": 27997541,
   "longName": "State Street SPDR S&P 500 ETF Trust",
   "shortName": "State Street SPDR S&P 500 ETF T",
   "chartPreviousClose": 470.6,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-23T09:30:00-05:00",
-      "start": "2026-12-23T04:00:00-05:00"
+      "end": "2026-12-24T09:30:00-05:00",
+      "start": "2026-12-24T04:00:00-05:00"
     },
     "regular": {
-      "end": "2026-12-23T16:00:00-05:00",
-      "start": "2026-12-23T09:30:00-05:00"
+      "end": "2026-12-24T13:00:00-05:00",
+      "start": "2026-12-24T09:30:00-05:00"
     },
     "post": {
-      "end": "2026-12-23T20:00:00-05:00",
-      "start": "2026-12-23T16:00:00-05:00"
+      "end": "2026-12-24T20:00:00-05:00",
+      "start": "2026-12-24T13:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-17T05:00:00.000Z",
-      "pre_start": "2026-12-17T09:00:00.000Z",
-      "pre_end": "2026-12-17T14:30:00.000Z",
-      "start": "2026-12-17T14:30:00.000Z",
-      "end": "2026-12-17T21:00:00.000Z",
-      "post_start": "2026-12-17T21:00:00.000Z",
-      "post_end": "2026-12-18T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-18T05:00:00.000Z",
       "pre_start": "2026-12-18T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-23T21:00:00.000Z",
       "post_start": "2026-12-23T21:00:00.000Z",
       "post_end": "2026-12-24T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-24T05:00:00.000Z",
+      "pre_start": "2026-12-24T09:00:00.000Z",
+      "pre_end": "2026-12-24T14:30:00.000Z",
+      "start": "2026-12-24T14:30:00.000Z",
+      "end": "2026-12-24T18:00:00.000Z",
+      "post_start": "2026-12-24T18:00:00.000Z",
+      "post_end": "2026-12-25T01:00:00.000Z"
     }
   ]
 }

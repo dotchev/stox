@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGM",
   "instrumentType": "ETF",
   "firstTradeDate": "2024-10-24T09:30:00-04:00",
-  "regularMarketTime": "2026-12-23T15:54:40-05:00",
+  "regularMarketTime": "2026-12-24T12:59:59-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 34.98,
-  "regularMarketChangePercent": 1.333,
-  "fulldayPrice": 34.98,
-  "fulldayChange": 0.46,
-  "fulldayChangePercent": 1.333,
+  "regularMarketPrice": 35.159,
+  "regularMarketChangePercent": 0.454,
+  "fulldayPrice": 35.159,
+  "fulldayChange": 0.18,
+  "fulldayChangePercent": 0.514,
   "fiftyTwoWeekHigh": 40.5,
   "fiftyTwoWeekLow": 28.71,
-  "regularMarketDayHigh": 34.98,
-  "regularMarketDayLow": 34.4,
-  "regularMarketVolume": 193914,
+  "regularMarketDayHigh": 35.327,
+  "regularMarketDayLow": 35.101,
+  "regularMarketVolume": 50344,
   "longName": "iShares Nasdaq Top 30 Stocks ETF",
   "shortName": "iShares Nasdaq Top 30 Stocks ET",
   "chartPreviousClose": 24.75,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-23T04:00:00-05:00",
-      "end": "2026-12-23T09:30:00-05:00"
+      "start": "2026-12-24T04:00:00-05:00",
+      "end": "2026-12-24T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-23T09:30:00-05:00",
-      "end": "2026-12-23T16:00:00-05:00"
+      "start": "2026-12-24T09:30:00-05:00",
+      "end": "2026-12-24T13:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-23T16:00:00-05:00",
-      "end": "2026-12-23T20:00:00-05:00"
+      "start": "2026-12-24T13:00:00-05:00",
+      "end": "2026-12-24T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,15 +55,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-17T05:00:00.000Z",
-      "pre_start": "2026-12-17T09:00:00.000Z",
-      "pre_end": "2026-12-17T14:30:00.000Z",
-      "start": "2026-12-17T14:30:00.000Z",
-      "end": "2026-12-17T21:00:00.000Z",
-      "post_start": "2026-12-17T21:00:00.000Z",
-      "post_end": "2026-12-18T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-18T05:00:00.000Z",
       "pre_start": "2026-12-18T09:00:00.000Z",
@@ -99,6 +90,15 @@
       "end": "2026-12-23T21:00:00.000Z",
       "post_start": "2026-12-23T21:00:00.000Z",
       "post_end": "2026-12-24T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-24T05:00:00.000Z",
+      "pre_start": "2026-12-24T09:00:00.000Z",
+      "pre_end": "2026-12-24T14:30:00.000Z",
+      "start": "2026-12-24T14:30:00.000Z",
+      "end": "2026-12-24T18:00:00.000Z",
+      "post_start": "2026-12-24T18:00:00.000Z",
+      "post_end": "2026-12-25T01:00:00.000Z"
     }
   ]
 }
