@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2021-04-14T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:01-05:00",
+  "regularMarketTime": "2026-12-28T10:57:02-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 101.72,
-  "regularMarketChangePercent": 3.553,
-  "fulldayPrice": 101.72,
+  "regularMarketPrice": 97.99,
+  "regularMarketChangePercent": -3.667,
+  "fulldayPrice": 97.99,
   "fulldayChange": 2.603,
   "fulldayChangePercent": 2.65,
   "fiftyTwoWeekHigh": 263.07,
   "fiftyTwoWeekLow": 84.7,
-  "regularMarketDayHigh": 102.96,
-  "regularMarketDayLow": 99.06,
-  "regularMarketVolume": 5863513,
+  "regularMarketDayHigh": 99.13,
+  "regularMarketDayLow": 96.86,
+  "regularMarketVolume": 2661085,
   "longName": "Coinbase Global, Inc.",
   "shortName": "Coinbase Global, Inc.",
-  "chartPreviousClose": 268.15,
+  "chartPreviousClose": 261.33,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

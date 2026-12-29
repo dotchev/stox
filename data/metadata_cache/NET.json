@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSE",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2019-09-13T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:38-05:00",
+  "regularMarketTime": "2026-12-28T10:55:49-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 396.92,
-  "regularMarketChangePercent": 0.392,
-  "fulldayPrice": 396.92,
+  "regularMarketPrice": 386.89,
+  "regularMarketChangePercent": -2.527,
+  "fulldayPrice": 386.89,
   "fulldayChange": 1.366,
   "fulldayChangePercent": 0.345,
   "fiftyTwoWeekHigh": 400.31,
   "fiftyTwoWeekLow": 158.83,
-  "regularMarketDayHigh": 400.31,
-  "regularMarketDayLow": 393.51,
-  "regularMarketVolume": 1172445,
+  "regularMarketDayHigh": 395.99,
+  "regularMarketDayLow": 386.801,
+  "regularMarketVolume": 588678,
   "longName": "Cloudflare, Inc.",
   "shortName": "Cloudflare, Inc.",
-  "chartPreviousClose": 137.27,
+  "chartPreviousClose": 132.93,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "end": "2026-12-28T09:30:00-05:00",
+      "start": "2026-12-28T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "end": "2026-12-28T16:00:00-05:00",
+      "start": "2026-12-28T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "end": "2026-12-28T20:00:00-05:00",
+      "start": "2026-12-28T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

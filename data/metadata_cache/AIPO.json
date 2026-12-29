@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGM",
   "instrumentType": "ETF",
   "firstTradeDate": "2025-07-25T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:01-05:00",
+  "regularMarketTime": "2026-12-28T10:54:34-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 24.25,
-  "regularMarketChangePercent": 0.373,
-  "fulldayPrice": 24.25,
+  "regularMarketPrice": 24.04,
+  "regularMarketChangePercent": -0.866,
+  "fulldayPrice": 24.04,
   "fulldayChange": 0.16,
   "fulldayChangePercent": 0.662,
   "fiftyTwoWeekHigh": 34.79,
   "fiftyTwoWeekLow": 19.94,
-  "regularMarketDayHigh": 24.39,
-  "regularMarketDayLow": 24.12,
-  "regularMarketVolume": 654922,
+  "regularMarketDayHigh": 24.16,
+  "regularMarketDayLow": 23.98,
+  "regularMarketVolume": 360936,
   "longName": "Defiance AI & Power Infrastructure ETF",
   "shortName": "Defiance AI & Power Infrastruct",
   "chartPreviousClose": 20.21,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-24T09:30:00-05:00",
-      "start": "2026-12-24T04:00:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "end": "2026-12-24T13:00:00-05:00",
-      "start": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "end": "2026-12-24T20:00:00-05:00",
-      "start": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -54,15 +54,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -98,6 +89,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

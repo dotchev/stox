@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2019-11-13T09:30:00-05:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:09:46-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 77.88,
-  "regularMarketChangePercent": 0.581,
-  "fulldayPrice": 77.88,
+  "regularMarketPrice": 76.85,
+  "regularMarketChangePercent": -1.323,
+  "fulldayPrice": 76.85,
   "fulldayChange": -0.03,
   "fulldayChangePercent": -0.039,
   "fiftyTwoWeekHigh": 84.95,
   "fiftyTwoWeekLow": 56.7,
-  "regularMarketDayHigh": 77.93,
-  "regularMarketDayLow": 77.623,
-  "regularMarketVolume": 16184,
+  "regularMarketDayHigh": 76.85,
+  "regularMarketDayLow": 76.37,
+  "regularMarketVolume": 7196,
   "longName": "MicroSectors FANG+ ETN",
   "shortName": "MicroSectors FANG  ETNs due Jan",
-  "chartPreviousClose": 32.56,
+  "chartPreviousClose": 32.65,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

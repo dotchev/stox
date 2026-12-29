@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2002-05-23T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:55:44-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 65.59,
-  "regularMarketChangePercent": 1.297,
-  "fulldayPrice": 65.59,
+  "regularMarketPrice": 64.635,
+  "regularMarketChangePercent": -1.456,
+  "fulldayPrice": 64.635,
   "fulldayChange": 0.75,
   "fulldayChangePercent": 1.158,
   "fiftyTwoWeekHigh": 108.95,
   "fiftyTwoWeekLow": 56.56,
-  "regularMarketDayHigh": 65.75,
-  "regularMarketDayLow": 64.82,
-  "regularMarketVolume": 18554143,
+  "regularMarketDayHigh": 65.465,
+  "regularMarketDayLow": 63.92,
+  "regularMarketVolume": 7558978,
   "longName": "Netflix, Inc.",
   "shortName": "Netflix, Inc.",
-  "chartPreviousClose": 61.409,
+  "chartPreviousClose": 61.071,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "end": "2026-12-28T09:30:00-05:00",
+      "start": "2026-12-28T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "end": "2026-12-28T16:00:00-05:00",
+      "start": "2026-12-28T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "end": "2026-12-28T20:00:00-05:00",
+      "start": "2026-12-28T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

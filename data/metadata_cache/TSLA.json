@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2010-06-29T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:27:54-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 393.52,
-  "regularMarketChangePercent": -0.127,
-  "fulldayPrice": 393.52,
+  "regularMarketPrice": 381.52,
+  "regularMarketChangePercent": -3.049,
+  "fulldayPrice": 381.52,
   "fulldayChange": -1.88,
   "fulldayChangePercent": -0.477,
-  "fiftyTwoWeekHigh": 489.09,
+  "fiftyTwoWeekHigh": 469.4,
   "fiftyTwoWeekLow": 297.38,
-  "regularMarketDayHigh": 399.41,
-  "regularMarketDayLow": 393.03,
-  "regularMarketVolume": 13762933,
+  "regularMarketDayHigh": 391.25,
+  "regularMarketDayLow": 379.78,
+  "regularMarketVolume": 7581568,
   "longName": "Tesla, Inc.",
   "shortName": "Tesla, Inc.",
-  "chartPreviousClose": 355.667,
+  "chartPreviousClose": 362.823,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-24T09:30:00-05:00",
-      "start": "2026-12-24T04:00:00-05:00"
+      "end": "2026-12-28T09:30:00-05:00",
+      "start": "2026-12-28T04:00:00-05:00"
     },
     "regular": {
-      "end": "2026-12-24T13:00:00-05:00",
-      "start": "2026-12-24T09:30:00-05:00"
+      "end": "2026-12-28T16:00:00-05:00",
+      "start": "2026-12-28T09:30:00-05:00"
     },
     "post": {
-      "end": "2026-12-24T20:00:00-05:00",
-      "start": "2026-12-24T13:00:00-05:00"
+      "end": "2026-12-28T20:00:00-05:00",
+      "start": "2026-12-28T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

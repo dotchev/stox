@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2023-05-18T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:53:28-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 74.85,
-  "regularMarketChangePercent": 0.375,
-  "fulldayPrice": 74.85,
+  "regularMarketPrice": 73.45,
+  "regularMarketChangePercent": -1.87,
+  "fulldayPrice": 73.45,
   "fulldayChange": -0.12,
   "fulldayChangePercent": -0.161,
   "fiftyTwoWeekHigh": 105.2,
   "fiftyTwoWeekLow": 57.66,
-  "regularMarketDayHigh": 75.62,
-  "regularMarketDayLow": 74.65,
-  "regularMarketVolume": 115568,
+  "regularMarketDayHigh": 74.026,
+  "regularMarketDayLow": 73.25,
+  "regularMarketVolume": 50820,
   "longName": "Roundhill Generative AI & Technology ETF",
   "shortName": "Roundhill Generative AI & Techn",
   "chartPreviousClose": 25.52,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,15 +55,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -99,6 +90,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

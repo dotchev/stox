@@ -7,11 +7,12 @@ Install dependencies
 pip install -r requirements.txt
 ```
 
-## 52-Week Returns
+## Annualized Returns
 
-[stocks-52w.md](stocks-52w.md) tracks the geometric mean, std and Sharpe
-ratio of rolling 52-week returns over the history common to all symbols
-(max 5 years), updated weekly by a GitHub Actions job.
+[stocks-52w.md](stocks-52w.md) tracks the annualized geometric mean, std and
+Sharpe ratio of rolling returns over the history common to all symbols
+(max 5 years), updated weekly by a GitHub Actions job. The rolling window is
+1/5 of the history, max 52 weeks.
 
 ## Ideas
 

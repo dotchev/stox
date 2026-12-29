@@ -6,37 +6,37 @@
   "fullExchangeName": "Paris",
   "instrumentType": "ETF",
   "firstTradeDate": "2025-10-08T09:00:00+02:00",
-  "regularMarketTime": "2026-12-24T14:00:04+01:00",
+  "regularMarketTime": "2026-12-28T16:41:03+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Paris",
-  "regularMarketPrice": 29.715,
-  "regularMarketChangePercent": 0.712,
-  "fulldayPrice": 29.715,
-  "fulldayChange": 0.21,
-  "fulldayChangePercent": 0.712,
+  "regularMarketPrice": 29.27,
+  "regularMarketChangePercent": -1.505,
+  "fulldayPrice": 29.27,
+  "fulldayChange": -0.445,
+  "fulldayChangePercent": -1.505,
   "fiftyTwoWeekHigh": 40.76,
   "fiftyTwoWeekLow": 22.315,
-  "regularMarketDayHigh": 29.9,
-  "regularMarketDayLow": 29.6,
-  "regularMarketVolume": 1690,
+  "regularMarketDayHigh": 29.35,
+  "regularMarketDayLow": 29.01,
+  "regularMarketVolume": 3294,
   "longName": "WisdomTree Quantum Computing UCITS ETF - USD Acc",
   "shortName": "WisdomTree Quantum Computing UC",
   "chartPreviousClose": 29.98,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-24T09:00:00+01:00",
-      "start": "2026-12-24T09:00:00+01:00"
+      "start": "2026-12-28T09:00:00+01:00",
+      "end": "2026-12-28T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-24T17:30:00+01:00",
-      "start": "2026-12-24T09:00:00+01:00"
+      "start": "2026-12-28T09:00:00+01:00",
+      "end": "2026-12-28T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-24T17:30:00+01:00",
-      "start": "2026-12-24T17:30:00+01:00"
+      "start": "2026-12-28T17:30:00+01:00",
+      "end": "2026-12-28T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -54,11 +54,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-17T23:00:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z"
-    },
     {
       "Date": "2026-12-20T23:00:00.000Z",
       "start": "2026-12-21T08:00:00.000Z",
@@ -78,6 +73,11 @@
       "Date": "2026-12-23T23:00:00.000Z",
       "start": "2026-12-24T08:00:00.000Z",
       "end": "2026-12-24T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-27T23:00:00.000Z",
+      "start": "2026-12-28T08:00:00.000Z",
+      "end": "2026-12-28T16:30:00.000Z"
     }
   ]
 }

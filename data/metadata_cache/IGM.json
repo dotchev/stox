@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2001-03-19T09:30:00-05:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:26:53-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 149.43,
-  "regularMarketChangePercent": 0.491,
-  "fulldayPrice": 149.43,
+  "regularMarketPrice": 148.05,
+  "regularMarketChangePercent": -0.924,
+  "fulldayPrice": 148.05,
   "fulldayChange": 0.68,
   "fulldayChangePercent": 0.457,
   "fiftyTwoWeekHigh": 175.16,
   "fiftyTwoWeekLow": 112.6,
-  "regularMarketDayHigh": 150.05,
-  "regularMarketDayLow": 148.86,
-  "regularMarketVolume": 452255,
+  "regularMarketDayHigh": 148.48,
+  "regularMarketDayLow": 147.19,
+  "regularMarketVolume": 149197,
   "longName": "iShares Expanded Tech Sector ETF",
   "shortName": "iShares Expanded Tech Sector ET",
-  "chartPreviousClose": 73.382,
+  "chartPreviousClose": 74.025,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-24T09:30:00-05:00",
-      "start": "2026-12-24T04:00:00-05:00"
+      "end": "2026-12-28T09:30:00-05:00",
+      "start": "2026-12-28T04:00:00-05:00"
     },
     "regular": {
-      "end": "2026-12-24T13:00:00-05:00",
-      "start": "2026-12-24T09:30:00-05:00"
+      "end": "2026-12-28T16:00:00-05:00",
+      "start": "2026-12-28T09:30:00-05:00"
     },
     "post": {
-      "end": "2026-12-24T20:00:00-05:00",
-      "start": "2026-12-24T13:00:00-05:00"
+      "end": "2026-12-28T20:00:00-05:00",
+      "start": "2026-12-28T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

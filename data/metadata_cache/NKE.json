@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSE",
   "instrumentType": "EQUITY",
   "firstTradeDate": "1980-12-02T09:30:00-05:00",
-  "regularMarketTime": "2026-12-24T13:00:02-05:00",
+  "regularMarketTime": "2026-12-28T10:57:07-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 33.29,
-  "regularMarketChangePercent": 0.848,
-  "fulldayPrice": 33.29,
+  "regularMarketPrice": 33.45,
+  "regularMarketChangePercent": 0.481,
+  "fulldayPrice": 33.45,
   "fulldayChange": 0.138,
   "fulldayChangePercent": 0.419,
   "fiftyTwoWeekHigh": 68.49,
   "fiftyTwoWeekLow": 31.33,
-  "regularMarketDayHigh": 33.41,
-  "regularMarketDayLow": 32.894,
-  "regularMarketVolume": 8595823,
+  "regularMarketDayHigh": 33.686,
+  "regularMarketDayLow": 32.895,
+  "regularMarketVolume": 4922556,
   "longName": "NIKE, Inc.",
   "shortName": "Nike, Inc.",
-  "chartPreviousClose": 165.67,
+  "chartPreviousClose": 166.42,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "end": "2026-12-28T09:30:00-05:00",
+      "start": "2026-12-28T04:00:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "end": "2026-12-28T16:00:00-05:00",
+      "start": "2026-12-28T09:30:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "end": "2026-12-28T20:00:00-05:00",
+      "start": "2026-12-28T16:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2006-09-27T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:15:01-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 187.94,
-  "regularMarketChangePercent": 0.648,
-  "fulldayPrice": 187.94,
+  "regularMarketPrice": 187.35,
+  "regularMarketChangePercent": -0.314,
+  "fulldayPrice": 187.35,
   "fulldayChange": 1.285,
   "fulldayChangePercent": 0.688,
   "fiftyTwoWeekHigh": 207.79,
   "fiftyTwoWeekLow": 173.09,
-  "regularMarketDayHigh": 188.39,
-  "regularMarketDayLow": 187.795,
-  "regularMarketVolume": 46775,
+  "regularMarketDayHigh": 187.37,
+  "regularMarketDayLow": 186.99,
+  "regularMarketVolume": 4227,
   "longName": "iShares Global Industrials ETF",
   "shortName": "iShares Global Industrials ETF",
-  "chartPreviousClose": 121.8,
+  "chartPreviousClose": 123.23,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-24T04:00:00-05:00",
-      "end": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-24T09:30:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-24T13:00:00-05:00",
-      "end": "2026-12-24T20:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

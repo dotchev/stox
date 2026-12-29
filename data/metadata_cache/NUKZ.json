@@ -6,37 +6,37 @@
   "fullExchangeName": "NYSEArca",
   "instrumentType": "ETF",
   "firstTradeDate": "2024-01-24T09:30:00-05:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:55:36-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 57.16,
-  "regularMarketChangePercent": 0.705,
-  "fulldayPrice": 57.16,
+  "regularMarketPrice": 56.765,
+  "regularMarketChangePercent": -0.692,
+  "fulldayPrice": 56.765,
   "fulldayChange": 0.25,
   "fulldayChangePercent": 0.44,
   "fiftyTwoWeekHigh": 77.34,
   "fiftyTwoWeekLow": 49.72,
-  "regularMarketDayHigh": 57.29,
-  "regularMarketDayLow": 56.705,
-  "regularMarketVolume": 48361,
+  "regularMarketDayHigh": 56.865,
+  "regularMarketDayLow": 56.635,
+  "regularMarketVolume": 10909,
   "longName": "Range Nuclear Renaissance ETF",
   "shortName": "Range Nuclear Renaissance Index",
   "chartPreviousClose": 25.58,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-24T09:30:00-05:00",
-      "start": "2026-12-24T04:00:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "end": "2026-12-24T13:00:00-05:00",
-      "start": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "end": "2026-12-24T20:00:00-05:00",
-      "start": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -55,15 +55,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -99,6 +90,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

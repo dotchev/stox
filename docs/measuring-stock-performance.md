@@ -136,6 +136,58 @@ fooled by them.
   replaces half of what goes into the answer.
 - **A single lucky or unlucky day** at either end can't dominate the result.
 
+### Match the window to the history
+
+A one-year window works well on a long history. On a short one it has a flaw: it
+gives **too much weight to the middle**.
+
+A week's price move counts once for every window that contains it. The first
+week is in only one window, and so is the last. A week in the middle is in many.
+The longer the window compared with the history, the stronger this effect:
+
+![Weight of each week with a 52-week and a 21-week window over 2 years](img/window-weights.png)
+
+With a 52-week window over 2 years, a week in the middle counts twice as much as
+the average week, and the weeks near both ends hardly count at all.
+
+Here is what that does to two made-up stocks. Both gain 50% within ten weeks and
+stay flat for the rest of the 2 years. Only the timing differs:
+
+| | CAGR | Gmean, 52-week window | Gmean, 21-week window |
+|---|---|---|---|
+| Gain in the first ten weeks | 22% | 4% | 7% |
+| Gain in the middle ten weeks | 22% | 47% | 29% |
+
+The same gain looks 11 times better in the middle than at the start with the
+52-week window, and 4 times better with the 21-week one. The shorter window does
+not remove the effect, but it makes it much smaller.
+
+So the window should be **a small part of the history**. The rule I use:
+
+> **Window = 1/5 of the history, but no more than 52 weeks.**
+
+| History | Window | Share of the gmean decided by the middle third of the weeks |
+|---|---|---|
+| 2 years | 52 weeks (too long) | 56% |
+| 2 years | **21 weeks** | 42% |
+| 3 years | 52 weeks (too long) | 50% |
+| 3 years | **31 weeks** | 41% |
+| 5 years | **52 weeks** | 42% |
+
+If every week counted equally, that share would be 33%. With this rule, about 60%
+of the weeks get the full weight, and only the first and last fifth count less.
+
+**Why not a tiny window, then?** Because the ends would get almost full weight
+too, and the gmean would turn back into CAGR, with the same dependence on the
+exact dates. One fifth is a compromise between the two problems.
+
+**Results are still per year.** Growth over a shorter window is compounded to 52
+weeks: +8% in 21 weeks is 1.08^(52/21) ≈ 1.21, or **+21% a year**. This keeps
+different window lengths comparable.
+
+*(The other examples in this note use a 52-week window on 3 years of prices, to
+keep them simple. By this rule it would be 31 weeks.)*
+
 ---
 
 ## 3. How bumpy was the ride? Spread ("std")
@@ -150,6 +202,11 @@ one-year result lands from the middle.
 
 A small std means a predictable ride, and a big std means you can't count on any
 particular year.
+
+With a window shorter than a year, the std is converted to a yearly one too, by
+multiplying it by √(52 / window). For 21 weeks that is about 1.57. The square root
+is there because ups and downs partly cancel out over time, so bumpiness grows
+more slowly than time does. It is an approximation, but a common one.
 
 ---
 
@@ -213,8 +270,12 @@ a very good ride.
   in different ones. Otherwise you are partly comparing time periods or exchange
   rates instead of the investments.
 - **You need enough history.** With just over one year of prices there is only one
-  window, which is no better than CAGR. Two years or more gives a meaningful
-  number of windows.
+  52-week window, which is no better than CAGR. A shorter window gives more
+  results, but they still describe just that one year. Two years or more is
+  better.
+- **Size the window to the history.** Use 1/5 of the history, but no more than 52
+  weeks. A window that is too long lets the middle of the period decide the
+  result.
 - **The windows overlap.** Neighbouring windows share 51 of their 52 weeks, so
   105 windows are not 105 independent opinions. Think of the gmean as a smoothed
   view of the same history rather than as extra evidence.
@@ -228,7 +289,8 @@ a very good ride.
 - **CAGR**: steady yearly growth from the first price to the last. Simple, but
   blind to the journey and sensitive to the exact dates.
 - **Sliding 52-week window**: every "bought a year ago, sold today" result in
-  the history, one per week.
+  the history, one per week. On less than 5 years of prices, use a shorter
+  window (1/5 of the history), so that the middle doesn't count too much.
 - **Gmean**: the typical one of those results, computed so that losses count
   properly.
 - **Std**: how spread out those results are, i.e. how bumpy the ride was.

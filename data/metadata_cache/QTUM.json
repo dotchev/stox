@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGM",
   "instrumentType": "ETF",
   "firstTradeDate": "2018-09-05T09:30:00-04:00",
-  "regularMarketTime": "2026-12-24T13:00:00-05:00",
+  "regularMarketTime": "2026-12-28T10:56:20-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 128.68,
-  "regularMarketChangePercent": 0.594,
-  "fulldayPrice": 128.68,
+  "regularMarketPrice": 126.11,
+  "regularMarketChangePercent": -1.997,
+  "fulldayPrice": 126.11,
   "fulldayChange": 0.53,
   "fulldayChangePercent": 0.414,
   "fiftyTwoWeekHigh": 170.0,
   "fiftyTwoWeekLow": 101.41,
-  "regularMarketDayHigh": 129.75,
-  "regularMarketDayLow": 127.866,
-  "regularMarketVolume": 141152,
+  "regularMarketDayHigh": 127.24,
+  "regularMarketDayLow": 126.04,
+  "regularMarketVolume": 106861,
   "longName": "Defiance Quantum ETF",
   "shortName": "Defiance Quantum ETF",
-  "chartPreviousClose": 55.61,
+  "chartPreviousClose": 56.07,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-24T09:30:00-05:00",
-      "start": "2026-12-24T04:00:00-05:00"
+      "start": "2026-12-28T04:00:00-05:00",
+      "end": "2026-12-28T09:30:00-05:00"
     },
     "regular": {
-      "end": "2026-12-24T13:00:00-05:00",
-      "start": "2026-12-24T09:30:00-05:00"
+      "start": "2026-12-28T09:30:00-05:00",
+      "end": "2026-12-28T16:00:00-05:00"
     },
     "post": {
-      "end": "2026-12-24T20:00:00-05:00",
-      "start": "2026-12-24T13:00:00-05:00"
+      "start": "2026-12-28T16:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,15 +56,6 @@
   ],
   "YF repair?": false,
   "tradingPeriods": [
-    {
-      "Date": "2026-12-18T05:00:00.000Z",
-      "pre_start": "2026-12-18T09:00:00.000Z",
-      "pre_end": "2026-12-18T14:30:00.000Z",
-      "start": "2026-12-18T14:30:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
-      "post_start": "2026-12-18T21:00:00.000Z",
-      "post_end": "2026-12-19T01:00:00.000Z"
-    },
     {
       "Date": "2026-12-21T05:00:00.000Z",
       "pre_start": "2026-12-21T09:00:00.000Z",
@@ -100,6 +91,15 @@
       "end": "2026-12-24T18:00:00.000Z",
       "post_start": "2026-12-24T18:00:00.000Z",
       "post_end": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T05:00:00.000Z",
+      "pre_start": "2026-12-28T09:00:00.000Z",
+      "pre_end": "2026-12-28T14:30:00.000Z",
+      "start": "2026-12-28T14:30:00.000Z",
+      "end": "2026-12-28T21:00:00.000Z",
+      "post_start": "2026-12-28T21:00:00.000Z",
+      "post_end": "2026-12-29T01:00:00.000Z"
     }
   ]
 }

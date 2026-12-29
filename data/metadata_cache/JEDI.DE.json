@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2022-06-24T09:00:00+02:00",
-  "regularMarketTime": "2026-12-23T17:36:12+01:00",
+  "regularMarketTime": "2026-12-28T13:36:06+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 68.43,
-  "regularMarketChangePercent": 0.544,
-  "fulldayPrice": 68.43,
-  "fulldayChange": 0.37,
-  "fulldayChangePercent": 0.544,
+  "regularMarketPrice": 65.97,
+  "regularMarketChangePercent": -3.595,
+  "fulldayPrice": 65.97,
+  "fulldayChange": -2.46,
+  "fulldayChangePercent": -3.595,
   "fiftyTwoWeekHigh": 121.24,
   "fiftyTwoWeekLow": 53.33,
-  "regularMarketDayHigh": 69.5,
-  "regularMarketDayLow": 67.94,
-  "regularMarketVolume": 47366,
+  "regularMarketDayHigh": 66.25,
+  "regularMarketDayLow": 65.92,
+  "regularMarketVolume": 18751,
   "longName": "VanEck Space Innovators UCITS ETF A USD Acc",
   "shortName": "VanECK Space UCITS ETF        R",
   "chartPreviousClose": 20.304,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-23T09:00:00+01:00",
-      "start": "2026-12-23T07:00:00+01:00"
+      "end": "2026-12-28T09:00:00+01:00",
+      "start": "2026-12-28T07:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-23T17:30:00+01:00",
-      "start": "2026-12-23T09:00:00+01:00"
+      "end": "2026-12-28T17:30:00+01:00",
+      "start": "2026-12-28T09:00:00+01:00"
     },
     "post": {
-      "end": "2026-12-23T20:30:00+01:00",
-      "start": "2026-12-23T17:30:00+01:00"
+      "end": "2026-12-28T20:30:00+01:00",
+      "start": "2026-12-28T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,11 +56,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-16T23:00:00.000Z",
-      "end": "2026-12-17T16:30:00.000Z",
-      "start": "2026-12-17T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-17T23:00:00.000Z",
       "end": "2026-12-18T16:30:00.000Z",
       "start": "2026-12-18T08:00:00.000Z"
@@ -79,6 +74,11 @@
       "Date": "2026-12-22T23:00:00.000Z",
       "end": "2026-12-23T16:30:00.000Z",
       "start": "2026-12-23T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-27T23:00:00.000Z",
+      "end": "2026-12-28T16:30:00.000Z",
+      "start": "2026-12-28T08:00:00.000Z"
     }
   ]
 }

@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2018-12-06T09:00:00+01:00",
-  "regularMarketTime": "2026-12-23T17:36:00+01:00",
+  "regularMarketTime": "2026-12-28T16:39:19+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 80.65,
-  "regularMarketChangePercent": 0.586,
-  "fulldayPrice": 80.65,
-  "fulldayChange": 0.47,
-  "fulldayChangePercent": 0.586,
+  "regularMarketPrice": 80.87,
+  "regularMarketChangePercent": 0.273,
+  "fulldayPrice": 80.87,
+  "fulldayChange": 0.22,
+  "fulldayChangePercent": 0.273,
   "fiftyTwoWeekHigh": 93.91,
-  "fiftyTwoWeekLow": 59.64,
-  "regularMarketDayHigh": 80.82,
-  "regularMarketDayLow": 80.18,
-  "regularMarketVolume": 19564,
+  "fiftyTwoWeekLow": 60.27,
+  "regularMarketDayHigh": 80.97,
+  "regularMarketDayLow": 80.2,
+  "regularMarketVolume": 23229,
   "longName": "iShares Edge MSCI EM Value Factor UCITS ETF USD (Acc)",
   "shortName": "iShsIV-Edge MSCI EM Value F.  R",
-  "chartPreviousClose": 43.773,
+  "chartPreviousClose": 43.943,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-23T09:00:00+01:00",
-      "start": "2026-12-23T07:00:00+01:00"
+      "start": "2026-12-28T07:00:00+01:00",
+      "end": "2026-12-28T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-23T17:30:00+01:00",
-      "start": "2026-12-23T09:00:00+01:00"
+      "start": "2026-12-28T09:00:00+01:00",
+      "end": "2026-12-28T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-23T20:30:00+01:00",
-      "start": "2026-12-23T17:30:00+01:00"
+      "start": "2026-12-28T17:30:00+01:00",
+      "end": "2026-12-28T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,11 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-16T23:00:00.000Z",
-      "end": "2026-12-17T16:30:00.000Z",
-      "start": "2026-12-17T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-17T23:00:00.000Z",
       "end": "2026-12-18T16:30:00.000Z",
       "start": "2026-12-18T08:00:00.000Z"
@@ -80,6 +75,11 @@
       "Date": "2026-12-22T23:00:00.000Z",
       "end": "2026-12-23T16:30:00.000Z",
       "start": "2026-12-23T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-27T23:00:00.000Z",
+      "end": "2026-12-28T16:30:00.000Z",
+      "start": "2026-12-28T08:00:00.000Z"
     }
   ]
 }

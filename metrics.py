@@ -4,33 +4,44 @@ so that the same symbol gets the same numbers in each.
 import math
 from scipy.stats import gmean
 
-change_weeks = 52  # period of the rolling changes
+weeks_per_year = 52
+changes_per_history = 5  # the history is at least this many times the change period
 risk_free_return = 0.04  # yearly, for the Sharpe ratio
 sma_window = 200  # days
 
 
-def return_stats(weekly_closes, change_weeks=change_weeks,
-                 risk_free_return=risk_free_return):
-    """Geometric mean, standard deviation and Sharpe ratio of the rolling
-    change_weeks changes of the weekly closes.
+def change_period(history_weeks):
+    """Period of the rolling changes, in weeks: 1/5 of the history, but no more
+    than a year."""
+    return min(history_weeks // changes_per_history, weeks_per_year)
 
+
+def return_stats(weekly_closes, risk_free_return=risk_free_return):
+    """Yearly geometric mean, standard deviation and Sharpe ratio of the
+    rolling changes of the weekly closes over change_period weeks.
+
+    Changes over less than a year are annualized: the mean is compounded to 52
+    weeks, the standard deviation is scaled by the square root of time.
     Sharpe = (gmean - risk_free_return) / std. All three are NaN when there are
     too few closes for a single change.
 
     Args:
         weekly_closes (pandas.Series): Weekly closes over the period to
             measure, oldest first
-        change_weeks (int): Period of each change, in weeks
-        risk_free_return (float): Return over change_weeks without risk
+        risk_free_return (float): Yearly return without risk
 
     Returns:
         tuple: (gmean, std, sharpe) as fractions (0.1958 = 19.58%)
     """
-    changes = weekly_closes.pct_change(periods=change_weeks, fill_method=None).dropna()
+    period = change_period(len(weekly_closes))
+    if period < 1:
+        return math.nan, math.nan, math.nan
+    changes = weekly_closes.pct_change(periods=period, fill_method=None).dropna()
     if changes.empty:
         return math.nan, math.nan, math.nan
-    gmean_change = gmean(1 + changes) - 1
-    std = changes.std()
+    periods_per_year = weeks_per_year / period
+    gmean_change = gmean(1 + changes) ** periods_per_year - 1
+    std = changes.std() * math.sqrt(periods_per_year)
     return gmean_change, std, (gmean_change - risk_free_return) / std
 
 

@@ -183,8 +183,8 @@ def main():
             'name': get_stock_name(symbol), # short name from yfinance metadata
             'price': weekly.Close.iloc[-1], # last close (latest bar), listing currency
             'weeks': len(weekly), # weekly bars used, capped at history_weeks (3Y = 156)
-            'gmean': gmean_change, # geometric mean of the 52w changes in USD over 3y
-            'std': std, # std dev of the 52w changes in USD over 3y
+            'gmean': gmean_change, # yearly geometric mean of the rolling 31w changes in USD over 3y
+            'std': std, # annualized std dev of the rolling 31w changes in USD over 3y
             'sharpe': sharpe, # (gmean - risk_free_return 4%) / std, over 3y
             'range': range.mean(), # mean over 3y of 2*(high-low)/(high+low) per rolling range_window (5W)
             'revenue': get_revenue_growth(symbol), # YoY growth of latest quarterly revenue (5 quarters)
