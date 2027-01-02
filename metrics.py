@@ -5,15 +5,15 @@ import math
 from scipy.stats import gmean
 
 weeks_per_year = 52
-changes_per_history = 5  # the history is at least this many times the change period
+window_to_history_ratio = 1/5  # sliding window size / length of the whole history
 risk_free_return = 0.04  # yearly, for the Sharpe ratio
 sma_window = 200  # days
 
 
 def change_period(history_weeks):
-    """Period of the rolling changes, in weeks: 1/5 of the history, but no more
-    than a year."""
-    return min(history_weeks // changes_per_history, weeks_per_year)
+    """Period of the rolling changes, in weeks: window_to_history_ratio of the
+    history, rounded to whole weeks, but no more than a year."""
+    return min(round(history_weeks * window_to_history_ratio), weeks_per_year)
 
 
 def rolling_return_stats(weekly_closes, risk_free_return=risk_free_return):
