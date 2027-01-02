@@ -11,7 +11,7 @@ import os
 import pandas as pd
 import yfinance as yf
 from datetime import date
-from metrics import return_stats, sma_temperature, sma_temperature_price, sma_window
+from metrics import rolling_return_stats, sma_temperature, sma_temperature_price, sma_window
 from yfetch import (delay, get_stock_history, get_stock_name, get_stock_metadata,
                     to_currency, to_weekly)
 
@@ -168,7 +168,7 @@ def main():
             print(f'Not enough history for {symbol}: {len(weekly)} weeks, need {history_weeks}')
             gmean_change = std = sharpe = math.nan
         else:
-            gmean_change, std, sharpe = return_stats(usd_weekly.Close)
+            gmean_change, std, sharpe = rolling_return_stats(usd_weekly.Close)
         t200 = sma_temperature(daily.Close)
         if pd.isna(t200):
             print(f'Not enough history for {symbol}: {len(daily)} days, need {sma_window}')

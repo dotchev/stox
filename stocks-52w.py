@@ -6,7 +6,7 @@ import math
 from datetime import datetime, timezone
 from textwrap import dedent
 import pandas as pd
-from metrics import (change_period, return_stats, risk_free_return, sma_temperature,
+from metrics import (change_period, rolling_return_stats, risk_free_return, sma_temperature,
                      sma_window, weeks_per_year)
 from yfetch import (get_stock_history, get_stock_name, get_stock_currency,
                     to_currency, to_weekly)
@@ -57,7 +57,7 @@ def crunch(histories, t200, history_weeks):
         if len(history) < history_weeks:
             gmean_change = std = sharpe = math.nan
         else:
-            gmean_change, std, sharpe = return_stats(history.Close.tail(history_weeks))
+            gmean_change, std, sharpe = rolling_return_stats(history.Close.tail(history_weeks))
         rows.append({
             'symbol': symbol,
             'name': get_stock_name(symbol),

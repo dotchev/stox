@@ -16,7 +16,7 @@ def change_period(history_weeks):
     return min(history_weeks // changes_per_history, weeks_per_year)
 
 
-def return_stats(weekly_closes, risk_free_return=risk_free_return):
+def rolling_return_stats(weekly_closes, risk_free_return=risk_free_return):
     """Yearly geometric mean, standard deviation and Sharpe ratio of the
     rolling changes of the weekly closes over change_period weeks.
 
