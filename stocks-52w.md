@@ -12,27 +12,27 @@ within its 5-year history. Empty if history < 200 days.
 
 Return Period: last 108 weeks (limited by AIFS.DE)
 
-_Last updated: 2026-12-29 14:46 UTC_
+_Last updated: 2027-01-02 12:15 UTC_
 
 | Symbol | Name | Currency | History (weeks) | Gmean | Std | Sharpe | T200 |
 |---|---|---|---|---|---|---|---|
-| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 262 | 26.38% | 9.70% | 2.31 | 53% |
-| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 262 | 23.09% | 10.37% | 1.84 | 54% |
-| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 108 | 57.90% | 30.83% | 1.75 | **9%** |
-| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 262 | 32.76% | 17.93% | 1.60 | 12% |
-| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 262 | 19.95% | 10.33% | 1.54 | 43% |
-| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 262 | 59.82% | 38.35% | 1.46 | **6%** |
-| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 262 | 33.22% | 20.76% | 1.41 | **97%** |
-| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 262 | 35.89% | 22.85% | 1.40 | 38% |
-| SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 18.26% | 11.57% | 1.23 | 16% |
-| ASWC.DE | HANetf ICAV - Future of Defence UCITS ETF - Accumulating | EUR | 183 | 30.46% | 21.99% | 1.20 | 85% |
-| QQQ | Invesco QQQ Trust | USD | 261 | 22.55% | 16.84% | 1.10 | 14% |
-| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 114 | 24.18% | 18.68% | 1.08 | 10% |
-| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 183 | 20.73% | 15.67% | 1.07 | 11% |
-| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 114 | 18.74% | 15.14% | 0.97 | 11% |
-| SPMO | Invesco S&P 500 Momentum ETF | USD | 261 | 25.84% | 22.58% | 0.97 | **3%** |
-| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 237 | 54.92% | 54.84% | 0.93 | **5%** |
-| MAGS | Roundhill Magnificent Seven ETF | USD | 194 | 20.09% | 21.28% | 0.76 | 17% |
+| TDIV.AS | VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF | EUR | 262 | 26.36% | 9.73% | 2.30 | 51% |
+| IFSW.MI | iShares STOXX World Equity Multifactor UCITS ETF USD (Acc) | EUR | 262 | 23.08% | 10.38% | 1.84 | 55% |
+| AIFS.DE | iShares AI Infrastructure UCITS ETF USD (Acc) | EUR | 108 | 58.01% | 30.77% | 1.76 | 12% |
+| ESIF.DE | iShares MSCI Europe Financials Sector UCITS ETF | EUR | 262 | 32.76% | 17.93% | 1.60 | 14% |
+| VHVE.MI | Vanguard FTSE Developed World UCITS ETF USD Accumulation | EUR | 262 | 19.95% | 10.33% | 1.54 | 45% |
+| CHIP.PA | Amundi MSCI Semiconductors UCITS ETF Acc | EUR | 262 | 59.79% | 38.37% | 1.45 | **6%** |
+| FBT.MI | First Trust NYSE Arca Biotechnology UCITS ETF Class A USD Accumulation | EUR | 262 | 33.20% | 20.76% | 1.41 | **97%** |
+| XAIX.DE | Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C | EUR | 262 | 35.95% | 22.81% | 1.40 | 42% |
+| SPY | State Street SPDR S&P 500 ETF Trust | USD | 261 | 18.27% | 11.56% | 1.23 | **9%** |
+| ASWC.DE | HANetf ICAV - Future of Defence UCITS ETF - Accumulating | EUR | 183 | 30.53% | 21.97% | 1.21 | **91%** |
+| QQQ | Invesco QQQ Trust | USD | 261 | 22.50% | 16.87% | 1.10 | **10%** |
+| XWEM.DE | Xtrackers MSCI World Momentum ESG UCITS ETF 1C | EUR | 183 | 20.77% | 15.64% | 1.07 | 16% |
+| QTOP | iShares Nasdaq Top 30 Stocks ETF | USD | 115 | 24.08% | 18.75% | 1.07 | **6%** |
+| TOPT | iShares Top 20 U.S. Stocks ETF | USD | 115 | 18.72% | 15.16% | 0.97 | **4%** |
+| JEDI.DE | VanEck Space Innovators UCITS ETF A USD Acc | EUR | 237 | 54.95% | 54.83% | 0.93 | **6%** |
+| SPMO | Invesco S&P 500 Momentum ETF | USD | 261 | 25.25% | 22.94% | 0.93 | **2%** |
+| MAGS | Roundhill Magnificent Seven ETF | USD | 195 | 20.38% | 21.11% | 0.78 | 11% |
 
 CSV files, with empty values for symbols with less history than the period:
 
