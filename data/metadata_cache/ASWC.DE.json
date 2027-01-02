@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2023-07-04T09:00:00+02:00",
-  "regularMarketTime": "2026-12-28T13:46:18+01:00",
+  "regularMarketTime": "2026-12-30T14:05:59+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 21.47,
-  "regularMarketChangePercent": 0.468,
-  "fulldayPrice": 21.47,
-  "fulldayChange": 0.1,
-  "fulldayChangePercent": 0.468,
-  "fiftyTwoWeekHigh": 21.485,
-  "fiftyTwoWeekLow": 15.762,
-  "regularMarketDayHigh": 21.485,
-  "regularMarketDayLow": 21.305,
-  "regularMarketVolume": 32845,
+  "regularMarketPrice": 21.96,
+  "regularMarketChangePercent": 1.245,
+  "fulldayPrice": 21.96,
+  "fulldayChange": 0.27,
+  "fulldayChangePercent": 1.245,
+  "fiftyTwoWeekHigh": 21.965,
+  "fiftyTwoWeekLow": 15.768,
+  "regularMarketDayHigh": 21.965,
+  "regularMarketDayLow": 21.75,
+  "regularMarketVolume": 52860,
   "longName": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating",
   "shortName": "HanETF-Fut.of Defence ETF     R",
   "chartPreviousClose": 7.189,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-28T07:00:00+01:00",
-      "end": "2026-12-28T09:00:00+01:00"
+      "start": "2026-12-30T07:00:00+01:00",
+      "end": "2026-12-30T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-28T09:00:00+01:00",
-      "end": "2026-12-28T17:30:00+01:00"
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-28T17:30:00+01:00",
-      "end": "2026-12-28T20:30:00+01:00"
+      "start": "2026-12-30T17:30:00+01:00",
+      "end": "2026-12-30T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,16 +56,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-17T23:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-20T23:00:00.000Z",
-      "end": "2026-12-21T16:30:00.000Z",
-      "start": "2026-12-21T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-21T23:00:00.000Z",
       "end": "2026-12-22T16:30:00.000Z",
       "start": "2026-12-22T08:00:00.000Z"
@@ -79,6 +69,16 @@
       "Date": "2026-12-27T23:00:00.000Z",
       "end": "2026-12-28T16:30:00.000Z",
       "start": "2026-12-28T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T23:00:00.000Z",
+      "end": "2026-12-29T16:30:00.000Z",
+      "start": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-29T23:00:00.000Z",
+      "end": "2026-12-30T16:30:00.000Z",
+      "start": "2026-12-30T08:00:00.000Z"
     }
   ]
 }

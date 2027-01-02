@@ -6,37 +6,37 @@
   "fullExchangeName": "NasdaqGS",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2026-06-12T09:30:00-04:00",
-  "regularMarketTime": "2026-12-28T10:56:19-05:00",
+  "regularMarketTime": "2026-12-31T16:00:00-05:00",
   "hasPrePostMarketData": true,
   "gmtoffset": -18000,
   "timezone": "EST",
   "exchangeTimezoneName": "America/New_York",
-  "regularMarketPrice": 153.74,
-  "regularMarketChangePercent": -0.909,
-  "fulldayPrice": 153.74,
-  "fulldayChange": 0.08,
-  "fulldayChangePercent": 0.052,
+  "regularMarketPrice": 152.34,
+  "regularMarketChangePercent": 0.887,
+  "fulldayPrice": 152.34,
+  "fulldayChange": 1.92,
+  "fulldayChangePercent": 1.272,
   "fiftyTwoWeekHigh": 225.64,
   "fiftyTwoWeekLow": 104.83,
-  "regularMarketDayHigh": 156.75,
-  "regularMarketDayLow": 152.48,
-  "regularMarketVolume": 24708483,
+  "regularMarketDayHigh": 153.04,
+  "regularMarketDayLow": 148.585,
+  "regularMarketVolume": 55290149,
   "longName": "Space Exploration Technologies Corp.",
   "shortName": "Space Exploration Technologies ",
   "chartPreviousClose": 150.0,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-28T04:00:00-05:00",
-      "end": "2026-12-28T09:30:00-05:00"
+      "start": "2026-12-31T04:00:00-05:00",
+      "end": "2026-12-31T09:30:00-05:00"
     },
     "regular": {
-      "start": "2026-12-28T09:30:00-05:00",
-      "end": "2026-12-28T16:00:00-05:00"
+      "start": "2026-12-31T09:30:00-05:00",
+      "end": "2026-12-31T16:00:00-05:00"
     },
     "post": {
-      "start": "2026-12-28T16:00:00-05:00",
-      "end": "2026-12-28T20:00:00-05:00"
+      "start": "2026-12-31T16:00:00-05:00",
+      "end": "2026-12-31T20:00:00-05:00"
     }
   },
   "dataGranularity": "1d",
@@ -54,33 +54,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-21T05:00:00.000Z",
-      "pre_start": "2026-12-21T09:00:00.000Z",
-      "pre_end": "2026-12-21T14:30:00.000Z",
-      "start": "2026-12-21T14:30:00.000Z",
-      "end": "2026-12-21T21:00:00.000Z",
-      "post_start": "2026-12-21T21:00:00.000Z",
-      "post_end": "2026-12-22T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-22T05:00:00.000Z",
-      "pre_start": "2026-12-22T09:00:00.000Z",
-      "pre_end": "2026-12-22T14:30:00.000Z",
-      "start": "2026-12-22T14:30:00.000Z",
-      "end": "2026-12-22T21:00:00.000Z",
-      "post_start": "2026-12-22T21:00:00.000Z",
-      "post_end": "2026-12-23T01:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-23T05:00:00.000Z",
-      "pre_start": "2026-12-23T09:00:00.000Z",
-      "pre_end": "2026-12-23T14:30:00.000Z",
-      "start": "2026-12-23T14:30:00.000Z",
-      "end": "2026-12-23T21:00:00.000Z",
-      "post_start": "2026-12-23T21:00:00.000Z",
-      "post_end": "2026-12-24T01:00:00.000Z"
-    },
-    {
       "Date": "2026-12-24T05:00:00.000Z",
       "pre_start": "2026-12-24T09:00:00.000Z",
       "pre_end": "2026-12-24T14:30:00.000Z",
@@ -97,6 +70,33 @@
       "end": "2026-12-28T21:00:00.000Z",
       "post_start": "2026-12-28T21:00:00.000Z",
       "post_end": "2026-12-29T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-29T05:00:00.000Z",
+      "pre_start": "2026-12-29T09:00:00.000Z",
+      "pre_end": "2026-12-29T14:30:00.000Z",
+      "start": "2026-12-29T14:30:00.000Z",
+      "end": "2026-12-29T21:00:00.000Z",
+      "post_start": "2026-12-29T21:00:00.000Z",
+      "post_end": "2026-12-30T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-30T05:00:00.000Z",
+      "pre_start": "2026-12-30T09:00:00.000Z",
+      "pre_end": "2026-12-30T14:30:00.000Z",
+      "start": "2026-12-30T14:30:00.000Z",
+      "end": "2026-12-30T21:00:00.000Z",
+      "post_start": "2026-12-30T21:00:00.000Z",
+      "post_end": "2026-12-31T01:00:00.000Z"
+    },
+    {
+      "Date": "2026-12-31T05:00:00.000Z",
+      "pre_start": "2026-12-31T09:00:00.000Z",
+      "pre_end": "2026-12-31T14:30:00.000Z",
+      "start": "2026-12-31T14:30:00.000Z",
+      "end": "2026-12-31T21:00:00.000Z",
+      "post_start": "2026-12-31T21:00:00.000Z",
+      "post_end": "2027-01-01T01:00:00.000Z"
     }
   ]
 }

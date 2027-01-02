@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2023-03-31T09:00:00+02:00",
-  "regularMarketTime": "2026-12-28T16:11:14+01:00",
+  "regularMarketTime": "2026-12-30T14:06:11+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 57.86,
-  "regularMarketChangePercent": -0.276,
-  "fulldayPrice": 57.86,
-  "fulldayChange": -0.16,
-  "fulldayChangePercent": -0.276,
+  "regularMarketPrice": 58.36,
+  "regularMarketChangePercent": 0.0,
+  "fulldayPrice": 58.36,
+  "fulldayChange": 0.0,
+  "fulldayChangePercent": 0.0,
   "fiftyTwoWeekHigh": 64.51,
   "fiftyTwoWeekLow": 46.475,
-  "regularMarketDayHigh": 58.15,
-  "regularMarketDayLow": 57.72,
-  "regularMarketVolume": 147244,
+  "regularMarketDayHigh": 58.41,
+  "regularMarketDayLow": 58.26,
+  "regularMarketVolume": 48495,
   "longName": "VanEck Defense ETF A USD Acc",
   "shortName": "VanEck ETFs-VanEck Defense ETFR",
   "chartPreviousClose": 20.066,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-28T07:00:00+01:00",
-      "end": "2026-12-28T09:00:00+01:00"
+      "start": "2026-12-30T07:00:00+01:00",
+      "end": "2026-12-30T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-28T09:00:00+01:00",
-      "end": "2026-12-28T17:30:00+01:00"
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-28T17:30:00+01:00",
-      "end": "2026-12-28T20:30:00+01:00"
+      "start": "2026-12-30T17:30:00+01:00",
+      "end": "2026-12-30T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -56,16 +56,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-17T23:00:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-20T23:00:00.000Z",
-      "start": "2026-12-21T08:00:00.000Z",
-      "end": "2026-12-21T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-21T23:00:00.000Z",
       "start": "2026-12-22T08:00:00.000Z",
       "end": "2026-12-22T16:30:00.000Z"
@@ -79,6 +69,16 @@
       "Date": "2026-12-27T23:00:00.000Z",
       "start": "2026-12-28T08:00:00.000Z",
       "end": "2026-12-28T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T23:00:00.000Z",
+      "start": "2026-12-29T08:00:00.000Z",
+      "end": "2026-12-29T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-29T23:00:00.000Z",
+      "start": "2026-12-30T08:00:00.000Z",
+      "end": "2026-12-30T16:30:00.000Z"
     }
   ]
 }

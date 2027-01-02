@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "ETF",
   "firstTradeDate": "2018-12-06T09:00:00+01:00",
-  "regularMarketTime": "2026-12-28T16:39:19+01:00",
+  "regularMarketTime": "2026-12-30T14:06:08+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 80.87,
-  "regularMarketChangePercent": 0.273,
-  "fulldayPrice": 80.87,
-  "fulldayChange": 0.22,
-  "fulldayChangePercent": 0.273,
+  "regularMarketPrice": 82.59,
+  "regularMarketChangePercent": 0.941,
+  "fulldayPrice": 82.59,
+  "fulldayChange": 0.77,
+  "fulldayChangePercent": 0.941,
   "fiftyTwoWeekHigh": 93.91,
-  "fiftyTwoWeekLow": 60.27,
-  "regularMarketDayHigh": 80.97,
-  "regularMarketDayLow": 80.2,
-  "regularMarketVolume": 23229,
+  "fiftyTwoWeekLow": 62.09,
+  "regularMarketDayHigh": 82.59,
+  "regularMarketDayLow": 82.0,
+  "regularMarketVolume": 6984,
   "longName": "iShares Edge MSCI EM Value Factor UCITS ETF USD (Acc)",
   "shortName": "iShsIV-Edge MSCI EM Value F.  R",
-  "chartPreviousClose": 43.943,
+  "chartPreviousClose": 44.016,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-28T07:00:00+01:00",
-      "end": "2026-12-28T09:00:00+01:00"
+      "start": "2026-12-30T07:00:00+01:00",
+      "end": "2026-12-30T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-28T09:00:00+01:00",
-      "end": "2026-12-28T17:30:00+01:00"
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-28T17:30:00+01:00",
-      "end": "2026-12-28T20:30:00+01:00"
+      "start": "2026-12-30T17:30:00+01:00",
+      "end": "2026-12-30T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,29 +57,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-17T23:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-20T23:00:00.000Z",
-      "end": "2026-12-21T16:30:00.000Z",
-      "start": "2026-12-21T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-21T23:00:00.000Z",
-      "end": "2026-12-22T16:30:00.000Z",
-      "start": "2026-12-22T08:00:00.000Z"
+      "start": "2026-12-22T08:00:00.000Z",
+      "end": "2026-12-22T16:30:00.000Z"
     },
     {
       "Date": "2026-12-22T23:00:00.000Z",
-      "end": "2026-12-23T16:30:00.000Z",
-      "start": "2026-12-23T08:00:00.000Z"
+      "start": "2026-12-23T08:00:00.000Z",
+      "end": "2026-12-23T16:30:00.000Z"
     },
     {
       "Date": "2026-12-27T23:00:00.000Z",
-      "end": "2026-12-28T16:30:00.000Z",
-      "start": "2026-12-28T08:00:00.000Z"
+      "start": "2026-12-28T08:00:00.000Z",
+      "end": "2026-12-28T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T23:00:00.000Z",
+      "start": "2026-12-29T08:00:00.000Z",
+      "end": "2026-12-29T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-29T23:00:00.000Z",
+      "start": "2026-12-30T08:00:00.000Z",
+      "end": "2026-12-30T16:30:00.000Z"
     }
   ]
 }

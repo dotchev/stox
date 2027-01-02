@@ -6,37 +6,37 @@
   "fullExchangeName": "Amsterdam",
   "instrumentType": "ETF",
   "firstTradeDate": "2016-05-23T09:00:00+02:00",
-  "regularMarketTime": "2026-12-28T13:46:26+01:00",
+  "regularMarketTime": "2026-12-31T14:00:24+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Amsterdam",
-  "regularMarketPrice": 56.84,
-  "regularMarketChangePercent": 0.335,
-  "fulldayPrice": 56.84,
-  "fulldayChange": 0.19,
-  "fulldayChangePercent": 0.335,
+  "regularMarketPrice": 56.91,
+  "regularMarketChangePercent": -0.507,
+  "fulldayPrice": 56.91,
+  "fulldayChange": -0.29,
+  "fulldayChangePercent": -0.507,
   "fiftyTwoWeekHigh": 57.83,
-  "fiftyTwoWeekLow": 47.765,
-  "regularMarketDayHigh": 56.9,
-  "regularMarketDayLow": 56.76,
-  "regularMarketVolume": 40081,
+  "fiftyTwoWeekLow": 47.96,
+  "regularMarketDayHigh": 57.11,
+  "regularMarketDayLow": 56.87,
+  "regularMarketVolume": 22927,
   "longName": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
   "shortName": "VanEck Morningstar Developed Ma",
-  "chartPreviousClose": 31.06,
+  "chartPreviousClose": 30.9,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "start": "2026-12-28T09:00:00+01:00",
-      "end": "2026-12-28T09:00:00+01:00"
+      "start": "2026-12-31T09:00:00+01:00",
+      "end": "2026-12-31T09:00:00+01:00"
     },
     "regular": {
-      "start": "2026-12-28T09:00:00+01:00",
-      "end": "2026-12-28T17:30:00+01:00"
+      "start": "2026-12-31T09:00:00+01:00",
+      "end": "2026-12-31T17:30:00+01:00"
     },
     "post": {
-      "start": "2026-12-28T17:30:00+01:00",
-      "end": "2026-12-28T17:30:00+01:00"
+      "start": "2026-12-31T17:30:00+01:00",
+      "end": "2026-12-31T17:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,21 +57,6 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-20T23:00:00.000Z",
-      "start": "2026-12-21T08:00:00.000Z",
-      "end": "2026-12-21T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-21T23:00:00.000Z",
-      "start": "2026-12-22T08:00:00.000Z",
-      "end": "2026-12-22T16:30:00.000Z"
-    },
-    {
-      "Date": "2026-12-22T23:00:00.000Z",
-      "start": "2026-12-23T08:00:00.000Z",
-      "end": "2026-12-23T16:30:00.000Z"
-    },
-    {
       "Date": "2026-12-23T23:00:00.000Z",
       "start": "2026-12-24T08:00:00.000Z",
       "end": "2026-12-24T16:30:00.000Z"
@@ -80,6 +65,21 @@
       "Date": "2026-12-27T23:00:00.000Z",
       "start": "2026-12-28T08:00:00.000Z",
       "end": "2026-12-28T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T23:00:00.000Z",
+      "start": "2026-12-29T08:00:00.000Z",
+      "end": "2026-12-29T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-29T23:00:00.000Z",
+      "start": "2026-12-30T08:00:00.000Z",
+      "end": "2026-12-30T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-30T23:00:00.000Z",
+      "start": "2026-12-31T08:00:00.000Z",
+      "end": "2026-12-31T16:30:00.000Z"
     }
   ]
 }

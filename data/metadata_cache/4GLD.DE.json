@@ -6,37 +6,37 @@
   "fullExchangeName": "XETRA",
   "instrumentType": "EQUITY",
   "firstTradeDate": "2009-11-13T09:00:00+01:00",
-  "regularMarketTime": "2026-12-28T16:37:00+01:00",
+  "regularMarketTime": "2026-12-30T14:06:04+01:00",
   "hasPrePostMarketData": false,
   "gmtoffset": 3600,
   "timezone": "CET",
   "exchangeTimezoneName": "Europe/Berlin",
-  "regularMarketPrice": 108.35,
-  "regularMarketChangePercent": 0.222,
-  "fulldayPrice": 108.35,
-  "fulldayChange": 0.24,
-  "fulldayChangePercent": 0.222,
+  "regularMarketPrice": 106.99,
+  "regularMarketChangePercent": -0.456,
+  "fulldayPrice": 106.99,
+  "fulldayChange": -0.49,
+  "fulldayChangePercent": -0.456,
   "fiftyTwoWeekHigh": 149.11,
   "fiftyTwoWeekLow": 100.8,
-  "regularMarketDayHigh": 108.6,
-  "regularMarketDayLow": 107.9,
-  "regularMarketVolume": 160609,
+  "regularMarketDayHigh": 107.88,
+  "regularMarketDayLow": 106.93,
+  "regularMarketVolume": 92912,
   "longName": "Xetra-Gold",
   "shortName": "DT.BOERSE COM. XETRA-GOLD",
-  "chartPreviousClose": 51.43,
+  "chartPreviousClose": 51.155,
   "priceHint": 2,
   "currentTradingPeriod": {
     "pre": {
-      "end": "2026-12-28T09:00:00+01:00",
-      "start": "2026-12-28T07:00:00+01:00"
+      "start": "2026-12-30T07:00:00+01:00",
+      "end": "2026-12-30T09:00:00+01:00"
     },
     "regular": {
-      "end": "2026-12-28T17:30:00+01:00",
-      "start": "2026-12-28T09:00:00+01:00"
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T17:30:00+01:00"
     },
     "post": {
-      "end": "2026-12-28T20:30:00+01:00",
-      "start": "2026-12-28T17:30:00+01:00"
+      "start": "2026-12-30T17:30:00+01:00",
+      "end": "2026-12-30T20:30:00+01:00"
     }
   },
   "dataGranularity": "1d",
@@ -57,29 +57,29 @@
   "YF repair?": false,
   "tradingPeriods": [
     {
-      "Date": "2026-12-17T23:00:00.000Z",
-      "end": "2026-12-18T16:30:00.000Z",
-      "start": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "Date": "2026-12-20T23:00:00.000Z",
-      "end": "2026-12-21T16:30:00.000Z",
-      "start": "2026-12-21T08:00:00.000Z"
-    },
-    {
       "Date": "2026-12-21T23:00:00.000Z",
-      "end": "2026-12-22T16:30:00.000Z",
-      "start": "2026-12-22T08:00:00.000Z"
+      "start": "2026-12-22T08:00:00.000Z",
+      "end": "2026-12-22T16:30:00.000Z"
     },
     {
       "Date": "2026-12-22T23:00:00.000Z",
-      "end": "2026-12-23T16:30:00.000Z",
-      "start": "2026-12-23T08:00:00.000Z"
+      "start": "2026-12-23T08:00:00.000Z",
+      "end": "2026-12-23T16:30:00.000Z"
     },
     {
       "Date": "2026-12-27T23:00:00.000Z",
-      "end": "2026-12-28T16:30:00.000Z",
-      "start": "2026-12-28T08:00:00.000Z"
+      "start": "2026-12-28T08:00:00.000Z",
+      "end": "2026-12-28T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-28T23:00:00.000Z",
+      "start": "2026-12-29T08:00:00.000Z",
+      "end": "2026-12-29T16:30:00.000Z"
+    },
+    {
+      "Date": "2026-12-29T23:00:00.000Z",
+      "start": "2026-12-30T08:00:00.000Z",
+      "end": "2026-12-30T16:30:00.000Z"
     }
   ]
 }
